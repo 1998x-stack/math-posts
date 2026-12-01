@@ -651,6 +651,29 @@ def build(root:Path,out:Path,base:str):
         marker='<section id="categories"'
         assert marker in home
         home=home.replace(marker, '<section class="container spotlight-section" aria-labelledby="algebra-title"><div class="section-header"><div><div class="eyebrow muted">COMPETITION ALGEBRA</div><h2 id="algebra-title">竞赛代数 · 结构与多项式</h2></div></div><div class="route-grid"><article class="route-card"><h3><a href="specials/algebra-structures/">代数结构与多项式：十二讲</a></h3><p>韦达、牛顿恒等式、插值、复数、单位根、切比雪夫、线性递推、矩阵、有限差分与代数构造。</p><a class="route-start" href="specials/algebra-structures/">进入专题 →</a></article></div></section>'+marker,1)
+    # Derivative master problems: original pedagogical examples, not exam-paper posts.
+    derivative=root/'specials/derivative-master-problems'
+    if derivative.is_dir():
+        target=out/'specials/derivative-master-problems'
+        target.mkdir(parents=True,exist_ok=True)
+        pages=sorted(p.name for p in derivative.glob('*.html'))
+        assert len(pages)==6 and 'index.html' in pages, 'Five derivative lessons plus index required'
+        for name in pages:
+            shutil.copy2(derivative/name,target/name)
+            special_urls.append(url_join(base,'specials/derivative-master-problems/'+('' if name=='index.html' else name)))
+        shutil.copytree(derivative/'assets',target/'assets')
+        shutil.copytree(derivative/'svg',target/'svg')
+        marker='<section id="categories"'
+        assert marker in home
+        home=home.replace(marker,
+            '<section class="container spotlight-section" aria-labelledby="derivative-title">'
+            '<div class="section-header"><div><div class="eyebrow muted">CALCULUS MASTER PROBLEMS</div>'
+            '<h2 id="derivative-title">高中导数 · 五大压轴母题</h2></div></div>'
+            '<div class="route-grid"><article class="route-card">'
+            '<h3><a href="specials/derivative-master-problems/">导数压轴五大母题</a></h3>'
+            '<p>参数零点、最优常数、双根关系、指数对数方程与切线条数；附渐进证明和交互图解。</p>'
+            '<a class="route-start" href="specials/derivative-master-problems/">开始阅读 →</a>'
+            '</article></div></section>'+marker,1)
     # Independent number-theory lessons, not exam posts.
     nt=root/'specials/number-theory'
     if nt.is_dir():
