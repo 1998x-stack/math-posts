@@ -7968,5 +7968,245 @@
         "number-line"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q50",
+    "title": "严格恒成立：为什么参数必须大于 2−e",
+    "subtitle": "先对 x 求峰值，再检查严格边界点",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先对 x 求峰值，再检查严格边界点",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 50,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      56
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "先对 x 求峰值，再检查严格边界点"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q51",
+    "title": "双层最值：从 x 的谷底到参数 a 的下界",
+    "subtitle": "导数因式分解、参数作差与负完全平方",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "导数因式分解、参数作差与负完全平方",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 51,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      56,
+      57
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "导数因式分解、参数作差与负完全平方"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q52",
+    "title": "值域约束：从内部零最小值推出参数方程",
+    "subtitle": "利用 g(x₀)=g′(x₀)=0 消元，不必求复杂切点",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "利用 g(x₀)=g′(x₀)=0 消元，不必求复杂切点",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 52,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      57,
+      58
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "利用 g(x₀)=g′(x₀)=0 消元，不必求复杂切点"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q53",
+    "title": "指数与对数曲线的两条公切线",
+    "subtitle": "相切条件是斜率与截距同时相等；换元则解决双变量不等式",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "相切条件是斜率与截距同时相等；换元则解决双变量不等式",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 53,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      58,
+      59
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "相切条件是斜率与截距同时相等；换元则解决双变量不等式"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q54",
+    "title": "零点和极值点有两个不同临界参数",
+    "subtitle": "−1/e 控制零点；−1/2 控制双极值，最后利用极值点等式消元",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "−1/e 控制零点；−1/2 控制双极值，最后利用极值点等式消元",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 54,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      59,
+      60,
+      61
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "−1/e 控制零点；−1/2 控制双极值，最后利用极值点等式消元"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 52,
+    "pages": [
+      57,
+      58
+    ],
+    "school": "福建泉州第五中学 · 2024高三一模",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-PDF-pages-and-text",
+    "checked_elements": [
+      "complete question",
+      "all subquestions",
+      "reference answer",
+      "domains and parameter bounds",
+      "strict inequalities"
+    ]
+  },
+  "answer": {
+    "official": "（1）a≤0 时递减；a>0 时在 x=1/a 左减右增。（2）2−a=ln 2−ln a。",
+    "independent_check": "Analytical steps, critical parameter values and graph functions independently checked."
+  },
+  "editorial_note": "题源题干与参考答案以 PDF 为准；推理与图示是独立教学拓展。",
+  "visual": {
+    "inline_svg_count": 8,
+    "standalone_svg_count": 8,
+    "standalone_svg_files": [
+      "assets/fig-01.svg",
+      "assets/fig-02.svg",
+      "assets/fig-03.svg",
+      "assets/fig-04.svg",
+      "assets/fig-05.svg",
+      "assets/fig-06.svg",
+      "assets/fig-07.svg",
+      "assets/fig-08.svg"
+    ],
+    "interactive_parameter": "a",
+    "qa": "Markup checked; browser screenshot and Pages deployment not yet verified"
+  }
+}
