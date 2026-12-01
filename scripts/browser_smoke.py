@@ -187,7 +187,7 @@ def run():
        'summary':{'viewports':[1440,768,390,360],'page_views':len(math_geometry),
        'math_elements':sum(row['count'] for row in math_geometry),
        'pages_with_problems':sum(bool(row['issues']) for row in math_geometry)}},
-       ensure_ascii=False,indent=2)+'\\n',encoding='utf-8')
+       ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f'MathML geometry OK: {len(math_geometry)} page views and '
           f'{sum(row["count"] for row in math_geometry)} rendered MathML elements')
     print(f'Browser smoke OK: {len(pages)} pages ({len(articles)} articles, {len(public_papers)} public papers) x 4 viewport widths + facet navigation')
