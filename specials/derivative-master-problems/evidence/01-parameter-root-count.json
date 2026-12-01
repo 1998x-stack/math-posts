@@ -1,0 +1,15 @@
+{
+  "slug": "01-parameter-root-count",
+  "title": "含参数零点个数",
+  "origin": "original pedagogical problems based on conversation 2026-12-01",
+  "original_exam": false,
+  "official_solution": false,
+  "math_checks": {
+    "domain_checked": true,
+    "parameters_checked": true,
+    "strict_inequality_checked": true,
+    "proof_in_article": true
+  },
+  "key_claim": "决定根数的是全域值域和分支数量，而非方程能否写出显式根。特别要核对定义域端点是否取到、极值点是否重复计数。",
+  "notes": "Original teaching material; interactively generated samples are not substitutes for proof."
+}

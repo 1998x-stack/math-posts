@@ -1,0 +1,15 @@
+{
+  "slug": "05-tangents-from-point",
+  "title": "过定点切线条数",
+  "origin": "original pedagogical problems based on conversation 2026-12-01",
+  "original_exam": false,
+  "official_solution": false,
+  "math_checks": {
+    "domain_checked": true,
+    "parameters_checked": true,
+    "strict_inequality_checked": true,
+    "proof_in_article": true
+  },
+  "key_claim": "过定点作切线问题最稳健的步骤是设切点，代入定点得到一元方程，并对切点参数函数求导；不要把切线斜率当作独立未知数忽略切点约束。",
+  "notes": "Original teaching material; interactively generated samples are not substitutes for proof."
+}
