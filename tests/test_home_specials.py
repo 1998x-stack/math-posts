@@ -52,7 +52,7 @@ def test_special_build_uses_registry_without_leaking_editorial_files(tmp_path:Pa
     assert len(records)==len(urls)
     assert len({record['url'] for record in records})==len(records)
     assert any(
-        entry['url'].endswith('/02-sharp-inequality.html') and '最优常数' in entry['title']
+        entry['url'].endswith('/02-sharp-inequality.html') and '最佳常数' in entry['title'] and '最优常数' in entry['series_description']
         for entry in records
     )
     assert all(record['title'] and record['description'] and record['series'] for record in records)
