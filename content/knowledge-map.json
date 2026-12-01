@@ -238,7 +238,8 @@
             "derivative-classics-q51",
             "derivative-classics-q52",
             "derivative-classics-q53",
-            "derivative-classics-q54"
+            "derivative-classics-q54",
+            "derivative-classics-q55"
           ],
           "outcomes": [
             "用导数判断单调区间",
@@ -381,7 +382,8 @@
             "week12-gaosan-q12",
             "jiading-2023-q18",
             "songjiang-2023-mock-q12",
-            "songjiang-2023-mock-q21"
+            "songjiang-2023-mock-q21",
+            "derivative-classics-q55"
           ],
           "outcomes": [
             "从规律或递推关系表示数列",
