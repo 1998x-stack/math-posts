@@ -536,3 +536,29 @@
 @media(max-width:680px){.paper-entry-section{padding:40px 0}.paper-browser{padding:30px 0 70px}.paper-browser-grid{grid-template-columns:1fr}.paper-question{grid-template-columns:72px minmax(0,1fr);gap:10px}.paper-question>a:last-child{grid-column:2}.latest .filter-field{flex:1 1 145px;justify-content:space-between}.latest .filter-field select{min-width:0;max-width:160px}.paper-highlight-grid{grid-template-columns:1fr 1fr}.paper-highlight{padding:14px;min-height:120px}}
 @media(max-width:400px){.entry-grid{grid-template-columns:1fr}.paper-highlight-grid{grid-template-columns:1fr}.paper-question{grid-template-columns:1fr;gap:4px}.paper-question>a:last-child{grid-column:1}}
 @media print{.paper-card,.paper-question,.paper-highlight{break-inside:avoid}.facet-reset{display:none}}
+
+/* Homepage audit: four exploration entries fit one desktop row.
+   The six independent courses share one clear learning catalogue. */
+@media (min-width:1101px){
+  .entry-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .entry-grid a{padding-inline:clamp(15px,1.65vw,29px)}
+}
+.special-series{padding-top:70px;padding-bottom:78px;border-bottom:1px solid var(--home-line)}
+.special-grid{align-items:stretch}
+.special-card{min-height:246px}
+.special-card h3{margin:12px 0 8px}
+.special-card .route-top{gap:12px}
+.special-card .route-top span:last-child{white-space:nowrap}
+.special-card .route-start{margin-top:auto}
+@media(max-width:760px){
+  .special-series{padding-top:49px;padding-bottom:55px}
+  .special-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .special-card{min-height:225px}
+}
+@media(max-width:560px){
+  .special-grid{grid-template-columns:1fr}
+  .special-card{min-height:0}
+}
+@media print{
+  .special-card{break-inside:avoid}
+}
