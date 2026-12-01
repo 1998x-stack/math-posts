@@ -8,6 +8,7 @@
 - **数学题**：每题保留原题、选项、小问、标准答案、逐步推导、易错点、来源 PDF 页码。原解和原创补充明确区分。疑似误识别设 draft。
 - **SVG/Three.js**：每题封面必须是原题专属概念图；Three.js 只用于真实三维结构，有旋转缩放/控件/真实数值/SVG 回退，锁版本，不假称全离线。
 - **知识地图**：`/topics/` 以学科知识体系为主轴；七大领域、知识节点、先修依赖、1–5 难度、能力目标和关联文章均来自 `content/knowledge-map.json`。`/question-types/` 单独承载填空/选择/解答题型索引。每篇已发布文章必须关联至少一个知识节点，先修关系不得成环。
+- **独立专题**：`content/specials.json` 是 `specials/` 课程的唯一公开清单。新增专题只更新该清单和专题源文件，首页网格、复制目标与 sitemap 由 `scripts/build_site.py` 统一生成；不得将专题母题冒充考试原题，也不得把 `evidence.json`、`source/`、开发脚本复制到站点。
 - **站点**：只公开 `status: published`，生成产物 `_site/` 不提交。PR 测试通过才合并，main Pages 成功并实际访问到页面才称部署成功。
 - **QA**：检查全部链接、HTML 一 H1、响应式、MathML 可读、SVG 可读、交互可用、无横向溢出及无 console 错误。禁网下 Three.js 必须有静态回退。
 
