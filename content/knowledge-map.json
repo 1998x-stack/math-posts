@@ -199,7 +199,12 @@
             "derivative-classics-q16",
             "derivative-classics-q17",
             "derivative-classics-q18",
-            "derivative-classics-q19"
+            "derivative-classics-q19",
+            "derivative-classics-q20",
+            "derivative-classics-q21",
+            "derivative-classics-q22",
+            "derivative-classics-q23",
+            "derivative-classics-q24"
           ],
           "outcomes": [
             "用导数判断单调区间",
@@ -970,7 +975,8 @@
             "jiading-2023-q20",
             "songjiang-2023-mock-q19",
             "shanghai-putuo-2023-q11",
-            "shanghai-putuo-2023-q12"
+            "shanghai-putuo-2023-q12",
+            "derivative-classics-q20"
           ],
           "outcomes": [
             "把文字条件转成变量、约束和目标",

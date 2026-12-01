@@ -1,0 +1,47 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 23,
+    "pages": [
+      29,
+      30
+    ],
+    "school": "浙江宁波镇海中学 · 2024适应性测试",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "complete question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）a≤0 时全 ℝ 递增；a>0 时在 (−∞,ln a) 递减、(ln a,+∞) 递增。（2）a≤1。",
+    "independent_check": "a=1 时 e^x≥1+x；a=1.5 时对足够小的正 x，有 e^x−1.5x−1<0。"
+  },
+  "editorial_note": "题干与原PDF【答案】依据用户上传的解析版；原卷解析之外的教学步骤、原创函数SVG与参数实验均属本站独立补充。",
+  "math_equations": [
+    "求导后先按 a 的正负分类",
+    "当 a≤0：始终递增",
+    "当 a>0：唯一极小值点",
+    "第（2）问首先检验端点",
+    "证明 a≤1 的充分性",
+    "分离参数作第二次核验"
+  ],
+  "visual": {
+    "type": "standalone function SVG + offline parameter-driven SVG",
+    "default_value": 1,
+    "parameter_values": [
+      -0.5,
+      0.5,
+      1,
+      1.5,
+      2
+    ],
+    "qa": "browser QA pending"
+  }
+}
