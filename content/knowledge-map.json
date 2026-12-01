@@ -161,7 +161,11 @@
             "derivative-classics-q06",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "songjiang-2023-mock-q14"
+            "songjiang-2023-mock-q14",
+            "derivative-classics-q25",
+            "derivative-classics-q27",
+            "derivative-classics-q28",
+            "derivative-classics-q29"
           ],
           "outcomes": [
             "用平均变化率理解瞬时变化率",
@@ -204,7 +208,12 @@
             "derivative-classics-q21",
             "derivative-classics-q22",
             "derivative-classics-q23",
-            "derivative-classics-q24"
+            "derivative-classics-q24",
+            "derivative-classics-q25",
+            "derivative-classics-q26",
+            "derivative-classics-q27",
+            "derivative-classics-q28",
+            "derivative-classics-q29"
           ],
           "outcomes": [
             "用导数判断单调区间",
@@ -894,7 +903,8 @@
             "shanghai-putuo-2023-q03",
             "songjiang-2023-mock-q13",
             "shanghai-putuo-2023-q14",
-            "chongming-2023-q14"
+            "chongming-2023-q14",
+            "derivative-classics-q26"
           ],
           "outcomes": [
             "判断不等式变形是否保持方向",
