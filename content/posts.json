@@ -7250,5 +7250,243 @@
         "coordinate-plane"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q40",
+    "title": "从导数正性到恒成立边界：为什么 a=2 可以取到",
+    "subtitle": "两个小问共用一个辅助函数，将对数导数的符号转化为临界参数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "两个小问共用一个辅助函数，将对数导数的符号转化为临界参数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 40,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      46,
+      47
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第40题：两个小问共用一个辅助函数，将对数导数的符号转化为临界参数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q41",
+    "title": "指数乘积的区间最值：驻点何时进入 [0,1]",
+    "subtitle": "已知最小值为 −1，如何从左端导数反推出 k 的精确范围？",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "已知最小值为 −1，如何从左端导数反推出 k 的精确范围？",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 41,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      47,
+      48
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第41题：已知最小值为 −1，如何从左端导数反推出 k 的精确范围？"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "inequalities"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q42",
+    "title": "极值条件不足以确定两个参数：原题缺项与条件化证明",
+    "subtitle": "参考解析暗用了 f(0)=2；保留原题原貌，解释为什么 a、b 本来并不唯一。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "draft",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "参考解析暗用了 f(0)=2；保留原题原貌，解释为什么 a、b 本来并不唯一。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 42,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      48,
+      49
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第42题：参考解析暗用了 f(0)=2；保留原题原貌，解释为什么 a、b 本来并不唯一。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "reasoning"
+      ],
+      "method": [
+        "counterexample",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q43",
+    "title": "水平驻点不是极值：两个极值点如何在 a=1 合并",
+    "subtitle": "用 y=(1−x)e^x 与水平线 y=a 的交点，判断驻点的出现、合并和消失。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "用 y=(1−x)e^x 与水平线 y=a 的交点，判断驻点的出现、合并和消失。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 43,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      49
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第43题：用 y=(1−x)e^x 与水平线 y=a 的交点，判断驻点的出现、合并和消失。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions"
+      ],
+      "method": [
+        "parameter-analysis",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q44",
+    "title": "两零点合并成相切点：m=−1 的凸性临界",
+    "subtitle": "差函数两端趋于正无穷，参数决定它的谷底是否低于横轴。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "差函数两端趋于正无穷，参数决定它的谷底是否低于横轴。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 44,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      49,
+      50
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第44题：差函数两端趋于正无穷，参数决定它的谷底是否低于横轴。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "number-shape",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
   }
 ]
