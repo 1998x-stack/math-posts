@@ -165,3 +165,17 @@ def test_coalesced_product_is_not_a_valid_exponent_base(tmp_path):
         issue.get("reason") == "coalesced-product-exponent-base"
         for issue in audit["mathml_integrity"]["malformed_structure"]
     )
+
+
+
+def test_special_topic_html_never_leaks_tex_commands():
+    """Standalone chapters are not in posts.json but still need MathML semantic QA."""
+    from bs4 import BeautifulSoup
+    from audit_math_rendering import mathml_integrity
+    issues = {}
+    for path in (ROOT / "specials").rglob("*.html"):
+        soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+        broken = mathml_integrity(soup)["malformed_structure"]
+        if broken:
+            issues[str(path.relative_to(ROOT))] = broken[:4]
+    assert issues == {}, f"Broken special-article MathML: {issues}"
