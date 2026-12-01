@@ -42,3 +42,16 @@ figure svg{shape-rendering:geometricPrecision;text-rendering:optimizeLegibility}
 .article-knowledge-context a.context-type{background:#f4f1eb;border-color:#dcd2c6;color:#6d5547}
 .article-knowledge-context a:focus-visible{outline:2px solid #af6a4b}
 @media(max-width:480px){.article-knowledge-context{gap:6px}.article-knowledge-context .context-heading{width:100%}}
+
+
+/* Progressive mathematical typography: formula stays with the proof step. */
+.question .math-reviewed, .step-note + .math-reviewed, .math-reviewed {
+  max-width:100%;min-width:0;margin:.75rem 0 1.1rem;
+  padding:clamp(.55rem,1.6vw,.85rem);
+  border:1px solid #dcebe3;border-radius:11px;background:#f5faf7;
+}
+.math-reviewed .math-scroll {max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior-inline:contain;scrollbar-width:thin;padding:.15rem .15rem .35rem;}
+.math-reviewed math[display="block"] {width:max-content;min-width:100%;font-size:clamp(1.02rem,2.15vw,1.20rem);line-height:1.45;}
+.math-reviewed .math-scroll:focus-visible {outline:2px solid #17877a;outline-offset:2px;}
+@media(max-width:480px) {.math-reviewed{padding:.5rem}.math-reviewed math[display="block"]{font-size:1.02rem;}}
+@media print {.math-reviewed{background:#fff;break-inside:avoid}.math-reviewed .math-scroll{overflow:visible}.math-reviewed math[display="block"]{font-size:10pt;}}

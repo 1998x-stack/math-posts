@@ -28,6 +28,10 @@ def run():
     specials=json.loads((ROOT/'content/specials.json').read_text(encoding='utf-8'))
     special_landings=[f"specials/{item['slug']}/" for item in specials]
     pages=['','archive/','topics/','question-types/','papers/']+paper_paths+articles+derivative_pages+special_landings
+    # Source of truth for one-by-one browser QA: every built HTML, not only sample lessons.
+    every_html=[str(p.relative_to(SITE)).removesuffix('index.html') for p in sorted(SITE.rglob('*.html'))]
+    pages=list(dict.fromkeys([*pages,*every_html]))
+    math_geometry=[]
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=['--disable-dev-shm-usage'])
         try:
@@ -42,6 +46,40 @@ def run():
                     assert page.locator('h1').count()==1,(width,path,'H1')
                     assert page.locator('main').count()==1,(width,path,'main')
                     assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'),(width,path,'overflow')
+                    # Actual layout metrics on every HTML, including all specialist chapters.
+                    # Wide formulae may overflow *within* a scrollable math container,
+                    # but must never be clipped or force the whole document to overflow.
+                    rendered_math=page.evaluate("""() => {
+                      const all=[...document.querySelectorAll('math')], findings=[];
+                      let blocks=0, inlines=0, scrollable=0, minimumFont=1e9;
+                      for (let i=0; i<all.length; i++) {
+                        const n=all[i], r=n.getBoundingClientRect(), cs=getComputedStyle(n);
+                        const block=n.getAttribute('display')==='block';
+                        if (block) blocks++; else inlines++;
+                        const font=parseFloat(cs.fontSize);
+                        if (Number.isFinite(font)) minimumFont=Math.min(minimumFont,font);
+                        let sc=n.parentElement, canScroll=false, isClipped=false;
+                        for (let j=0; sc&&j<10; j++,sc=sc.parentElement) {
+                          const css=getComputedStyle(sc), box=sc.getBoundingClientRect();
+                          if (['auto','scroll'].includes(css.overflowX)) canScroll=true;
+                          if (['hidden','clip'].includes(css.overflowX) &&
+                              (r.left<box.left-3 || r.right>box.right+3)) isClipped=true;
+                          if (sc.tagName==='BODY') break;
+                        }
+                        if (canScroll) scrollable++;
+                        const issues=[];
+                        if (n.namespaceURI!=='http://www.w3.org/1998/Math/MathML') issues.push('namespace');
+                        if (r.width<2||r.height<2||!Number.isFinite(r.width)||!Number.isFinite(r.height)) issues.push('zero-size');
+                        if (isClipped) issues.push('clipped');
+                        if (!canScroll&&r.right>innerWidth+3) issues.push('offscreen-unscrollable');
+                        if (Number.isFinite(font)&&font<12.5) issues.push('tiny-font');
+                        if (issues.length) findings.push({index:i+1,issues,label:(n.getAttribute('aria-label')||n.textContent).slice(0,80)});
+                      }
+                      return {count:all.length,blocks,inlines,scrollable,
+                        minimumFont:minimumFont===1e9?null:minimumFont,issues:findings};
+                    }""")
+                    math_geometry.append({'path':path or 'index.html','viewport':width,**rendered_math})
+                    assert not rendered_math['issues'],(width,path,'MathML visual geometry',rendered_math['issues'][:4])
                     if path == '':
                         assert page.locator('#special-series').count()==1,(width,'special gallery')
                         assert page.locator('.special-card').count()==len(specials),(width,'special count')
@@ -142,5 +180,15 @@ def run():
                 page.close()
         finally:browser.close()
     server.shutdown()
+    # Full page-by-page visual geometry inventory, downloadable from GitHub Actions.
+    report=ROOT/'_audit'/'math-browser.json'
+    report.parent.mkdir(parents=True,exist_ok=True)
+    report.write_text(json.dumps({'schema_version':1,'pages':math_geometry,
+       'summary':{'viewports':[1440,768,390,360],'page_views':len(math_geometry),
+       'math_elements':sum(row['count'] for row in math_geometry),
+       'pages_with_problems':sum(bool(row['issues']) for row in math_geometry)}},
+       ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(f'MathML geometry OK: {len(math_geometry)} page views and '
+          f'{sum(row["count"] for row in math_geometry)} rendered MathML elements')
     print(f'Browser smoke OK: {len(pages)} pages ({len(articles)} articles, {len(public_papers)} public papers) x 4 viewport widths + facet navigation')
 if __name__=='__main__':run()
