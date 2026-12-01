@@ -333,7 +333,7 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
     <nav class="entry-strip" aria-label="探索方式"><div class="container entry-grid">
       <a href="#categories"><span class="entry-index">01 / SUBJECTS</span><strong>按知识点探索</strong><span>深入七大数学领域与先修知识 ↗</span></a>
       <a href="papers/"><span class="entry-index">02 / PAPERS</span><strong>按试卷与题号浏览</strong><span>学校 · 地区 · 一模 / 二模 ↗</span></a>
-       <a href="#reading-paths"><span class="entry-index">03 / PATHS</span><strong>按学习顺序阅读</strong><span>沿题目知识点逐步进阶 ↗</span></a>
+       <a href="#special-series"><span class="entry-index">03 / SERIES</span><strong>专题课程与压轴题</strong><span>导数 · 代数 · 几何 · 数论 ↗</span></a>
       <a href="#discover"><span class="entry-index">04 / INDEX</span><strong>直接查找一篇文章</strong><span>按关键词与主题筛选 ↗</span></a>
     </div></nav>
     <section class="container spotlight-section" aria-labelledby="spotlight-title">
