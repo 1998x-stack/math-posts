@@ -3,7 +3,7 @@ const configs={
  core:{a:1,range:[.04,3.5],domain:[.001,1,14],fn:(x,p)=>Math.log(p*x)-x,find:(p)=>[root(x=>Math.log(p*x)-x,.000001,1),root(x=>Math.log(p*x)-x,1,15)]},
  product:{a:1,range:[.02,5.1],domain:[.001,1,50],fn:(x,p)=>x*Math.exp(-x)-p,find:(p)=>[root(x=>x*Math.exp(-x)-p,.000001,1),root(x=>x*Math.exp(-x)-p,1,50)]},
  quadratic:{a:Math.SQRT1_2,range:[.18,1.45],domain:[.000001,Math.SQRT1_2,4],fn:(x,p)=>Math.log(x)-x*x+p,find:(p)=>[root(x=>Math.log(x)-x*x+p,.000001,Math.SQRT1_2),root(x=>Math.log(x)-x*x+p,Math.SQRT1_2,4)]},
- convex:{a:0,range:[-4.2,2.5],domain:[-10,0,10],fn:(x,p)=>Math.exp(x)-x-p,find:(p)=>[root(x=>Math.exp(x)-x-p,-10,0),root(x=>Math.exp(x)-x-p,0,10)]}
+ convex:{a:0,range:[-3.15,3.15],domain:[-10,0,10],fn:(x,p)=>Math.exp(x)-x-p,find:(p)=>[root(x=>Math.exp(x)-x-p,-10,0),root(x=>Math.exp(x)-x-p,0,10)]}
 };
 function root(f,a,b){let fa=f(a),fb=f(b);if(fa*fb>0)return NaN;for(let i=0;i<90;i++){const m=(a+b)/2,v=f(m);if(fa*v<=0){b=m;fb=v}else{a=m;fa=v}}return (a+b)/2}
 function plot(config,p,roots){const W=760,H=366,pad={l:56,r:22,t:18,b:58},[xmin,xmax]=config.range,ys=[];for(let i=0;i<=250;i++)ys.push(config.fn(xmin+(xmax-xmin)*i/250,p));const min=Math.min(0,...ys.filter(Number.isFinite)),max=Math.max(0,...ys.filter(Number.isFinite));const span=Math.max(.2,max-min),ymin=min-.14*span,ymax=max+.14*span;
