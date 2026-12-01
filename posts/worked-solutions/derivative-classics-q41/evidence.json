@@ -23,7 +23,8 @@
   },
   "answer": {
     "source_reference": "（1）对 x>0 成立，仅 x=1 取等；（2）k≤1。",
-    "independent_check": "（1）对 x>0 成立，仅 x=1 取等；（2）k≤1。"
+    "independent_check": "（1）对 x>0 成立，仅 x=1 取等；（2）k≤1。",
+    "official": "（1）对 x>0 成立，仅 x=1 取等；（2）k≤1。"
   },
   "editorial_note": "源卷给出差函数二阶求导法、导数分类法和参数分离法；本站补充端点右导数作为必要条件，再验证全区间充分性。",
   "visual": {
@@ -43,5 +44,10 @@
   },
   "publication": {
     "status": "published"
+  },
+  "qa": {
+    "source_checked": true,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
   }
 }
