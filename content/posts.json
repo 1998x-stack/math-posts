@@ -6207,5 +6207,329 @@
         "function-plot"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q13",
+    "title": "对数幂函数的双层最值：为什么参数只能取 1/e",
+    "subtitle": "先对 x 求极值，再对参数函数 a ln a 求极值，借助两层求导解决恒成立。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先对 x 求极值，再对参数函数 a ln a 求极值，借助两层求导解决恒成立。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 13,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      18,
+      19
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第13题先对 x 求极值，再对参数函数 a ln a 求极值，借助两层求导解决恒成"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q14",
+    "title": "恒成立与隐式零点：无需解根也能精确求最小值",
+    "subtitle": "分离参数后构造辅助函数，用零点满足的等式消去未知量，精确得到 −1/e²。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "分离参数后构造辅助函数，用零点满足的等式消去未知量，精确得到 −1/e²。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 14,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      19,
+      20
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第14题分离参数后构造辅助函数，用零点满足的等式消去未知量，精确得到 −1/e²。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "optimization"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q15",
+    "title": "导数建立余弦下界，再用裂项相消证明数列不等式",
+    "subtitle": "三问递进：函数最值、cosx≥1−x²/2、余弦和严格放缩与裂项。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "三问递进：函数最值、cosx≥1−x²/2、余弦和严格放缩与裂项。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 15,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      21,
+      22
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第15题三问递进：函数最值、cosx≥1−x²/2、余弦和严格放缩与裂项。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "sequences",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q16",
+    "title": "区间端点也随参数移动：双驻点决定最小值位置",
+    "subtitle": "因式分解得到 x=2 和 x=a，再依据区间 [0,a] 进行分类并反求参数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "因式分解得到 x=2 和 x=a，再依据区间 [0,a] 进行分类并反求参数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 16,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      22,
+      23
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第16题因式分解得到 x=2 和 x=a，再依据区间 [0,a] 进行分类并反求参"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q17",
+    "title": "存在性与全域排除：一个指数上界锁定 a 的最大值",
+    "subtitle": "先找可行点 x=0，再利用二次函数上界排除 a>1/2 的全部情况。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先找可行点 x=0，再利用二次函数上界排除 a>1/2 的全部情况。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 17,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      23,
+      24
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第17题先找可行点 x=0，再利用二次函数上界排除 a>1/2 的全部情况。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "reasoning"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q18",
+    "title": "隐式极值点的运动：反函数为什么能替代求根",
+    "subtitle": "构造 Hₛ 分析唯一峰顶，再从零点方程反解 s=Φ(x) 证明峰点随 s 递增。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "构造 Hₛ 分析唯一峰顶，再从零点方程反解 s=Φ(x) 证明峰点随 s 递增。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 18,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      24,
+      25
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第18题构造 Hₛ 分析唯一峰顶，再从零点方程反解 s=Φ(x) 证明峰点随 s "
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization",
+        "reasoning"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q19",
+    "title": "两驻点与一个端点：含参对数函数的最大值竞争",
+    "subtitle": "已知 x=1 是极值点，先消去 b，再判断第二驻点与右端点谁决定最大值。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "已知 x=1 是极值点，先消去 b，再判断第二驻点与右端点谁决定最大值。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 19,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      25,
+      26
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第19题已知 x=1 是极值点，先消去 b，再判断第二驻点与右端点谁决定最大值。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
   }
 ]

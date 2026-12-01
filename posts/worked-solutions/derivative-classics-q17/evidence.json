@@ -1,0 +1,57 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 17,
+    "pages": [
+      23,
+      24
+    ],
+    "school": "长沙长郡中学 · 2024届考前模拟",
+    "material": "user-uploaded private PDF, not public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "full question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：第（1）问先增后减；第（2）问证明见详解；第（3）问 a 最大值1/2。",
+    "independent_check": "a=1/2 时 g(x)≤−(e^x−1)²≤0，且 g(0)=0，取等点清楚。"
+  },
+  "editorial_note": "原卷提供【答案】【详解】，本文额外的教学步骤、独立核验与函数 SVG 是独立编写，不冒充原卷。",
+  "math_equations": [
+    "第一问求导",
+    "第二问构造差函数",
+    "先构造存在性",
+    "建立不含 x 的上界",
+    "配方排除更大参数"
+  ],
+  "visual": {
+    "type": "sampled standalone SVG + HTML parameter explorer",
+    "parameter_values": [
+      [
+        "a=0",
+        0
+      ],
+      [
+        "a=0.25",
+        0.25
+      ],
+      [
+        "临界 a=0.5",
+        0.5
+      ],
+      [
+        "a=0.6",
+        0.6
+      ]
+    ],
+    "default_value": 0.5,
+    "qa": "browser QA pending"
+  }
+}
