@@ -91,3 +91,17 @@ def test_full_repository_report_covers_every_registered_question():
     assert report["summary"]["registered"] == len(posts)
     assert {row["slug"] for row in report["articles"]} == {post["slug"] for post in posts}
     assert all(row["mathematical_truth_verified_by_this_audit"] is False for row in report["articles"])
+
+
+def test_legacy_viz_section_is_a_real_diagram_not_a_missing_svg(tmp_path):
+    """Q32 uses the older #viz anchor, with inline SVG outside a figure element."""
+    html = """
+    <section id="question"><p>讨论曲线的交点。</p></section>
+    <section id="solution"><ol><li><p class="step-note">使用方程验证。</p></li></ol></section>
+    <section id="viz"><div><svg role="img"><title>图像</title><desc>交点</desc></svg></div></section>
+    """
+    _, post = _fixture(tmp_path, html, concepts=["analytic-geometry"])
+    row = audit_post(tmp_path, post)
+    assert row["visualization"]["inline_svg_count"] == 1
+    assert row["visualization"]["missing_inline_svg"] is False
+    assert "analytic-geometry-missing-inline-svg" not in row["issue_codes"]
