@@ -1,0 +1,47 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 38,
+    "pages": [
+      44,
+      45,
+      46
+    ],
+    "school": "广东东莞高级中学 三模",
+    "material": "user-uploaded PDF; not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-uploaded-PDF-text",
+    "checked_elements": [
+      "all subparts",
+      "functions and domains",
+      "inequality signs",
+      "reference answer"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）y=1；（2）当且仅当 m=0 存在；（3）不等式严格成立。",
+    "independent_check": "m=0 时 f(x)=ln x，三项等比数的对数成等差。；m=−1，x₁=1,x₂=2 时端点斜率平均 11/8>ln2+1/2。"
+  },
+  "editorial_note": "题源与独立推导分开；绘图与延伸解释为本站补充。",
+  "diagrams": {
+    "count": 8,
+    "files": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/structure.svg",
+      "assets/comparison.svg",
+      "assets/auxiliary.svg",
+      "assets/verification.svg",
+      "assets/transfer.svg"
+    ],
+    "qa": "Browser and CI verification pending"
+  },
+  "publication": {
+    "status": "published",
+    "reference_pdf_public_url": null
+  }
+}
