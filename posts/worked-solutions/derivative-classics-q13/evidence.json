@@ -1,0 +1,57 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 13,
+    "pages": [
+      18,
+      19
+    ],
+    "school": "河北衡水中学 · 2024届高三押题",
+    "material": "user-uploaded private PDF, not public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "full question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：第（1）问峰点 x=√e；第（2）问 a=1/e。",
+    "independent_check": "当 a=1/e 时，最低点 x=e^e 且 fmin=−1；当 a>1，函数靠近0无下界。"
+  },
+  "editorial_note": "原卷提供【答案】【详解】，本文额外的教学步骤、独立核验与函数 SVG 是独立编写，不冒充原卷。",
+  "math_equations": [
+    "换底与导数",
+    "当 a=2",
+    "排除 a>1",
+    "处理 0<a<1",
+    "再次对参数求导"
+  ],
+  "visual": {
+    "type": "sampled standalone SVG + HTML parameter explorer",
+    "parameter_values": [
+      [
+        "a=2",
+        2
+      ],
+      [
+        "a=1/e",
+        0.36787944117144233
+      ],
+      [
+        "a=0.7",
+        0.7
+      ],
+      [
+        "a=1.5",
+        1.5
+      ]
+    ],
+    "default_value": 2,
+    "qa": "browser QA pending"
+  }
+}

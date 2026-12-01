@@ -192,7 +192,14 @@
             "derivative-classics-q08",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "songjiang-2023-mock-q19"
+            "songjiang-2023-mock-q19",
+            "derivative-classics-q13",
+            "derivative-classics-q14",
+            "derivative-classics-q15",
+            "derivative-classics-q16",
+            "derivative-classics-q17",
+            "derivative-classics-q18",
+            "derivative-classics-q19"
           ],
           "outcomes": [
             "用导数判断单调区间",

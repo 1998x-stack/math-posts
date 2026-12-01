@@ -1,0 +1,65 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 18,
+    "pages": [
+      24,
+      25
+    ],
+    "school": "长沙长郡中学 · 2024届高三一模",
+    "material": "user-uploaded private PDF, not public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "full question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：第一问严格递减；第二问存在唯一极大值点且位置函数递增。",
+    "independent_check": "s=3 时 g(s)≈1.5936；s=4 时 g(s)≈2.8214，均满足 s−2<g(s)<s−1。"
+  },
+  "editorial_note": "原卷提供【答案】【详解】，本文额外的教学步骤、独立核验与函数 SVG 是独立编写，不冒充原卷。",
+  "math_equations": [
+    "求导提取恒正部分",
+    "第一问 s≤2",
+    "第二问唯一零点",
+    "隐式零点反解参数",
+    "证明 Φ 严格递增"
+  ],
+  "visual": {
+    "type": "sampled standalone SVG + HTML parameter explorer",
+    "parameter_values": [
+      [
+        "s=1.5",
+        1.5
+      ],
+      [
+        "s=2",
+        2
+      ],
+      [
+        "s=2.5",
+        2.5
+      ],
+      [
+        "s=3",
+        3
+      ],
+      [
+        "s=4",
+        4
+      ],
+      [
+        "s=5",
+        5
+      ]
+    ],
+    "default_value": 3,
+    "qa": "browser QA pending"
+  }
+}

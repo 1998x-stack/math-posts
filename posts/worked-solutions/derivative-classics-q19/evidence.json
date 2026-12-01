@@ -1,0 +1,65 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 19,
+    "pages": [
+      25,
+      26
+    ],
+    "school": "长沙雅礼中学 · 2024届3月测试",
+    "material": "user-uploaded private PDF, not public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "full question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）1/2 是极大值点、1 是极小值点；（2）a=−2 或 1/(e−2)。",
+    "independent_check": "a=−2 时 f(1)=1；a=1/(e−2) 时 f(e)=1，内部局部峰顶低于1。"
+  },
+  "editorial_note": "原卷提供【答案】【详解】，本文额外的教学步骤、独立核验与函数 SVG 是独立编写，不冒充原卷。",
+  "math_equations": [
+    "已知极值点先消参",
+    "第一问 a=1",
+    "第二问 a<0",
+    "第二问 0<a<1/2",
+    "第二问 a>1/2"
+  ],
+  "visual": {
+    "type": "sampled standalone SVG + HTML parameter explorer",
+    "parameter_values": [
+      [
+        "a=−2",
+        -2
+      ],
+      [
+        "a=0.2",
+        0.2
+      ],
+      [
+        "a=0.3",
+        0.3
+      ],
+      [
+        "a=0.5",
+        0.5
+      ],
+      [
+        "a=1/(e−2)",
+        1.3922111911773332
+      ],
+      [
+        "a=2",
+        2
+      ]
+    ],
+    "default_value": 1.3922111911773332,
+    "qa": "browser QA pending"
+  }
+}
