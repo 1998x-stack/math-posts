@@ -562,3 +562,19 @@
 @media print{
   .special-card{break-inside:avoid}
 }
+
+/* Search also discovers authored chapter pages without mixing them into exam facets. */
+.special-matches{margin:22px 0 26px;padding:22px;border:1px solid var(--home-line);background:#f5f8f3;border-radius:10px}
+.special-matches[hidden]{display:none!important}
+.special-match-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:13px}
+.special-match-head h3{margin:0;font-size:19px;color:#265951}
+.special-match-head span{font-size:11px;color:#607d72;white-space:nowrap}
+.special-match-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.special-match-card{min-width:0;background:#fffefb;padding:14px 15px;border:1px solid #d8e5dd;border-radius:7px}
+.special-match-card small{display:block;color:#7f9184;font-size:10px;font-weight:700;line-height:1.5}
+.special-match-card h4{margin:5px 0;font-size:15px;line-height:1.5}
+.special-match-card h4 a{color:#24675f;text-underline-offset:.18em;overflow-wrap:anywhere}
+.special-match-card p{margin:0;color:#688077;font-size:11px;line-height:1.7}
+.special-search-hint{margin:13px 0 0;color:#60776f;font-size:11px;line-height:1.7}
+@media(max-width:620px){.special-matches{padding:15px}.special-match-list{grid-template-columns:1fr}}
+@media print{.special-matches{display:none}}
