@@ -113,8 +113,13 @@ def mathml_integrity(soup: BeautifulSoup) -> dict:
                         "actual_element_children": len(children),
                     })
                 elif tag_name == "mfrac" and any(
-                    child.name == "mo" and child.get_text(strip=True) in
-                    {"", " ", ",", ";", ")", "(", "}", "{", "⇒", "→"}
+                    (
+                        child.name == "mo" and child.get_text(strip=True) in
+                        {"", " ", ",", ";", ")", "(", "}", "{", "⇒", "→",
+                         "+", "=", "<", ">", "≤", "≥"}
+                    ) or (
+                        child.name == "mrow" and not child.find(True)
+                    )
                     for child in children
                 ):
                     # A fraction containing only punctuation in a numerator or
