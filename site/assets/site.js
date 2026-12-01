@@ -171,11 +171,19 @@
     const results = document.querySelector('[data-special-results]');
     const count = document.querySelector('[data-special-count]');
     if (!section || !results) return;
-    const terms = normalized(input.value).split(/\s+/).filter(Boolean);
+    // A small, explicit synonym normalization is safer than fabricating exam tags.
+    const searchText = value => normalized(value).replace(/最佳/g, '最优');
+    const terms = searchText(input.value).split(/\s+/).filter(Boolean);
     const activeFilters = Boolean(select && select.value) || facetSelects.some(control => Boolean(control.value));
     const matching = terms.length && !activeFilters ? specials.filter(item => {
-      const haystack = normalized([item.title, item.description, item.series].join(' '));
+      const haystack = searchText([item.title, item.description, item.series, item.series_description].join(' '));
       return terms.every(term => haystack.includes(term));
+    }).sort((a, b) => {
+      const score = item => terms.reduce((sum, term) =>
+        sum + (searchText(item.title).includes(term) ? 8 : 0)
+            + (searchText(item.description).includes(term) ? 4 : 0)
+            + (searchText(item.series).includes(term) ? 2 : 0), 0);
+      return score(b) - score(a);
     }) : [];
     const shown = matching.slice(0, 6);
     results.replaceChildren(...shown.map(item => {
