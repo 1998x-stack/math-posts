@@ -67,7 +67,7 @@ return{svg:'',msg:''}
 $$('[data-interactive]').forEach(panel=>{
 const kind=panel.dataset.interactive,input=$('input[type=range]',panel),chart=$('svg[data-chart]',panel),readout=$('[data-readout]',panel),fallback=$('[data-static-fallback]',panel);
 if(!input||!chart||!readout)return;
-function draw(){const result=render(kind,Number(input.value));chart.innerHTML=result.svg;readout.textContent=result.msg;chart.hidden=false;if(fallback)fallback.hidden=true}
+function draw(){const result=render(kind,Number(input.value));chart.innerHTML=result.svg;readout.textContent=result.msg;chart.removeAttribute('hidden');if(fallback)fallback.hidden=true}
 input.addEventListener('input',draw);
 $$('button[data-value]',panel).forEach(btn=>btn.addEventListener('click',()=>{input.value=btn.dataset.value;draw();input.focus()}));
 draw();
