@@ -165,7 +165,12 @@
             "derivative-classics-q25",
             "derivative-classics-q27",
             "derivative-classics-q28",
-            "derivative-classics-q29"
+            "derivative-classics-q29",
+            "derivative-classics-q35",
+            "derivative-classics-q36",
+            "derivative-classics-q37",
+            "derivative-classics-q38",
+            "derivative-classics-q39"
           ],
           "outcomes": [
             "用平均变化率理解瞬时变化率",
@@ -213,7 +218,12 @@
             "derivative-classics-q26",
             "derivative-classics-q27",
             "derivative-classics-q28",
-            "derivative-classics-q29"
+            "derivative-classics-q29",
+            "derivative-classics-q35",
+            "derivative-classics-q36",
+            "derivative-classics-q37",
+            "derivative-classics-q38",
+            "derivative-classics-q39"
           ],
           "outcomes": [
             "用导数判断单调区间",

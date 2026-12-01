@@ -1,0 +1,45 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 39,
+    "pages": [
+      46
+    ],
+    "school": "辽宁省实验中学 2024届高三考前模拟",
+    "material": "user-uploaded PDF; not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-uploaded-PDF-text",
+    "checked_elements": [
+      "all subparts",
+      "functions and domains",
+      "inequality signs",
+      "reference answer"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：a=−3/2，b=−3；（1）6x+2y−1=0；（2）极小值 −3，极大值 15e⁻³。",
+    "independent_check": "将参数代回两个导数条件均满足。；切线与曲线差为 (x−1)²(x+1/2)，所以 x=1 是二重交点。"
+  },
+  "editorial_note": "原 PDF 中间计算 f(1) 误写为 −3/2；本站按独立计算校正为 −5/2，并保留原卷最终切线结论。",
+  "diagrams": {
+    "count": 8,
+    "files": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/structure.svg",
+      "assets/comparison.svg",
+      "assets/auxiliary.svg",
+      "assets/verification.svg",
+      "assets/transfer.svg"
+    ],
+    "qa": "Browser and CI verification pending"
+  },
+  "publication": {
+    "status": "published",
+    "reference_pdf_public_url": null
+  }
+}
