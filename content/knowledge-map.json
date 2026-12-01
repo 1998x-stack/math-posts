@@ -213,7 +213,12 @@
             "derivative-classics-q26",
             "derivative-classics-q27",
             "derivative-classics-q28",
-            "derivative-classics-q29"
+            "derivative-classics-q29",
+            "derivative-classics-q45",
+            "derivative-classics-q46",
+            "derivative-classics-q47",
+            "derivative-classics-q48",
+            "derivative-classics-q49"
           ],
           "outcomes": [
             "用导数判断单调区间",
