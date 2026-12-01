@@ -59,6 +59,13 @@ jobs:
           path: _audit/svg-audit.json
       - name: Browser smoke and static 3D fallbacks
         run: python scripts/browser_smoke.py
+      - name: Upload complete page-by-page browser MathML geometry inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-math-geometry-audit
+          path: _audit/math-browser.json
+          if-no-files-found: warn
       - name: Upload validated site
         if: success()
         uses: actions/upload-artifact@v4
