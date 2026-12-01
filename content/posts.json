@@ -8208,5 +8208,53 @@
         "coordinate-plane"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q55",
+    "title": "递推数列下降幅度为何缩小：导数与离散凸性",
+    "subtitle": "同一个差函数 m(x)=h(x)−x 连续解决两个不等式",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 22,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "从参数单调性到离散凸性：递推数列从第二项下降、下降幅度不断减小。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 55,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      61,
+      62
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "递推函数 h 与位移差 m 共同控制数列变化"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "sequences",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
   }
 ]
