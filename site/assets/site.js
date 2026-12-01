@@ -171,7 +171,7 @@
     const results = document.querySelector('[data-special-results]');
     const count = document.querySelector('[data-special-count]');
     if (!section || !results) return;
-    const terms = normalized(input.value).split(/\\s+/).filter(Boolean);
+    const terms = normalized(input.value).split(/\s+/).filter(Boolean);
     const activeFilters = Boolean(select && select.value) || facetSelects.some(control => Boolean(control.value));
     const matching = terms.length && !activeFilters ? specials.filter(item => {
       const haystack = normalized([item.title, item.description, item.series].join(' '));
