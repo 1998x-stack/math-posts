@@ -81,6 +81,7 @@ def series_search_records(root, series):
                 "title": title,
                 "description": description,
                 "series": item["title"],
+                "series_description": item["description"],
                 "url": url,
                 "is_series_index": page == "index.html",
             })
