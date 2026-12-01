@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 42,
+    "pages": [
+      48,
+      49
+    ],
+    "school": "江西抚州临川一中 · 2024届5月训练",
+    "material": "user-uploaded private PDF; no public download URL",
+    "checksum_sha256": "375c40bcb5f176576841cad38f1d520350ab17bf6d831e4508d480fdab188e9c"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-text-and-rendered-pages",
+    "checked_elements": [
+      "full problem",
+      "domain and parameters",
+      "reference solution",
+      "endpoint conditions"
+    ]
+  },
+  "answer": {
+    "source_reference": "原题仅能得到 b=−a 且 a≠0；如果额外补充 f(0)=2，则 a=1，b=−1，并能证明第二问。",
+    "independent_check": "现存题干只有 f′(0)=0，故只能得到 b=−a 且 a≠0；另加f(0)=2才确定 a=1,b=−1。",
+    "official": "题源参考解析给出 a=1,b=-1，但可见题干缺 f(0)=2；该结果仅在补充条件下成立。"
+  },
+  "editorial_note": "源PDF第48页题干未提供 f(0)=2，但第49页详解使用此条件。依本仓库源题校正规则置 draft，并明确区分补充条件后的证明。",
+  "visual": {
+    "count": 8,
+    "assets": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/family.svg",
+      "assets/experiment.svg",
+      "assets/threshold.svg",
+      "assets/parameter.svg",
+      "assets/roadmap.svg"
+    ],
+    "source": "original mathematical curves sampled on stated numerical domains",
+    "qa": "static validation completed; browser/CI check pending"
+  },
+  "publication": {
+    "status": "draft"
+  },
+  "qa": {
+    "source_checked": false,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
+  }
+}
