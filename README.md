@@ -16,7 +16,17 @@
 
 ## 仓库结构
 
-`skills/math-visual-posts/` 是 canonical 数学题解 Skill（PDF 校对、MathML、SVG、Three.js、浏览器 QA）。`posts/` 是逐题 Post；`content/` 定义试卷题型、七大领域知识地图（先修关系、难度、能力目标与例题映射）、发布状态和阅读路径；`scripts/` 生成静态站点；`site/assets/` 承载 CSS 与 JS。
+`skills/math-visual-posts/` 是 canonical 数学题解 Skill（PDF 校对、MathML、SVG、Three.js、浏览器 QA）。`posts/` 保存逐题 Post；`specials/` 保存独立专题课程；`content/` 管理试卷、知识地图、标签、发布状态与阅读路径；`scripts/` 构建静态站点；`site/assets/` 承载全站 CSS 与 JS。
+
+| 维护对象 | 唯一入口 | 发布规则 |
+|---|---|---|
+| 试卷题目 | `content/posts.json` + `posts/<category>/<slug>/` | 仅 `published` 进入网站；原题与独立推导分开注明 |
+| 专题课程 | [`content/specials.json`](content/specials.json) + [`specials/`](specials/) | `pages` 显式列出公开 HTML，`asset_dirs` 限制静态资源；不复制证据或编写脚本 |
+| 学习路线与知识结构 | `content/reading_paths.json`、`content/knowledge-map.json` | 只引用已公开题目 |
+| 首页与页面生成 | [`scripts/build_site.py`](scripts/build_site.py) | 专题首页卡片由同一清单自动生成，避免重复硬编码 |
+| 质量守门 | `tests/`、`scripts/validate_site.py`、`scripts/browser_smoke.py` | 构建、链接、数学排版、移动端和交互经 CI 验证后合并 |
+
+**专题阅读：** [导数五大母题](https://1998x-stack.github.io/math-posts/specials/derivative-master-problems/) · [双零点偏移](https://1998x-stack.github.io/math-posts/specials/derivative-zero-offset/) · [椭圆七证](https://1998x-stack.github.io/math-posts/specials/ellipse-triangle/) · [几何变换](https://1998x-stack.github.io/math-posts/specials/geometry-transformations/) · [代数结构](https://1998x-stack.github.io/math-posts/specials/algebra-structures/) · [数论](https://1998x-stack.github.io/math-posts/specials/number-theory/)
 
 ## 本地运行
 
