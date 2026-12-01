@@ -6531,5 +6531,244 @@
         "function-plot"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q20",
+    "title": "从驻点到端点：三次函数的最大值竞争",
+    "subtitle": "真正改变最大值归属的是 a=4，而非驻点进入区间的 a=12。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "真正改变最大值归属的是 a=4，而非驻点进入区间的 a=12。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 20,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      26,
+      27
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第20题：真正改变最大值归属的是 a=4，而非驻点进入区间的 a=12。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q21",
+    "title": "双变量割线不等式：用比例换元锁定临界参数",
+    "subtitle": "从割线斜率差商到一个辅助函数，解释为什么参数下界是 −12。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 23,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "从割线斜率差商到一个辅助函数，解释为什么参数下界是 −12。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 21,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      27,
+      28
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第21题：从割线斜率差商到一个辅助函数，解释为什么参数下界是 −12。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions",
+        "reasoning"
+      ],
+      "method": [
+        "algebraic-transform",
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q22",
+    "title": "存在极值点的真正条件：导数必须变号",
+    "subtitle": "对数与根号的严格比较，以及参数水平线与辅助函数值域的关系。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 22,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "对数与根号的严格比较，以及参数水平线与辅助函数值域的关系。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 22,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      28,
+      29
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第22题：对数与根号的严格比较，以及参数水平线与辅助函数值域的关系。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q23",
+    "title": "指数曲线与直线的切线边界：恒成立参数 a≤1",
+    "subtitle": "第（1）问研究整条实轴；第（2）问只看右半轴，临界值来自端点切线斜率。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "第（1）问研究整条实轴；第（2）问只看右半轴，临界值来自端点切线斜率。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 23,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      29,
+      30
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第23题：第（1）问研究整条实轴；第（2）问只看右半轴，临界值来自端点切线斜率。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q24",
+    "title": "临界参数为什么是 2：固定点附近的三层导数",
+    "subtitle": "所有曲线在 (1,0) 处具有水平切线，但只有 a≥2 才在右半轴严格为负。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "所有曲线在 (1,0) 处具有水平切线，但只有 a≥2 才在右半轴严格为负。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 24,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      30,
+      31
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第24题：所有曲线在 (1,0) 处具有水平切线，但只有 a≥2 才在右半轴严格为负。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions",
+        "reasoning"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
   }
 ]

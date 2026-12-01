@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 20,
+    "pages": [
+      26,
+      27
+    ],
+    "school": "湖南长沙雅礼中学 · 2024届高三一模",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "complete question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）y=5；（2）0<a<4 时最大值 8−a；a≥4 时最大值 a。",
+    "independent_check": "a=4 时 f(0)=f(2)=4；a=2 时右端点值 6 最大；a=9 时左端点值 9 最大。"
+  },
+  "editorial_note": "题干与原PDF【答案】依据用户上传的解析版；原卷解析之外的教学步骤、原创函数SVG与参数实验均属本站独立补充。",
+  "math_equations": [
+    "利用极值点条件求 a",
+    "代入切点而不是已知极值点",
+    "写出切线",
+    "第（2）问找正半轴驻点",
+    "比较两个端点",
+    "代数作差提供无导数证明"
+  ],
+  "visual": {
+    "type": "standalone function SVG + offline parameter-driven SVG",
+    "default_value": 4,
+    "parameter_values": [
+      2,
+      4,
+      9,
+      14
+    ],
+    "qa": "browser QA pending"
+  }
+}
