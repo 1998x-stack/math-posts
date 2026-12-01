@@ -21,7 +21,11 @@ def run():
         item['paper_id']==paper['id'] and item['status']=='published' for item in posts
     )]
     paper_paths=[f"papers/{paper['id']}/" for paper in public_papers]
-    pages=['','archive/','topics/','question-types/','papers/']+paper_paths+articles
+    derivative='specials/derivative-master-problems/'
+    derivative_pages=([derivative]+[
+        derivative+file.name for file in sorted((SITE/derivative).glob('0*.html'))
+    ]) if (SITE/derivative).is_dir() else []
+    pages=['','archive/','topics/','question-types/','papers/']+paper_paths+articles+derivative_pages
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=['--disable-dev-shm-usage'])
         try:
@@ -36,6 +40,13 @@ def run():
                     assert page.locator('h1').count()==1,(width,path,'H1')
                     assert page.locator('main').count()==1,(width,path,'main')
                     assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'),(width,path,'overflow')
+                    if path.startswith(derivative) and path.endswith('.html'):
+                        assert page.locator('math[display="block"]').count()>=3,(width,path,'derivative MathML')
+                        assert page.locator('math').evaluate_all(
+                            "(nodes)=>nodes.every(n=>n.namespaceURI==='http://www.w3.org/1998/Math/MathML' && n.getBoundingClientRect().width>0)"
+                        ),(width,path,'MathML dimensions')
+                        assert page.locator('svg[data-chart]').is_visible(),(width,path,'live SVG chart')
+                        assert page.locator('[data-readout]').count()==1,(width,path,'live calculation')
                     if path.startswith('papers/') and path != 'papers/':
                         assert page.locator('.paper-question').count() >= 1,(width,path,'paper entries')
                         assert page.locator('.paper-question-number').evaluate_all(
@@ -62,6 +73,18 @@ def run():
                             assert not scene.locator('canvas').is_visible(),(width,path,'canvas hidden when CDN unavailable')
                         if 'q17' in path:
                             assert page.locator('.scene-controls input').count()==0,(width,path,'no inert tetrahedron sliders')
+                # The exact threshold buttons must not be rounded to a slider step.
+                if width in (1440,390) and derivative_pages:
+                    checks=[
+                        ('01-parameter-root-count.html',2,'不同正实根 2 个'),
+                        ('02-sharp-inequality.html',2,'< 0'),
+                        ('04-exponential-logarithmic.html',2,'不同正实根 1 个'),
+                        ('05-tangents-from-point.html',1,'切线 1 条')
+                    ]
+                    for file,index,fragment in checks:
+                        page.goto(host+derivative+file,wait_until='domcontentloaded')
+                        page.locator('button[data-value]').nth(index).click()
+                        assert fragment in page.locator('[data-readout]').inner_text(),(width,file,'exact threshold',fragment)
                 # Actual facet interactions (not only static HTML) plus browser Back.
                 if width in (1440,390):
                     page.goto(host,wait_until='domcontentloaded')

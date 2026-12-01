@@ -1,0 +1,15 @@
+{
+  "slug": "04-exponential-logarithmic",
+  "title": "指数方程与最优上界",
+  "origin": "original pedagogical problems based on conversation 2026-12-01",
+  "original_exam": false,
+  "official_solution": false,
+  "math_checks": {
+    "domain_checked": true,
+    "parameters_checked": true,
+    "strict_inequality_checked": true,
+    "proof_in_article": true
+  },
+  "key_claim": "面对指数中出现变量与参数互换位置的方程，优先取对数后对两边除以正数 ax，从而用单个函数 h(t)=ln t/t 统一研究。",
+  "notes": "Original teaching material; interactively generated samples are not substitutes for proof."
+}
