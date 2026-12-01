@@ -26,6 +26,8 @@
 | 首页与页面生成 | [`scripts/build_site.py`](scripts/build_site.py) | 专题首页卡片由同一清单自动生成，避免重复硬编码 |
 | 质量守门 | `tests/`、`scripts/validate_site.py`、`scripts/browser_smoke.py` | 构建、链接、数学排版、移动端和交互经 CI 验证后合并 |
 
+**专题搜索与分享：** 首页关键词搜索可同时发现试卷题解与独立专题章节；题型、试卷来源等筛选只作用于试卷题库。专题页面的 canonical、Open Graph 元数据与搜索索引由构建脚本从已登记的专题 HTML 自动生成，编辑时不必逐篇维护重复的公开 URL。`specials-search.json` 仅包含已显式登记的公开页面，不读取 `source/` 和 `evidence.json`。
+
 **专题阅读：** [导数五大母题](https://1998x-stack.github.io/math-posts/specials/derivative-master-problems/) · [双零点偏移](https://1998x-stack.github.io/math-posts/specials/derivative-zero-offset/) · [椭圆七证](https://1998x-stack.github.io/math-posts/specials/ellipse-triangle/) · [几何变换](https://1998x-stack.github.io/math-posts/specials/geometry-transformations/) · [代数结构](https://1998x-stack.github.io/math-posts/specials/algebra-structures/) · [数论](https://1998x-stack.github.io/math-posts/specials/number-theory/)
 
 ## 本地运行

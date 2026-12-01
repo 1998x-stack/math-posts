@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 import argparse
 import importlib.util,json,sys,re
 from urllib.parse import urlparse,urljoin,unquote
-from build_site import ROOT,data,DEFAULT_URL,article_url,archive_page_count,archive_page_url,ARCHIVE_PAGE_SIZE,HOME_PAGE_SIZE,load_specials
+from build_site import ROOT,data,DEFAULT_URL,article_url,archive_page_count,archive_page_url,ARCHIVE_PAGE_SIZE,HOME_PAGE_SIZE,load_specials,enrich_special_head,series_search_records
 from sync_skills import run as check_mirrors
 
 BAD_COPY=['原创图解 · 单文件离线 HTML','用直觉 → 图示 → 数学 → 工程实现，理解残差网络 · 参考 Colah 风格，非原文翻译','原创教程 · 单 HTML 文件','参考 Colah 风格，非原文翻译','原创 SVG，可在浏览器内放大','图形均为独立绘制的 SVG，可无损放大','文章中的教学简化已单独注明']
@@ -50,7 +50,7 @@ def source_articles(root=ROOT):
 def published_site(out:Path,base:str=DEFAULT_URL,require_pdfs:bool=False):
     cats,posts,_=data(ROOT)
     pub=[p for p in posts if p['status']=='published']
-    expect=['index.html','archive/index.html','topics/index.html','question-types/index.html','404.html','sitemap.xml','feed.xml','posts.json','robots.txt']+[f'categories/{c["slug"]}/index.html' for c in cats]+[article_url(p)+'index.html' for p in pub]
+    expect=['index.html','archive/index.html','topics/index.html','question-types/index.html','404.html','sitemap.xml','feed.xml','posts.json','specials-search.json','robots.txt']+[f'categories/{c["slug"]}/index.html' for c in cats]+[article_url(p)+'index.html' for p in pub]
     expect += [archive_page_url(i)+'index.html' for i in range(2,archive_page_count(posts)+1)]
     papers=json.loads((ROOT/'content/papers.json').read_text(encoding='utf-8'))
     public_papers=[paper for paper in papers if any(p['paper_id']==paper['id'] and p['status']=='published' for p in posts)]
@@ -65,7 +65,16 @@ def published_site(out:Path,base:str=DEFAULT_URL,require_pdfs:bool=False):
         for page in item['pages']:
             path=f'specials/{slug}/{page}'
             expect.append(path)
-            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Changed special page: {path}'
+            url=f'specials/{slug}/'+('' if page=='index.html' else page)
+            canonical=base.rstrip('/')+'/'+url
+            original=(ROOT/path).read_text(encoding='utf-8')
+            published=(out/path).read_text(encoding='utf-8')
+            assert published==enrich_special_head(original,canonical,item['description']),f'Unexpected special page mutation: {path}'
+            head=BeautifulSoup(published,'html.parser').head
+            assert len(head.select('link[rel="canonical"]'))==1,(path,'canonical count')
+            assert head.select_one('link[rel="canonical"]')['href']==canonical,(path,'canonical URL')
+            assert len(head.select('meta[property="og:url"]'))==1,(path,'OpenGraph URL')
+            assert head.select_one('meta[property="og:url"]')['content']==canonical,(path,'OpenGraph canonical mismatch')
             special_urls.append(f'specials/{slug}/'+('' if page=='index.html' else page))
         for folder in item['asset_dirs']:
             source=src/folder
@@ -75,6 +84,9 @@ def published_site(out:Path,base:str=DEFAULT_URL,require_pdfs:bool=False):
             assert expected_files==public_files,f'Missing or extra assets: {slug}/{folder}'
             for rel in expected_files:
                 assert (source/rel).read_bytes()==(published/rel).read_bytes(),f'Changed asset: {slug}/{folder}/{rel}'
+    indexed=json.loads((out/'specials-search.json').read_text(encoding='utf-8'))
+    assert indexed==series_search_records(ROOT,specials),'Specialty search index differs from declared public pages'
+    assert len({x['url'] for x in indexed})==len(indexed),'Duplicate specialty search URLs'
     home_soup=BeautifulSoup((out/'index.html').read_text(encoding='utf-8'),'html.parser')
     sections=home_soup.select('#special-series')
     assert len(sections)==1,'Require one homepage specialty gallery'

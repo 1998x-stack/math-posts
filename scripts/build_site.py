@@ -21,9 +21,11 @@ from xml.etree import ElementTree as ET
 if __package__:
     from .related_posts import enrich_article_related, load_reading_paths
     from .atlas import load_atlas, build_papers_index, build_paper_detail
+    from .special_metadata import enrich_special_head, series_search_records
 else:
     from related_posts import enrich_article_related, load_reading_paths
     from atlas import load_atlas, build_papers_index, build_paper_detail
+    from special_metadata import enrich_special_head, series_search_records
 
 ROOT=Path(__file__).resolve().parents[1]
 DEFAULT_URL='https://1998x-stack.github.io/math-posts/'
@@ -366,6 +368,7 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
         <button type="button" class="facet-reset" data-filter-reset>清除筛选</button>
         <span class="visible-count" aria-live="polite" data-visible-count>共 {count} 篇文章</span>
       </div>
+      <section class="special-matches" data-special-search hidden aria-labelledby="special-results-heading"><div class="special-match-head"><h3 id="special-results-heading">专题课程匹配</h3><span data-special-count></span></div><div class="special-match-list" data-special-results></div><p class="special-search-hint">专题课程按关键词匹配；试卷来源、答题形式等筛选只作用于下方题库。</p></section>
       <div class="index-list" data-post-grid data-page-size="{HOME_PAGE_SIZE}">{''.join(search_cards)}</div>
       <p class="empty-result" hidden data-no-results>没有找到匹配的文章。试试更简短的关键词，或清除筛选条件。</p>
       <div class="index-footer"><nav class="pagination" data-home-pagination aria-label="文章索引分页" hidden></nav><a href="archive/">查看完整时间归档 ↗</a></div>
@@ -657,8 +660,11 @@ def build_specials(root:Path,out:Path,base:str):
         dst=out/'specials'/slug
         dst.mkdir(parents=True,exist_ok=True)
         for name in item['pages']:
-            shutil.copy2(src/name,dst/name)
-            urls.append(url_join(base,f'specials/{slug}/'+('' if name=='index.html' else name)))
+            route=f'specials/{slug}/'+('' if name=='index.html' else name)
+            source=(src/name).read_text(encoding='utf-8')
+            transformed=enrich_special_head(source,url_join(base,route),item['description'])
+            (dst/name).write_text(transformed,encoding='utf-8')
+            urls.append(url_join(base,route))
         for d in item['asset_dirs']:
             shutil.copytree(src/d,dst/d)
     return urls,render_special_gallery(series)
@@ -712,6 +718,7 @@ def build(root:Path,out:Path,base:str):
               'facet_terms':' '.join(facet_tokens[tag] for values in p['facets'].values() for tag in values)}
             for p in ordered]
     write(out,'posts.json',json.dumps(search,ensure_ascii=False,indent=2)+'\n')
+    write(out,'specials-search.json',json.dumps(series_search_records(root,load_specials(root)),ensure_ascii=False,separators=(',',':'))+'\n')
     urls=[base]+[url_join(base,archive_page_url(i)) for i in range(1,archive_page_count(posts)+1)]+[url_join(base,'topics/'),url_join(base,'question-types/'),url_join(base,'papers/')]+[url_join(base,f'papers/{paper["id"]}/') for paper in public_papers]+[url_join(base,f'categories/{c["slug"]}/') for c in categories]+[url_join(base,article_url(p)) for p in published]
     urls.extend(special_urls)
     sitemap=''.join(f'<url><loc>{X(u)}</loc></url>' for u in urls)

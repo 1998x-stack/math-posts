@@ -49,6 +49,7 @@
   });
   let page = Math.max(1, Number.parseInt(args.get('page'), 10) || 1);
   let catalogue = null;
+  let specials = [];
   let pending = null;
 
   function element(tag, cls, value) {
@@ -165,6 +166,38 @@
     addButton('下一页 →', page + 1, 'page-control', page === totalPages, false);
   }
 
+  function renderSpecialMatches() {
+    const section = document.querySelector('[data-special-search]');
+    const results = document.querySelector('[data-special-results]');
+    const count = document.querySelector('[data-special-count]');
+    if (!section || !results) return;
+    // A small, explicit synonym normalization is safer than fabricating exam tags.
+    const searchText = value => normalized(value).replace(/最佳/g, '最优');
+    const terms = searchText(input.value).split(/\s+/).filter(Boolean);
+    const activeFilters = Boolean(select && select.value) || facetSelects.some(control => Boolean(control.value));
+    const matching = terms.length && !activeFilters ? specials.filter(item => {
+      const haystack = searchText([item.title, item.description, item.series, item.series_description].join(' '));
+      return terms.every(term => haystack.includes(term));
+    }).sort((a, b) => {
+      const score = item => terms.reduce((sum, term) =>
+        sum + (searchText(item.title).includes(term) ? 8 : 0)
+            + (searchText(item.description).includes(term) ? 4 : 0)
+            + (searchText(item.series).includes(term) ? 2 : 0), 0);
+      return score(b) - score(a);
+    }) : [];
+    const shown = matching.slice(0, 6);
+    results.replaceChildren(...shown.map(item => {
+      const card = element('article', 'special-match-card');
+      const context = element('small', '', item.series);
+      const heading = element('h4');
+      heading.append(link(item.title, item.url));
+      card.append(context, heading, element('p', '', item.description));
+      return card;
+    }));
+    if (count) count.textContent = matching.length + ' 项匹配' + (matching.length > shown.length ? ' · 显示前 6 项' : '');
+    section.hidden = shown.length === 0;
+  }
+
   function render() {
     if (!catalogue) return;
     const terms = normalized(input.value).split(/\s+/).filter(Boolean);
@@ -195,25 +228,33 @@
     }
     if (empty) empty.hidden = matching.length !== 0;
     renderPager(totalPages);
+    renderSpecialMatches();
   }
 
   function loadIndex() {
     if (!pending) {
-      pending = (Array.isArray(window.__XM_INDEX_DATA__)
+      const articleIndex = Array.isArray(window.__XM_INDEX_DATA__)
         ? Promise.resolve(window.__XM_INDEX_DATA__)
         : fetch('posts.json').then(response => {
             if (!response.ok) throw new Error('文章索引加载失败');
             return response.json();
-          }))
-        .then(posts => {
+          });
+      // The optional specialty index must never disable the primary article catalogue.
+      const specialtyIndex = fetch('specials-search.json').then(response => {
+        if (!response.ok) throw new Error('专题索引加载失败');
+        return response.json();
+      }).catch(() => []);
+      pending = Promise.all([articleIndex, specialtyIndex])
+        .then(([posts, specialEntries]) => {
           if (!Array.isArray(posts)) throw new Error('文章索引格式错误');
           catalogue = posts;
+          specials = Array.isArray(specialEntries) ? specialEntries : [];
           render();
-          return posts;
         }).catch(() => {
-          // Static first page and the archive link remain usable offline.
+          // Network failures are retryable on a later search interaction.
+          pending = null;
           grid.innerHTML = initialMarkup;
-          if (visibleCount) visibleCount.textContent = '索引暂不可用，请前往文章归档';
+          if (visibleCount) visibleCount.textContent = '索引暂不可用，请重试或前往文章归档';
         });
     }
     return pending;
