@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 import argparse
 import importlib.util,json,sys,re
 from urllib.parse import urlparse,urljoin,unquote
-from build_site import ROOT,data,DEFAULT_URL,article_url,archive_page_count,archive_page_url,ARCHIVE_PAGE_SIZE,HOME_PAGE_SIZE
+from build_site import ROOT,data,DEFAULT_URL,article_url,archive_page_count,archive_page_url,ARCHIVE_PAGE_SIZE,HOME_PAGE_SIZE,load_specials
 from sync_skills import run as check_mirrors
 
 BAD_COPY=['原创图解 · 单文件离线 HTML','用直觉 → 图示 → 数学 → 工程实现，理解残差网络 · 参考 Colah 风格，非原文翻译','原创教程 · 单 HTML 文件','参考 Colah 风格，非原文翻译','原创 SVG，可在浏览器内放大','图形均为独立绘制的 SVG，可无损放大','文章中的教学简化已单独注明']
@@ -55,69 +55,36 @@ def published_site(out:Path,base:str=DEFAULT_URL,require_pdfs:bool=False):
     papers=json.loads((ROOT/'content/papers.json').read_text(encoding='utf-8'))
     public_papers=[paper for paper in papers if any(p['paper_id']==paper['id'] and p['status']=='published' for p in posts)]
     expect += ['papers/index.html']+[f'papers/{paper["id"]}/index.html' for paper in public_papers]
-    special=ROOT/'specials/ellipse-triangle'
-    if special.is_dir():
-        pages=['index.html','01-affine.html','02-trigonometry.html','03-vieta.html','04-cauchy.html','05-hadamard.html','06-tangent.html','07-conjugate.html']
-        for name in pages:
-            path='specials/ellipse-triangle/'+name
+    # Validate every specialty series against the same registry used by the builder.
+    specials=load_specials(ROOT)
+    special_urls=[]
+    for item in specials:
+        slug=item['slug']
+        src=ROOT/'specials'/slug
+        dst=out/'specials'/slug
+        for page in item['pages']:
+            path=f'specials/{slug}/{page}'
             expect.append(path)
-            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Special page altered: {path}'
-        assert len(list((out/'specials/ellipse-triangle/svg').rglob('*.svg')))==49
-        assert 'specials/ellipse-triangle/' in (out/'index.html').read_text(encoding='utf-8')
-        for name in pages:
-            route='specials/ellipse-triangle/'+('' if name=='index.html' else name)
-            assert route in (out/'sitemap.xml').read_text(encoding='utf-8')
-    geometry=ROOT/'specials/geometry-transformations'
-    if geometry.is_dir():
-        names=sorted(p.name for p in geometry.glob('*.html'))
-        assert len(names)==13 and 'index.html' in names, 'Need 12 competition lessons + series index'
-        for name in names:
-            path='specials/geometry-transformations/'+name
-            expect.append(path)
-            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Geometry page altered: {path}'
-            url='specials/geometry-transformations/'+('' if name=='index.html' else name)
-            assert url in (out/'sitemap.xml').read_text(encoding='utf-8'),f'Missing geometry sitemap route: {url}'
-        assert len(list((out/'specials/geometry-transformations/svg').glob('*.svg')))==12
-        assert 'specials/geometry-transformations/' in (out/'index.html').read_text(encoding='utf-8')
-    algebra=ROOT/'specials/algebra-structures'
-    if algebra.is_dir():
-        names=sorted(p.name for p in algebra.glob('*.html'))
-        assert len(names)==13 and 'index.html' in names, 'Expected 12 algebra lessons plus index'
-        for name in names:
-            path='specials/algebra-structures/'+name
-            expect.append(path)
-            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Algebra page changed during build: {path}'
-            route='specials/algebra-structures/'+('' if name=='index.html' else name)
-            assert route in (out/'sitemap.xml').read_text(encoding='utf-8'),f'Missing algebra sitemap route: {route}'
-        assert len(list((out/'specials/algebra-structures/svg').glob('*.svg')))==12
-        assert (out/'specials/algebra-structures/assets/article.css').is_file()
-        assert (out/'specials/algebra-structures/assets/algebra.js').is_file()
-        assert 'specials/algebra-structures/' in (out/'index.html').read_text(encoding='utf-8')
-    nt=ROOT/'specials/number-theory'
-    if nt.is_dir():
-        pages=sorted(p.name for p in nt.glob('*.html'))
-        assert len(pages)==13 and 'index.html' in pages
-        for name in pages:
-            path='specials/number-theory/'+name
-            expect.append(path)
-            assert (out/path).read_bytes()==(ROOT/path).read_bytes()
-            url='specials/number-theory/'+('' if name=='index.html' else name)
-            assert url in (out/'sitemap.xml').read_text(encoding='utf-8')
-        assert len(list((out/'specials/number-theory/svg').glob('*.svg')))==12
-        assert 'specials/number-theory/' in (out/'index.html').read_text(encoding='utf-8')
-    dz=ROOT/'specials/derivative-zero-offset'
-    if dz.is_dir():
-        pages=['index.html','01-core.html','02-product.html','03-quadratic.html','04-convex.html']
-        for name in pages:
-            path='specials/derivative-zero-offset/'+name
-            expect.append(path)
-            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Derivative lesson altered: {path}'
-            url='specials/derivative-zero-offset/'+('' if name=='index.html' else name)
-            assert url in (out/'sitemap.xml').read_text(encoding='utf-8'),f'Missing derivative sitemap route: {url}'
-        assert len(list((out/'specials/derivative-zero-offset/svg').glob('*.svg')))==4
-        assert (out/'specials/derivative-zero-offset/assets/article.css').is_file()
-        assert (out/'specials/derivative-zero-offset/assets/explorer.js').is_file()
-        assert 'specials/derivative-zero-offset/' in (out/'index.html').read_text(encoding='utf-8')
+            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Changed special page: {path}'
+            special_urls.append(f'specials/{slug}/'+('' if page=='index.html' else page))
+        for folder in item['asset_dirs']:
+            source=src/folder
+            published=dst/folder
+            expected_files={p.relative_to(source) for p in source.rglob('*') if p.is_file()}
+            public_files={p.relative_to(published) for p in published.rglob('*') if p.is_file()}
+            assert expected_files==public_files,f'Missing or extra assets: {slug}/{folder}'
+            for rel in expected_files:
+                assert (source/rel).read_bytes()==(published/rel).read_bytes(),f'Changed asset: {slug}/{folder}/{rel}'
+    home_soup=BeautifulSoup((out/'index.html').read_text(encoding='utf-8'),'html.parser')
+    sections=home_soup.select('#special-series')
+    assert len(sections)==1,'Require one homepage specialty gallery'
+    cards=sections[0].select('.special-card')
+    assert len(cards)==len(specials),'Every specialty series must have one card'
+    card_links=[a['href'] for card in cards for a in card.select('h3 a[href]')]
+    assert card_links==[f'specials/{item["slug"]}/' for item in specials], 'Specialty order or URLs diverge from manifest'
+    sitemap_text=(out/'sitemap.xml').read_text(encoding='utf-8')
+    for url in special_urls:
+        assert url in sitemap_text,f'Missing special sitemap URL: {url}'
     for f in expect:assert (out/f).is_file(),f'Missing output: {f}'
     sitemap=(out/'sitemap.xml').read_text(encoding='utf-8')
     assert '/topics/' in sitemap,'Knowledge map absent from sitemap'
