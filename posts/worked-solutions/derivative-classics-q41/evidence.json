@@ -1,0 +1,47 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 41,
+    "pages": [
+      47,
+      48
+    ],
+    "school": "重庆南开中学 · 2024届高三5月模拟",
+    "material": "user-uploaded private PDF; no public download URL",
+    "checksum_sha256": "375c40bcb5f176576841cad38f1d520350ab17bf6d831e4508d480fdab188e9c"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-text-and-rendered-pages",
+    "checked_elements": [
+      "full problem",
+      "domain and parameters",
+      "reference solution",
+      "endpoint conditions"
+    ]
+  },
+  "answer": {
+    "source_reference": "（1）对 x>0 成立，仅 x=1 取等；（2）k≤1。",
+    "independent_check": "（1）对 x>0 成立，仅 x=1 取等；（2）k≤1。"
+  },
+  "editorial_note": "源卷给出差函数二阶求导法、导数分类法和参数分离法；本站补充端点右导数作为必要条件，再验证全区间充分性。",
+  "visual": {
+    "count": 8,
+    "assets": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/family.svg",
+      "assets/experiment.svg",
+      "assets/threshold.svg",
+      "assets/parameter.svg",
+      "assets/roadmap.svg"
+    ],
+    "source": "original mathematical curves sampled on stated numerical domains",
+    "qa": "static validation completed; browser/CI check pending"
+  },
+  "publication": {
+    "status": "published"
+  }
+}
