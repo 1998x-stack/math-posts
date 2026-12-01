@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 35,
+    "pages": [
+      41,
+      42
+    ],
+    "school": "山东省实验中学 2024届高三一模",
+    "material": "user-uploaded PDF; not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-uploaded-PDF-text",
+    "checked_elements": [
+      "all subparts",
+      "functions and domains",
+      "inequality signs",
+      "reference answer"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）增区间 (0,2)，减区间 (2,+∞)；（2）a∈[1,+∞)。",
+    "independent_check": "a>0 保证两个极值点都在定义域内。；a=1 时极值和等于题设下界；a=1/2 时不满足。"
+  },
+  "editorial_note": "题源与独立推导分开；绘图与延伸解释为本站补充。",
+  "diagrams": {
+    "count": 8,
+    "files": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/structure.svg",
+      "assets/comparison.svg",
+      "assets/auxiliary.svg",
+      "assets/verification.svg",
+      "assets/transfer.svg"
+    ],
+    "qa": "Browser and CI verification pending"
+  },
+  "publication": {
+    "status": "published",
+    "reference_pdf_public_url": null
+  }
+}

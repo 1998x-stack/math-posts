@@ -7252,6 +7252,248 @@
     }
   },
   {
+    "slug": "derivative-classics-q35",
+    "title": "双极值点的函数值之和：韦达代换锁定参数",
+    "subtitle": "不求两根的复杂根式，直接用根的和与积消去极值点。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "不求两根的复杂根式，直接用根的和与积消去极值点。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 35,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      41,
+      42
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "不求两根的复杂根式，直接用根的和与积消去极值点。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "optimization"
+      ],
+      "method": [
+        "algebraic-transform",
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q36",
+    "title": "二重零点与极值：三次函数的三等分数列",
+    "subtitle": "先发现极值点，再把空缺的 2d 间隔补成两个 d。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先发现极值点，再把空缺的 2d 间隔补成两个 d。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 36,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      42,
+      43
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "先发现极值点，再把空缺的 2d 间隔补成两个 d。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "sequences",
+        "functions"
+      ],
+      "method": [
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q37",
+    "title": "指数型双极值点与割线的斜率、截距比较",
+    "subtitle": "把 eˣ 视为二次方程的变量，极值点的横坐标恰好互为相反数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "把 eˣ 视为二次方程的变量，极值点的横坐标恰好互为相反数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 37,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      43,
+      44
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "把 eˣ 视为二次方程的变量，极值点的横坐标恰好互为相反数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "algebraic-transform",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q38",
+    "title": "对数数列与割线斜率：等比到等差的桥梁",
+    "subtitle": "对数把乘法变加法；端点斜率比较则化为一个严格递增的辅助函数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "对数把乘法变加法；端点斜率比较则化为一个严格递增的辅助函数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 38,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      44,
+      45,
+      46
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "对数把乘法变加法；端点斜率比较则化为一个严格递增的辅助函数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "sequences",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q39",
+    "title": "由导数条件反求参数：切线与指数乘积双极值",
+    "subtitle": "两个导数等式反求三次函数，求导 g=f′e⁻ˣ 后只需分析一个二次因式。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "两个导数等式反求三次函数，求导 g=f′e⁻ˣ 后只需分析一个二次因式。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 39,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      46
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "两个导数等式反求三次函数，求导 g=f′e⁻ˣ 后只需分析一个二次因式。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
     "slug": "derivative-classics-q45",
     "title": "切线不在给定点：从切点唯一性到含参零点",
     "subtitle": "固定零点与严格凹性怎样锁定第二个零点",
