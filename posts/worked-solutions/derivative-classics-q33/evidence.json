@@ -1,0 +1,38 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 33,
+    "pages": [
+      39,
+      40
+    ],
+    "school": "河南郑州一中 · 2024届考前全真模拟",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-rendered-reference",
+    "checked_elements": [
+      "full question and subparts",
+      "printed answer",
+      "parameter and domain boundaries"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）a≤0 时在 ℝ 严格递减；a>0 时先减后增，极小点 −ln a。",
+    "independent_check": "题源参考答案：（1）a≤0 时在 ℝ 严格递减；a>0 时先减后增，极小点 −ln a。（2）严格成立。本站最优补强：f(x)≥2ln a+3/2+(ln2)/2。"
+  },
+  "editorial_note": "源PDF有【答案】【详解】两种解法；本站附加最优常数 3/2+(ln2)/2 以及等号条件，明确为独立延伸。",
+  "visual": {
+    "type": "independent standalone SVG and offline parameter-driven SVG",
+    "default_value": 0.7071067811865475,
+    "parameter_values": [
+      0.7071067811865475,
+      0.3,
+      1,
+      1.8
+    ],
+    "qa": "browser QA pending; repo CI needed"
+  }
+}

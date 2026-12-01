@@ -1,0 +1,37 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 34,
+    "pages": [
+      40,
+      41
+    ],
+    "school": "安徽合肥一中 · 2024届最后一卷",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-rendered-reference",
+    "checked_elements": [
+      "full question and subparts",
+      "printed answer",
+      "parameter and domain boundaries"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）x₀=1；（2）a∈(−∞,π/4+(ln2)/2]。",
+    "independent_check": "题源参考答案：（1）x₀=1；（2）a∈(−∞,π/4+(ln2)/2]。本站附加证明衰减周期控制全局峰值，并解释临界相切。"
+  },
+  "editorial_note": "源PDF第40—41页以差函数和二阶导数讨论，本讲义主线采用参数分离，另在说明中保留差函数观点。附加的相切图解属于本站补充。",
+  "visual": {
+    "type": "independent standalone SVG and offline parameter-driven SVG",
+    "default_value": 1.131971753677421,
+    "parameter_values": [
+      0.65,
+      1.131971753677421,
+      1.5
+    ],
+    "qa": "browser QA pending; repo CI needed"
+  }
+}

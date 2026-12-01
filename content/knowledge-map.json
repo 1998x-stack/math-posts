@@ -321,7 +321,9 @@
             "jianping-2021-q12",
             "shanghai-putuo-2023-q04",
             "chongming-2023-q10",
-            "derivative-classics-q09"
+            "derivative-classics-q09",
+            "derivative-classics-q31",
+            "derivative-classics-q34"
           ],
           "outcomes": [
             "结合周期性统计区间内交点",
@@ -583,7 +585,8 @@
           "posts": [
             "jianping-2021-q02",
             "songjiang-2023-mock-q07",
-            "yangpu-2023-q06"
+            "yangpu-2023-q06",
+            "derivative-classics-q32"
           ],
           "outcomes": [
             "用坐标描述点和方向",
@@ -986,7 +989,9 @@
             "songjiang-2023-mock-q19",
             "shanghai-putuo-2023-q11",
             "shanghai-putuo-2023-q12",
-            "derivative-classics-q20"
+            "derivative-classics-q20",
+            "derivative-classics-q30",
+            "derivative-classics-q33"
           ],
           "outcomes": [
             "把文字条件转成变量、约束和目标",

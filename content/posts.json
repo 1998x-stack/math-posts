@@ -7011,5 +7011,244 @@
         "sign-table"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q30",
+    "title": "从极值到最优参数：先固定 m，再寻找全域最低点",
+    "subtitle": "一个指数乘积的极值，如何变成关于 ln m 的全称不等式？",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 16,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "一个指数乘积的极值，如何变成关于 ln m 的全称不等式？",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 30,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      37
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第30题：一个指数乘积的极值，如何变成关于 ln m 的全称不等式？"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q31",
+    "title": "整数参数为何让双零点消失：构造函数与值域隔离",
+    "subtitle": "用指数变换把 a 从零点方程中剥离，让整数量化条件真正起作用。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "用指数变换把 a 从零点方程中剥离，让整数量化条件真正起作用。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 31,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      37,
+      38
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第31题：用指数变换把 a 从零点方程中剥离，让整数量化条件真正起作用。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "reasoning"
+      ],
+      "method": [
+        "casework",
+        "algebraic-transform",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q32",
+    "title": "一条动直线，两个交点：韦达定理直接控制距离乘积",
+    "subtitle": "无需求出交点根式；距离乘积只取决于两根之积和直线斜率。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "无需求出交点根式；距离乘积只取决于两根之积和直线斜率。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 32,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      38,
+      39
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第32题：无需求出交点根式；距离乘积只取决于两根之积和直线斜率。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "analytic-geometry",
+        "functions"
+      ],
+      "method": [
+        "algebraic-transform",
+        "casework",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q33",
+    "title": "先对 x 取极小，再对 a 取极小：指数不等式的双层优化",
+    "subtitle": "同一个最值可用导数精确求出，也可用指数函数的切线不等式一步获得。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "同一个最值可用导数精确求出，也可用指数函数的切线不等式一步获得。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 33,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      39,
+      40
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第33题：同一个最值可用导数精确求出，也可用指数函数的切线不等式一步获得。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "optimization"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q34",
+    "title": "指数曲线何时刚好压住正弦：全域不等式的相切边界",
+    "subtitle": "把所有 x>0 的比较转化为衰减正弦函数的全局最高点，再读出临界参数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "把所有 x>0 的比较转化为衰减正弦函数的全局最高点，再读出临界参数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 34,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      40,
+      41
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第34题：把所有 x>0 的比较转化为衰减正弦函数的全局最高点，再读出临界参数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "inequalities"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
   }
 ]
