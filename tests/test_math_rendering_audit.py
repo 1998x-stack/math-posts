@@ -105,3 +105,17 @@ def test_legacy_viz_section_is_a_real_diagram_not_a_missing_svg(tmp_path):
     assert row["visualization"]["inline_svg_count"] == 1
     assert row["visualization"]["missing_inline_svg"] is False
     assert "analytic-geometry-missing-inline-svg" not in row["issue_codes"]
+
+
+def test_derivative_q32_dynamic_svg_containers_keep_captioned_figures():
+    """The dynamic renderer must keep SVG target IDs while their figures have captions."""
+    from bs4 import BeautifulSoup
+    article = ROOT / "posts" / "worked-solutions" / "derivative-classics-q32" / "index.html"
+    soup = BeautifulSoup(article.read_text(encoding="utf-8"), "html.parser")
+    viz = soup.select_one("#viz")
+    assert viz is not None
+    assert len(viz.select("svg")) == 2
+    assert len(viz.select("figure")) == 2
+    assert len(viz.select("figure figcaption")) == 2
+    assert viz.select_one("#geom32") is not None
+    assert viz.select_one("#viz-output") is not None
