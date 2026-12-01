@@ -6770,5 +6770,246 @@
         "sign-table"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q25",
+    "title": "对数曲线的切线截距与参数最大值",
+    "subtitle": "一问从切线截距解参数，另一问先判断最高点落在端点还是驻点。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "一问从切线截距解参数，另一问先判断最高点落在端点还是驻点。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 25,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      31
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第25题：一问从切线截距解参数，另一问先判断最高点落在端点还是驻点。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions"
+      ],
+      "method": [
+        "parameter-analysis",
+        "casework",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q26",
+    "title": "双极值点弦斜率与对数平均不等式",
+    "subtitle": "把极值点两根的和与积用足，最后将对数引理用于有放回抽球概率。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 24,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "把极值点两根的和与积用足，最后将对数引理用于有放回抽球概率。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 26,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      31,
+      32,
+      33
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第26题：把极值点两根的和与积用足，最后将对数引理用于有放回抽球概率。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "probability-statistics",
+        "reasoning"
+      ],
+      "method": [
+        "algebraic-transform",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q27",
+    "title": "三角切线与平方和型不等式证明",
+    "subtitle": "从端点极限找必要条件，再用导数因式分解证明充分性。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "从端点极限找必要条件，再用导数因式分解证明充分性。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 27,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      33,
+      34
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第27题：从端点极限找必要条件，再用导数因式分解证明充分性。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q28",
+    "title": "移动窗口的极差与正弦极值点对称",
+    "subtitle": "由无极值条件锁定频率，利用四分之一周期窗口研究极差，再对驻点消参。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 30,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "由无极值条件锁定频率，利用四分之一周期窗口研究极差，再对驻点消参。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 28,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      34,
+      35,
+      36
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第28题：由无极值条件锁定频率，利用四分之一周期窗口研究极差，再对驻点消参。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "trigonometry",
+        "derivatives",
+        "optimization",
+        "reasoning"
+      ],
+      "method": [
+        "casework",
+        "construction",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q29",
+    "title": "三次函数极值点与闭区间恒成立",
+    "subtitle": "导函数的根确定 a、b；恒成立先求真正在 [1,5] 内的最大值。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "导函数的根确定 a、b；恒成立先求真正在 [1,5] 内的最大值。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 29,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      36,
+      37
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第29题：导函数的根确定 a、b；恒成立先求真正在 [1,5] 内的最大值。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
   }
 ]
