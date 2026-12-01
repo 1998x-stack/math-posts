@@ -23,7 +23,8 @@
   },
   "answer": {
     "source_reference": "原题仅能得到 b=−a 且 a≠0；如果额外补充 f(0)=2，则 a=1，b=−1，并能证明第二问。",
-    "independent_check": "现存题干只有 f′(0)=0，故只能得到 b=−a 且 a≠0；另加f(0)=2才确定 a=1,b=−1。"
+    "independent_check": "现存题干只有 f′(0)=0，故只能得到 b=−a 且 a≠0；另加f(0)=2才确定 a=1,b=−1。",
+    "official": "题源参考解析给出 a=1,b=-1，但可见题干缺 f(0)=2；该结果仅在补充条件下成立。"
   },
   "editorial_note": "源PDF第48页题干未提供 f(0)=2，但第49页详解使用此条件。依本仓库源题校正规则置 draft，并明确区分补充条件后的证明。",
   "visual": {
@@ -43,5 +44,10 @@
   },
   "publication": {
     "status": "draft"
+  },
+  "qa": {
+    "source_checked": false,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
   }
 }
