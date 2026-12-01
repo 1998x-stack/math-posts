@@ -614,7 +614,7 @@ def load_specials(root:Path):
         pages=item.get('pages')
         assert isinstance(pages,list) and len(pages)>1 and pages[0]=='index.html',slug
         assert len(pages)==len(set(pages)),slug
-        assert all(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_.-]*\\.html',p) for p in pages),slug
+        assert all(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_.-]*\.html',p) for p in pages),slug
         dirs=item.get('asset_dirs')
         assert isinstance(dirs,list) and len(dirs)==len(set(dirs)),slug
         assert all(d in ('assets','svg') for d in dirs),slug
