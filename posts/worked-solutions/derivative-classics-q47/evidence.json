@@ -1,0 +1,33 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 47,
+    "pages": [
+      53
+    ],
+    "school": "福建厦门双十中学 · 2024届高三热身考试",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-answer",
+    "checked_elements": [
+      "all subquestions",
+      "parameter boundaries",
+      "official printed answer",
+      "formula structure"
+    ]
+  },
+  "answer": {
+    "official": "（1）增区间 (0,3)，减区间 (3,+∞)。（2）m∈(−∞,1]。",
+    "independent_check": "Original equations re-derived step-by-step; strict inequalities and endpoints checked."
+  },
+  "editorial_note": "原题与答案取自用户上传 PDF，图像、独立证明、迁移讨论由本站新增。",
+  "visual": {
+    "type": "8 original inline accessible SVGs and a standalone SVG cover",
+    "inline_svg_count": 8,
+    "interactive_parameter": "m",
+    "qa": "Browser inspection not yet verified; CI pending"
+  }
+}
