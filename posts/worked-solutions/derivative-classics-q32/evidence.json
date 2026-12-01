@@ -1,0 +1,38 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 32,
+    "pages": [
+      38,
+      39
+    ],
+    "school": "浙江杭州二中 · 2024高三下开学考试",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-rendered-reference",
+    "checked_elements": [
+      "full question and subparts",
+      "printed answer",
+      "parameter and domain boundaries"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：g(t)=(1+t²)|2−t|，t≥−1/4；原PDF的减区间 [−1/4,1/3]、[1,2]，增区间 [1/3,1]、[2,+∞)。",
+    "independent_check": "题源参考答案：g(t)=(1+t²)|2−t|，t≥−1/4；原PDF的减区间 [−1/4,1/3]、[1,2]，增区间 [1/3,1]、[2,+∞)。本站注明 t=2 的交点退化与连续延拓差异。"
+  },
+  "editorial_note": "在 t=2 时 x²(x−3)=0，二次方程的一个根是 x=0，和固定交点 O 重合。原PDF采用代数重数/连续延拓并给出 g(2)=0。本站保留原题与参考结果，明确严格几何措辞下应排除 t=2，不静默改写原题。",
+  "visual": {
+    "type": "independent standalone SVG and offline parameter-driven SVG",
+    "default_value": 1,
+    "parameter_values": [
+      -0.25,
+      0.3333333333333333,
+      1,
+      2
+    ],
+    "qa": "browser QA pending; repo CI needed"
+  }
+}

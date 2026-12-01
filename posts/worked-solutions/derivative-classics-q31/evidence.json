@@ -1,0 +1,38 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 31,
+    "pages": [
+      37,
+      38
+    ],
+    "school": "广东华南师大附中 · 2024综合测试",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-rendered-reference",
+    "checked_elements": [
+      "full question and subparts",
+      "printed answer",
+      "parameter and domain boundaries"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）a∈[0,+∞)；（2）对每个整数 a，至多一个零点。",
+    "independent_check": "题源参考答案：（1）a∈[0,+∞)；（2）对每个整数 a，至多一个零点。本站补充精确分类：整数 a≤−1 时0个；a≥0 时恰好1个。"
+  },
+  "editorial_note": "原题源说明开区间 g 的最大值小于0；严格表述应为上确界0。本站补充 a=−0.1 的非整数反例，并保留原题答案。",
+  "visual": {
+    "type": "independent standalone SVG and offline parameter-driven SVG",
+    "default_value": 0,
+    "parameter_values": [
+      -1,
+      -0.1,
+      0,
+      1
+    ],
+    "qa": "browser QA pending; repo CI needed"
+  }
+}
