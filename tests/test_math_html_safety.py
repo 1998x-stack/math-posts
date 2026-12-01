@@ -8,7 +8,7 @@ from protect_math_html import protect_inequalities
 def test_repairs_fake_tags_without_touching_real_mathml_or_scripts():
     html = '<p>x<2 and a<0; 0<x<1</p><math><mi>x</mi><mo>&lt;</mo><mn>1</mn></math><script>if (a<b) ok()</script>'
     fixed, changes = protect_inequalities(html)
-    assert changes == 5
+    assert changes == 4
     assert "x&lt;2 and a&lt;0; 0&lt;x&lt;1" in fixed
     assert "<math><mi>x</mi><mo>&lt;</mo><mn>1</mn></math>" in fixed
     assert "<script>if (a<b) ok()</script>" in fixed
