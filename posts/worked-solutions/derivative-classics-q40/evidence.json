@@ -23,7 +23,8 @@
   },
   "answer": {
     "source_reference": "（1）(1,+∞) 上严格递增，无减区间；（2）a≤2。",
-    "independent_check": "（1）(1,+∞) 上严格递增，无减区间；（2）a≤2。"
+    "independent_check": "（1）(1,+∞) 上严格递增，无减区间；（2）a≤2。",
+    "official": "（1）(1,+∞) 上严格递增，无减区间；（2）a≤2。"
   },
   "editorial_note": "题源第46—47页参考解析通过二次函数判号，本站增加 G(t) 的统一辅助函数法，并核对 a=2 的开区间取等问题。",
   "visual": {
@@ -43,5 +44,10 @@
   },
   "publication": {
     "status": "published"
+  },
+  "qa": {
+    "source_checked": true,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
   }
 }
