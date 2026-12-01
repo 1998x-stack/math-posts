@@ -22,7 +22,8 @@
   },
   "answer": {
     "source_reference": "（1）a=1，切线 y=1；（2）0<a<1。",
-    "independent_check": "（1）a=1，切线 y=1；（2）0<a<1。"
+    "independent_check": "（1）a=1，切线 y=1；（2）0<a<1。",
+    "official": "（1）a=1，切线 y=1；（2）0<a<1。"
   },
   "editorial_note": "来源PDF第49页的原题与参考答案已核对；本站额外添加峰顶相切、双极值点合并及参数动态变化的可视化。",
   "visual": {
@@ -42,5 +43,10 @@
   },
   "publication": {
     "status": "published"
+  },
+  "qa": {
+    "source_checked": true,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
   }
 }
