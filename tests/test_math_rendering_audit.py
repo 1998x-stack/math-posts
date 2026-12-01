@@ -119,3 +119,63 @@ def test_derivative_q32_dynamic_svg_containers_keep_captioned_figures():
     assert len(viz.select("figure figcaption")) == 2
     assert viz.select_one("#geom32") is not None
     assert viz.select_one("#viz-output") is not None
+
+
+
+def test_semantically_broken_fraction_children_and_literal_tex_commands(tmp_path):
+    """Two-child fractions can still be visibly wrong; reject placeholders."""
+    html = """
+    <section id="question">
+      <math aria-label="broken"><mrow><mfrac><mn>12</mn><mo>,</mo></mfrac>
+        <mi>quad</mi></mrow></math>
+    </section>
+    <section id="solution"><ol><li>审查分式。</li></ol></section>
+    """
+    _, post = _fixture(tmp_path, html)
+    row = audit_post(tmp_path, post)
+    malformed = row["mathml_integrity"]["malformed_structure"]
+    assert any(v.get("reason") == "punctuation-or-empty-fraction-child" for v in malformed)
+    assert any(v.get("reason") == "unparsed-tex-command" for v in malformed)
+
+
+def test_repository_has_no_obvious_semantically_broken_mathml():
+    """Blocks known broken source formula patterns from reappearing in CI."""
+    import json
+    report = create_report(ROOT)
+    flagged = {
+        row["slug"]: row["mathml_integrity"]["malformed_structure"]
+        for row in report["articles"]
+        if row["mathml_integrity"]["malformed_structure"]
+    }
+    assert flagged == {}, f"Please correct malformed rendered MathML: {json.dumps(flagged, ensure_ascii=False)[:1800]}"
+
+
+
+def test_coalesced_product_is_not_a_valid_exponent_base(tmp_path):
+    """axe^x must mean a*x*e^x, not (axe)^x."""
+    html = """
+    <section id="question">
+      <math aria-label="incorrect exponent"><msup><mi>axe</mi><mi>x</mi></msup></math>
+    </section>
+    <section id="solution"><ol><li>修复。</li></ol></section>
+    """
+    _, post = _fixture(tmp_path, html)
+    audit = audit_post(tmp_path, post)
+    assert any(
+        issue.get("reason") == "coalesced-product-exponent-base"
+        for issue in audit["mathml_integrity"]["malformed_structure"]
+    )
+
+
+
+def test_special_topic_html_never_leaks_tex_commands():
+    """Standalone chapters are not in posts.json but still need MathML semantic QA."""
+    from bs4 import BeautifulSoup
+    from audit_math_rendering import mathml_integrity
+    issues = {}
+    for path in (ROOT / "specials").rglob("*.html"):
+        soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+        broken = mathml_integrity(soup)["malformed_structure"]
+        if broken:
+            issues[str(path.relative_to(ROOT))] = broken[:4]
+    assert issues == {}, f"Broken special-article MathML: {issues}"

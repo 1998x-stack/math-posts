@@ -112,6 +112,45 @@ def mathml_integrity(soup: BeautifulSoup) -> dict:
                         "expected_element_children": expected,
                         "actual_element_children": len(children),
                     })
+                elif tag_name == "mfrac" and any(
+                    (
+                        child.name == "mo" and child.get_text(strip=True) in
+                        {"", " ", ",", ";", ")", "(", "}", "{", "⇒", "→",
+                         "+", "=", "<", ">", "≤", "≥"}
+                    ) or (
+                        child.name == "mrow" and not child.find(True)
+                    )
+                    for child in children
+                ):
+                    # A fraction containing only punctuation in a numerator or
+                    # denominator is often malformed legacy TeX parsing,
+                    # e.g. \\frac12 rendered as 12/(comma).
+                    malformed.append({
+                        "math_index": index,
+                        "element": "mfrac",
+                        "reason": "punctuation-or-empty-fraction-child",
+                    })
+        for token in math.find_all(["mi", "mo"]):
+            if token.get_text(strip=True) in {"quad", "qquad", "mathbb", "frac"}:
+                malformed.append({
+                    "math_index": index,
+                    "element": token.name,
+                    "reason": "unparsed-tex-command",
+                    "token": token.get_text(strip=True),
+                })
+        for exponent in math.find_all("msup"):
+            children = exponent.find_all(recursive=False)
+            if len(children) == 2 and children[0].name == "mi" and (
+                children[0].get_text(strip=True) in {"xe", "ae", "axe", "ax"}
+            ):
+                # Rendering xe^x as (xe)^x, or ax^2 as (ax)^2,
+                # silently changes the mathematical expression.
+                malformed.append({
+                    "math_index": index,
+                    "element": "msup",
+                    "reason": "coalesced-product-exponent-base",
+                    "token": children[0].get_text(strip=True),
+                })
     return {
         "total": len(math_nodes),
         "missing_accessible_name": missing_name,
