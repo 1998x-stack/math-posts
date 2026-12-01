@@ -150,7 +150,7 @@ def audit_post(root: Path, post: dict) -> dict:
     question = soup.select_one("#question")
     solution = soup.select_one("#solution")
     overview = soup.select_one("#overview")
-    visual = soup.select_one("#visual")
+    visual = soup.select_one("#visual, #viz")  # Legacy chapters use #viz for the same chart section.
     steps = solution.select("ol li") if solution else []
     evidence = _load_evidence(article_path)
     source = evidence.get("source", {}) if isinstance(evidence, dict) else {}

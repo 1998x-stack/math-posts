@@ -30,6 +30,8 @@ jobs:
         run: python -m playwright install --with-deps chromium
       - name: Check mirrored Skills
         run: python scripts/sync_skills.py --check
+      - name: Reject unsafe mathematical less-than markup
+        run: python scripts/protect_math_html.py --check
       - name: Unit tests
         run: python -m pytest -q
       - name: Audit every question's teaching and formula placement
