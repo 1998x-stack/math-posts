@@ -105,6 +105,19 @@ def published_site(out:Path,base:str=DEFAULT_URL,require_pdfs:bool=False):
             assert url in (out/'sitemap.xml').read_text(encoding='utf-8')
         assert len(list((out/'specials/number-theory/svg').glob('*.svg')))==12
         assert 'specials/number-theory/' in (out/'index.html').read_text(encoding='utf-8')
+    dz=ROOT/'specials/derivative-zero-offset'
+    if dz.is_dir():
+        pages=['index.html','01-core.html','02-product.html','03-quadratic.html','04-convex.html']
+        for name in pages:
+            path='specials/derivative-zero-offset/'+name
+            expect.append(path)
+            assert (out/path).read_bytes()==(ROOT/path).read_bytes(),f'Derivative lesson altered: {path}'
+            url='specials/derivative-zero-offset/'+('' if name=='index.html' else name)
+            assert url in (out/'sitemap.xml').read_text(encoding='utf-8'),f'Missing derivative sitemap route: {url}'
+        assert len(list((out/'specials/derivative-zero-offset/svg').glob('*.svg')))==4
+        assert (out/'specials/derivative-zero-offset/assets/article.css').is_file()
+        assert (out/'specials/derivative-zero-offset/assets/explorer.js').is_file()
+        assert 'specials/derivative-zero-offset/' in (out/'index.html').read_text(encoding='utf-8')
     for f in expect:assert (out/f).is_file(),f'Missing output: {f}'
     sitemap=(out/'sitemap.xml').read_text(encoding='utf-8')
     assert '/topics/' in sitemap,'Knowledge map absent from sitemap'

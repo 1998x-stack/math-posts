@@ -689,6 +689,21 @@ def build(root:Path,out:Path,base:str):
         marker='<section id="categories"'
         assert marker in home
         home=home.replace(marker, '<section class="container spotlight-section" aria-labelledby="number-theory-title"><div class="section-header"><div><div class="eyebrow muted">NUMBER THEORY</div><h2 id="number-theory-title">整数世界与数论 · 十二讲</h2></div></div><div class="route-grid"><article class="route-card"><h3><a href="specials/number-theory/">从整除走向二次剩余</a></h3><p>十二篇完整 MathML 证明与交互式图解，涵盖欧几里得算法、素数、同余、中国剩余定理与欧拉定理。</p><a class="route-start" href="specials/number-theory/">进入课程 →</a></article></div></section>'+marker,1)
+    # Four independently authored calculus lessons; their exam mother problem is
+    # already indexed as derivative-classics-q04 and is not duplicated as an exam.
+    dz=root/'specials/derivative-zero-offset'
+    if dz.is_dir():
+        dest=out/'specials/derivative-zero-offset'
+        dest.mkdir(parents=True,exist_ok=True)
+        pages=['index.html','01-core.html','02-product.html','03-quadratic.html','04-convex.html']
+        for name in pages:
+            shutil.copy2(dz/name,dest/name)
+            special_urls.append(url_join(base,'specials/derivative-zero-offset/'+('' if name=='index.html' else name)))
+        shutil.copytree(dz/'assets',dest/'assets')
+        shutil.copytree(dz/'svg',dest/'svg')
+        marker='<section id="categories"'
+        assert marker in home
+        home=home.replace(marker, '<section class="container spotlight-section" aria-labelledby="derivative-zero-title"><div class="section-header"><div><div class="eyebrow muted">CALCULUS / PROOF METHODS</div><h2 id="derivative-zero-title">导数专题 · 双零点偏移</h2></div></div><div class="route-grid"><article class="route-card"><h3><a href="specials/derivative-zero-offset/">对称比较与零点等式：四篇深度图解</a></h3><p>从原卷第 4 题出发，学习反射点、对数平均数与指数割线；另有三道迁移变式和参数可视化。</p><a class="route-start" href="specials/derivative-zero-offset/">进入专题 →</a></article></div></section>'+marker,1)
     write(out,'index.html',home)
     write(out,'papers/index.html',build_papers_index(papers,posts,base,html_page))
     public_papers=[paper for paper in papers if any(p["paper_id"]==paper["id"] and p["status"]=="published" for p in posts)]
