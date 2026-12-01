@@ -148,3 +148,20 @@ def test_repository_has_no_obvious_semantically_broken_mathml():
         if row["mathml_integrity"]["malformed_structure"]
     }
     assert flagged == {}, f"Please correct malformed rendered MathML: {json.dumps(flagged, ensure_ascii=False)[:1800]}"
+
+
+
+def test_coalesced_product_is_not_a_valid_exponent_base(tmp_path):
+    """axe^x must mean a*x*e^x, not (axe)^x."""
+    html = """
+    <section id="question">
+      <math aria-label="incorrect exponent"><msup><mi>axe</mi><mi>x</mi></msup></math>
+    </section>
+    <section id="solution"><ol><li>修复。</li></ol></section>
+    """
+    _, post = _fixture(tmp_path, html)
+    audit = audit_post(tmp_path, post)
+    assert any(
+        issue.get("reason") == "coalesced-product-exponent-base"
+        for issue in audit["mathml_integrity"]["malformed_structure"]
+    )

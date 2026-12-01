@@ -133,6 +133,19 @@ def mathml_integrity(soup: BeautifulSoup) -> dict:
                     "reason": "unparsed-tex-command",
                     "token": token.get_text(strip=True),
                 })
+        for exponent in math.find_all("msup"):
+            children = exponent.find_all(recursive=False)
+            if len(children) == 2 and children[0].name == "mi" and (
+                children[0].get_text(strip=True) in {"xe", "ae", "axe", "ax"}
+            ):
+                # Rendering xe^x as (xe)^x, or ax^2 as (ax)^2,
+                # silently changes the mathematical expression.
+                malformed.append({
+                    "math_index": index,
+                    "element": "msup",
+                    "reason": "coalesced-product-exponent-base",
+                    "token": children[0].get_text(strip=True),
+                })
     return {
         "total": len(math_nodes),
         "missing_accessible_name": missing_name,
