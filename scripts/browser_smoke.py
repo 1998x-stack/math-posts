@@ -25,7 +25,9 @@ def run():
     derivative_pages=([derivative]+[
         derivative+file.name for file in sorted((SITE/derivative).glob('0*.html'))
     ]) if (SITE/derivative).is_dir() else []
-    pages=['','archive/','topics/','question-types/','papers/']+paper_paths+articles+derivative_pages
+    specials=json.loads((ROOT/'content/specials.json').read_text(encoding='utf-8'))
+    special_landings=[f"specials/{item['slug']}/" for item in specials]
+    pages=['','archive/','topics/','question-types/','papers/']+paper_paths+articles+derivative_pages+special_landings
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True,args=['--disable-dev-shm-usage'])
         try:
@@ -40,6 +42,21 @@ def run():
                     assert page.locator('h1').count()==1,(width,path,'H1')
                     assert page.locator('main').count()==1,(width,path,'main')
                     assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'),(width,path,'overflow')
+                    if path == '':
+                        assert page.locator('#special-series').count()==1,(width,'special gallery')
+                        assert page.locator('.special-card').count()==len(specials),(width,'special count')
+                        assert page.locator('.entry-grid > a').count()==4,(width,'navigation count')
+                        assert page.locator('a[href="#special-series"]').count()>=1,(width,'special entry route')
+                        if width==1440:
+                            tops=page.locator('.entry-grid > a').evaluate_all(
+                                '(nodes)=>nodes.map(n=>Math.round(n.getBoundingClientRect().top))'
+                            )
+                            assert max(tops)-min(tops)<=2,(width,'four entry links should share a row',tops)
+                        if width<=390:
+                            columns=page.locator('.special-grid .special-card').evaluate_all(
+                                '(nodes)=>nodes.map(n=>Math.round(n.getBoundingClientRect().left))'
+                            )
+                            assert max(columns)-min(columns)<=2,(width,'special cards should stack',columns)
                     if path.startswith(derivative) and path.endswith('.html'):
                         assert page.locator('math[display="block"]').count()>=3,(width,path,'derivative MathML')
                         assert page.locator('math').evaluate_all(
