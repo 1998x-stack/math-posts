@@ -47,6 +47,20 @@ def run():
                         assert page.locator('.special-card').count()==len(specials),(width,'special count')
                         assert page.locator('.entry-grid > a').count()==4,(width,'navigation count')
                         assert page.locator('a[href="#special-series"]').count()>=1,(width,'special entry route')
+                        if width in (1440,390):
+                            page.locator('[data-search-input]').fill('最优常数')
+                            page.locator('[data-special-search]').wait_for(state='visible',timeout=12000)
+                            matches=page.locator('[data-special-results] a')
+                            assert matches.count()>0,(width,'missing specialty search matches')
+                            assert any(
+                                '02-sharp-inequality.html' in href
+                                for href in matches.evaluate_all('(nodes)=>nodes.map(n=>n.getAttribute("href"))')
+                            ),(width,'best-constant lesson not discoverable')
+                            assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1'),(width,'special search overflow')
+                            page.locator('[data-category-filter]').select_option('fill-in')
+                            assert not page.locator('[data-special-search]').is_visible(),(width,'facets must not imply specialty filtering')
+                            page.locator('[data-filter-reset]').click()
+                            assert not page.locator('[data-special-search]').is_visible(),(width,'reset should hide specialty matches')
                         if width==1440:
                             tops=page.locator('.entry-grid > a').evaluate_all(
                                 '(nodes)=>nodes.map(n=>Math.round(n.getBoundingClientRect().top))'
