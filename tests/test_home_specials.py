@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 from bs4 import BeautifulSoup
-from scripts.build_site import DEFAULT_URL, ROOT, build_specials, load_specials
+from scripts.build_site import DEFAULT_URL, ROOT, build_specials, load_specials, enrich_special_head, series_search_records
 
 
 def test_registry_covers_exactly_the_authored_special_folders():
@@ -39,4 +39,20 @@ def test_special_build_uses_registry_without_leaking_editorial_files(tmp_path:Pa
         assert not list(path.rglob('*.py'))
         assert not list(path.rglob('source'))
         for name in item['pages']:
-            assert (path/name).read_bytes()==(ROOT/'specials'/slug/name).read_bytes()
+            src=(ROOT/'specials'/slug/name).read_text(encoding='utf-8')
+            actual=(path/name).read_text(encoding='utf-8')
+            route='specials/'+slug+'/'+('' if name=='index.html' else name)
+            canonical=DEFAULT_URL+route
+            assert actual==enrich_special_head(src,canonical,item['description'])
+            head=BeautifulSoup(actual,'html.parser').head
+            assert len(head.select('link[rel="canonical"]'))==1
+            assert head.select_one('link[rel="canonical"]')['href']==canonical
+            assert head.select_one('meta[property="og:url"]')['content']==canonical
+    records=series_search_records(ROOT,series)
+    assert len(records)==len(urls)
+    assert len({record['url'] for record in records})==len(records)
+    assert any(
+        entry['url'].endswith('/02-sharp-inequality.html') and '最优常数' in entry['title']
+        for entry in records
+    )
+    assert all(record['title'] and record['description'] and record['series'] for record in records)
