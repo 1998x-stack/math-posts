@@ -23,7 +23,8 @@
   },
   "answer": {
     "source_reference": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。",
-    "independent_check": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。"
+    "independent_check": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。",
+    "official": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。"
   },
   "editorial_note": "题源第49—50页利用参数分离与两层辅助函数，本站额外构建严格凸性比较法和交互零点合并演示。",
   "visual": {
@@ -43,5 +44,10 @@
   },
   "publication": {
     "status": "published"
+  },
+  "qa": {
+    "source_checked": true,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
   }
 }
