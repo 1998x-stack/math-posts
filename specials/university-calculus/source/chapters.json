@@ -1,0 +1,594 @@
+{
+  "series": "大学微积分十二讲",
+  "origin": "本对话的大学微积分十二讲，为原创教学专题而非考试题",
+  "chapters": [
+    {
+      "no": 1,
+      "title": "极限与连续",
+      "subtitle": "如何严格描述无限接近？",
+      "slug": "limits-continuity",
+      "fn": "x2",
+      "sections": [
+        {
+          "prose": "对 f(x)=x²，沿数轴靠近 x=1，函数值会接近 1；这是极限的直觉，不是证明。",
+          "formula": "lim(x→1)x²=1",
+          "viz": "plot:x2"
+        },
+        {
+          "prose": "ε–δ 定义要先给 ε 再找 δ，并且对全部满足 0<|x−a|<δ 的输入同时成立。",
+          "formula": "0<|x−a|<δ ⇒ |f(x)−L|<ε",
+          "viz": "tangent:x2"
+        },
+        {
+          "prose": "证明 x² 在 1 的极限：δ≤1 保证 |x+1|<3，取 δ=min(1,ε/3) 得 |x²−1|<ε。",
+          "formula": "δ=min(1,ε/3)",
+          "viz": "area:x2"
+        },
+        {
+          "prose": "连续性定义为极限等于该点的函数值；连续复合函数可以交换适当的极限与函数代入。",
+          "formula": "lim(x→a)f(x)=f(a)",
+          "viz": "plot:sin"
+        },
+        {
+          "prose": "在平面中 xy/(x²+y²) 沿 y=x 趋于 1/2，沿 y=0 趋于 0，故极限不存在。",
+          "formula": "两条路径极限不同",
+          "viz": "level:cross"
+        },
+        {
+          "prose": "夹逼：|x sin(1/x)|≤|x|，即使中间振荡项没有极限，乘积仍趋于零。",
+          "formula": "|x sin(1/x)|≤|x|",
+          "viz": "plot:osc"
+        },
+        {
+          "prose": "证明线性函数 3x−2 在 x→1 时的 ε–δ 条件，试构造 δ=ε/3；再推广到 x²。",
+          "formula": "δ=ε/3",
+          "viz": "sequence:inverse"
+        },
+        {
+          "prose": "极限为导数的差商、积分的 Riemann 和、无穷级数的部分和提供共同语言。",
+          "formula": "极限 → 导数 → 积分",
+          "viz": "flow:limit"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "导数与微分",
+      "subtitle": "曲线如何变成直线？",
+      "slug": "derivatives-differentials",
+      "fn": "x2",
+      "sections": [
+        {
+          "prose": "在 x=1 研究 x² 的割线斜率：((1+h)²−1)/h=2+h，令 h→0 得 2。",
+          "formula": "f'(1)=2",
+          "viz": "tangent:x2"
+        },
+        {
+          "prose": "可导等价于 f(a+h)=f(a)+f'(a)h+o(|h|)，全微分是其中线性部分。",
+          "formula": "Δf=f'(a)h+o(|h|)",
+          "viz": "plot:x2"
+        },
+        {
+          "prose": "乘积法则由加减交叉项证明；链式法则由两层局部线性化组合而来。",
+          "formula": "(fg)'=f'g+fg'",
+          "viz": "flow:derivative"
+        },
+        {
+          "prose": "例如 y=e^(x²)，导数为 2xe^(x²)，在 x=1 时的切线斜率为 2e。",
+          "formula": "y'=2xe^(x²)",
+          "viz": "tangent:exp"
+        },
+        {
+          "prose": "f(x)=|x| 在零点连续，但左右差商分别为 −1 和 1，因此不可导。",
+          "formula": "|x|'_(0) 不存在",
+          "viz": "plot:abs"
+        },
+        {
+          "prose": "位置的导数代表瞬时速度，二阶导数代表加速度；物理预测可从此建立。",
+          "formula": "v(t)=x'(t)",
+          "viz": "plot:sin"
+        },
+        {
+          "prose": "对 (a+h)³−a³ 展开并验证余项 3ah²+h³ 为 o(|h|)，明确基点固定。",
+          "formula": "R(h)=3ah²+h³",
+          "viz": "sequence:inverse"
+        },
+        {
+          "prose": "中值定理连接局部斜率与整体变化；多元导数进一步变成线性映射。",
+          "formula": "df=f'(a)dx",
+          "viz": "flow:derivative"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "微分中值定理",
+      "subtitle": "如何从局部判断整体？",
+      "slug": "mean-value-theorems",
+      "fn": "x2",
+      "sections": [
+        {
+          "prose": "二次函数在 [0,2] 的割线斜率为 2，内部 x=1 的切线斜率恰等于 2。",
+          "formula": "f'(1)=2",
+          "viz": "tangent:x2"
+        },
+        {
+          "prose": "Rolle 定理需要闭区间连续、开区间可导且两端同高，结论是内部有水平切线。",
+          "formula": "f(a)=f(b) ⇒ f'(c)=0",
+          "viz": "plot:rolle"
+        },
+        {
+          "prose": "令 k=(f(b)−f(a))/(b−a)，构造 g(x)=f(x)−k(x−a)，用 Rolle 证明 f'(c)=k。",
+          "formula": "f'(c)=(f(b)−f(a))/(b−a)",
+          "viz": "flow:mvt"
+        },
+        {
+          "prose": "对 e^h 在 [0,h] 用中值定理，得到 e^h−1=he^ξ，h>0 时严格大于 h。",
+          "formula": "e^h>1+h",
+          "viz": "plot:exp"
+        },
+        {
+          "prose": "尖点或端点跳跃会破坏 Rolle 假设。不能把几何看起来有极值当作可导性的证据。",
+          "formula": "可导性是必要假设",
+          "viz": "plot:abs"
+        },
+        {
+          "prose": "Cauchy 中值定理建立 Δf·g'(c)=Δg·f'(c)，是 Taylor 余项的重要基础。",
+          "formula": "Δf·g'(c)=Δg·f'(c)",
+          "viz": "flow:mvt"
+        },
+        {
+          "prose": "若 |f'|≤M，用中值定理证明 |f(x)−f(y)|≤M|x−y|。",
+          "formula": "|Δf|≤M|Δx|",
+          "viz": "sign:positive"
+        },
+        {
+          "prose": "导数符号可判单调；中值公式把导数信息转成全局不等式。",
+          "formula": "局部导数 → 全局增量",
+          "viz": "flow:mvt"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Taylor 定理",
+      "subtitle": "为什么复杂函数可以被多项式替代？",
+      "slug": "taylor-theorem",
+      "fn": "exp",
+      "sections": [
+        {
+          "prose": "指数函数 e^x 在 0 附近由 1+x 和 1+x+x²/2 逐渐逼近。",
+          "formula": "e^x≈1+x+x²/2",
+          "viz": "comparison:exp"
+        },
+        {
+          "prose": "Taylor 系数由基点的导数唯一决定：第 k 次导数匹配迫使系数为 f^(k)(a)/k!。",
+          "formula": "P_n=Σ f^(k)(a)(x−a)^k/k!",
+          "viz": "plot:exp"
+        },
+        {
+          "prose": "Peano 余项为 o(h^n)；Lagrange 余项可用 Cauchy 中值定理证明，给出有界高阶导数误差。",
+          "formula": "|R_n|≤M|h|^(n+1)/(n+1)!",
+          "viz": "error:factorial"
+        },
+        {
+          "prose": "sin(0.5) 可由 x−x³/6+x⁵/120 近似，余项绝对值不超过 0.5⁷/7!。",
+          "formula": "sin x≈x−x³/6+x⁵/120",
+          "viz": "comparison:sin"
+        },
+        {
+          "prose": "e^(−1/x²) 在 0 补零后所有阶导数为零，但附近函数非零，故 C∞ 不保证解析。",
+          "formula": "光滑 ≠ Taylor 级数相等",
+          "viz": "plot:flat"
+        },
+        {
+          "prose": "1/(1+x²) 原点 Taylor 展开只在 |x|<1 收敛；无穷多阶可导不保证全局展开。",
+          "formula": "收敛半径 R=1",
+          "viz": "plot:rational"
+        },
+        {
+          "prose": "若 |x|≤1，使用 e/(n+1)! 作为指数 Taylor 误差上界，选择使误差小于 10⁻⁶ 的阶数。",
+          "formula": "e/(n+1)!<10⁻⁶",
+          "viz": "error:factorial"
+        },
+        {
+          "prose": "数值方法通过局部 Taylor 误差估计控制全局近似；高维二阶项则用 Hessian 表达。",
+          "formula": "局部多项式 + 误差界",
+          "viz": "flow:taylor"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "定积分",
+      "subtitle": "如何把无限多个微小量加起来？",
+      "slug": "riemann-integral",
+      "fn": "x2",
+      "sections": [
+        {
+          "prose": "用小矩形面积和逼近 [0,1] 上 y=x² 下方的面积，逐步细化后得到 1/3。",
+          "formula": "∫_0^1 x²dx=1/3",
+          "viz": "riemann:x2"
+        },
+        {
+          "prose": "Riemann 和 S=Σf(ξ_i)Δx_i 必须在全部足够细分割与取样选择下趋于同一极限。",
+          "formula": "S(P,ξ)=Σ f(ξ_i)Δx_i",
+          "viz": "bars:x2"
+        },
+        {
+          "prose": "Darboux 条件 U(P)−L(P) 可任意小等价于可积；连续函数借一致连续性满足该条件。",
+          "formula": "U(P)−L(P)→0",
+          "viz": "area:x2"
+        },
+        {
+          "prose": "从平方和 Σi²=n(n+1)(2n+1)/6 求右端和极限，得到 ∫_0^1x²dx=1/3。",
+          "formula": "Σi²=n(n+1)(2n+1)/6",
+          "viz": "sequence:riemann"
+        },
+        {
+          "prose": "Dirichlet 函数在每个小区间上确界为 1，下确界为 0，上下和之差无法减小。",
+          "formula": "U(P)−L(P)=b−a",
+          "viz": "level:cross"
+        },
+        {
+          "prose": "微积分基本定理：对连续 f，F(x)=∫_a^x f(t)dt 的导数等于 f(x)。",
+          "formula": "F'(x)=f(x)",
+          "viz": "area:exp"
+        },
+        {
+          "prose": "计算 ∫_0^(2π)sin x dx=0，理解正负有符号面积为何抵消。",
+          "formula": "∫sin x=0",
+          "viz": "area:sin"
+        },
+        {
+          "prose": "换元、分部积分与 Taylor 积分余项都来自求导与累积之间的对应关系。",
+          "formula": "导数 ↔ 积分",
+          "viz": "flow:integral"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "title": "积分方法与应用",
+      "subtitle": "如何把复杂问题化为可计算的累积？",
+      "slug": "integration-methods",
+      "fn": "exp",
+      "sections": [
+        {
+          "prose": "∫2x e^(x²)dx 看起来复杂，但令 u=x²，微分随之变成 du=2x dx。",
+          "formula": "u=x²",
+          "viz": "area:exp"
+        },
+        {
+          "prose": "由链式法则 (F∘φ)'=f(φ)φ'，积分得到一元换元公式；定积分还需同步变换上下限。",
+          "formula": "∫f(φ(t))φ'(t)dt=∫f(u)du",
+          "viz": "flow:integral"
+        },
+        {
+          "prose": "从 (uv)'=u'v+uv' 推得分部积分 ∫u dv=uv−∫v du；定积分形式必须保留边界项。",
+          "formula": "∫u dv=uv−∫v du",
+          "viz": "flow:derivative"
+        },
+        {
+          "prose": "旋转 y=x² 在 0≤x≤1 下方区域，圆盘法给体积 V=π∫_0^1x⁴dx=π/5。",
+          "formula": "V=π/5",
+          "viz": "mesh:bowl"
+        },
+        {
+          "prose": "u=x² 在 [−1,1] 不是一一对应，套用逆函数换元时容易漏掉左右两个分支。",
+          "formula": "非单射需分段",
+          "viz": "plot:x2"
+        },
+        {
+          "prose": "曲线弧长的局部近似来自微小切线段，因此 L=∫√(1+(y')²)dx。",
+          "formula": "L=∫√(1+(y')²)dx",
+          "viz": "tangent:sin"
+        },
+        {
+          "prose": "梯形法误差随 h² 衰减，复合 Simpson 法随 h⁴ 衰减；需给出导数有界的前提。",
+          "formula": "E_T=O(h²), E_S=O(h⁴)",
+          "viz": "riemann:x2"
+        },
+        {
+          "prose": "反常积分扩展到无穷端点，要求先证明极限存在，再进行换元与运算。",
+          "formula": "换元需要收敛条件",
+          "viz": "flow:integral"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "title": "反常积分",
+      "subtitle": "无穷大的区域能有有限体积吗？",
+      "slug": "improper-integrals",
+      "fn": "recipsmooth",
+      "sections": [
+        {
+          "prose": "∫_1^R x⁻²dx=1−1/R，虽然区间无限延伸，截断面积仍趋于 1。",
+          "formula": "∫_1^∞x⁻²dx=1",
+          "viz": "area:recipsmooth"
+        },
+        {
+          "prose": "反常积分通过截断参数的极限定义；第一类是无穷区间，第二类是有奇点的有限区间。",
+          "formula": "∫_a^∞f=lim_(R→∞)∫_a^R f",
+          "viz": "plot:recipsmooth"
+        },
+        {
+          "prose": "非负比较判别：0≤f≤g 且 ∫g 收敛，则 ∫f 收敛。p 积分在无穷远 p>1 收敛。",
+          "formula": "p>1 ⇒ ∫_1^∞x⁻ᵖ 收敛",
+          "viz": "comparison:p"
+        },
+        {
+          "prose": "Gabriel 号角由 y=1/x 绕 x 轴旋转，体积 π∫_1^∞x⁻²dx=π，表面积却因 ∫dx/x 而发散。",
+          "formula": "V=π, S=∞",
+          "viz": "mesh:horn"
+        },
+        {
+          "prose": "∫sin x/x 的振荡可使条件收敛，但绝对值积分发散；不能把条件收敛当成绝对收敛。",
+          "formula": "条件 ≠ 绝对",
+          "viz": "plot:sinc"
+        },
+        {
+          "prose": "Gamma 函数 Γ(s)=∫_0^∞t^(s−1)e⁻ᵗdt，分部积分给出 Γ(s+1)=sΓ(s)。",
+          "formula": "Γ(s+1)=sΓ(s)",
+          "viz": "area:gamma"
+        },
+        {
+          "prose": "用单调正函数的积分估计 Σ_(k>n)1/k² 尾和，得到上界 1/n。",
+          "formula": "尾和 ≤ 1/n",
+          "viz": "error:harmonic"
+        },
+        {
+          "prose": "Gamma(1/2)=√π 与 Gaussian 积分及高维球体积有直接联系。",
+          "formula": "Γ(1/2)=√π",
+          "viz": "flow:integral"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "title": "无穷级数",
+      "subtitle": "无限相加为何可能得到有限值？",
+      "slug": "infinite-series",
+      "fn": "geometric",
+      "sections": [
+        {
+          "prose": "几何级数 0<q<1 的部分和 S_n=(1−q^n)/(1−q)，最终趋向 1/(1−q)。",
+          "formula": "Σq^n=1/(1−q)",
+          "viz": "sequence:geometric"
+        },
+        {
+          "prose": "无穷级数定义为部分和序列的极限；单项 a_n→0 只是收敛的必要条件。",
+          "formula": "S_n→S",
+          "viz": "sequence:harmonic"
+        },
+        {
+          "prose": "Cauchy 准则要求尾项和任意小；比较、比值、根值、积分判别帮助建立不同级数的收敛性。",
+          "formula": "尾和 < ε",
+          "viz": "error:harmonic"
+        },
+        {
+          "prose": "Basel 问题的结果是 Σ1/n²=π²/6，可由 Fourier 理论证明，并能用积分判别估计尾误差。",
+          "formula": "Σ1/n²=π²/6",
+          "viz": "sequence:p2"
+        },
+        {
+          "prose": "调和级数 Σ1/n 发散，虽然每项趋于零；分组证明每批累积量不会消失。",
+          "formula": "Σ1/n 发散",
+          "viz": "sequence:harmonic"
+        },
+        {
+          "prose": "Leibniz 定理对交错且绝对值递减趋零的级数给出收敛与下一项误差界。",
+          "formula": "|R_n|≤b_(n+1)",
+          "viz": "sequence:alternating"
+        },
+        {
+          "prose": "Σn²/3^n 的根值判别极限为 1/3，因此绝对收敛；判别比等于 1 时无结论。",
+          "formula": "根值极限 <1",
+          "viz": "error:factorial"
+        },
+        {
+          "prose": "函数级数把数项级数提升到每个位置上的函数，下一步必须区分逐点与一致收敛。",
+          "formula": "部分和 → 函数列",
+          "viz": "flow:series"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "title": "函数级数",
+      "subtitle": "如何用简单函数构造复杂函数？",
+      "slug": "function-series",
+      "fn": "xpower",
+      "sections": [
+        {
+          "prose": "f_n(x)=x^n 在 [0,1] 逐点收敛但极限不连续：x<1 时为 0，x=1 时为 1。",
+          "formula": "f_n(x)=x^n",
+          "viz": "comparison:xpower"
+        },
+        {
+          "prose": "一致收敛要求 sup_D|f_n−f|→0，即误差阈值对应的 N 不随 x 改变。",
+          "formula": "sup_D|f_n−f|→0",
+          "viz": "error:xpower"
+        },
+        {
+          "prose": "Weierstrass M 判别法：|f_n(x)|≤M_n 且 ΣM_n 收敛，则函数级数一致绝对收敛。",
+          "formula": "ΣM_n 收敛 ⇒ 一致收敛",
+          "viz": "sequence:geometric"
+        },
+        {
+          "prose": "一致收敛时可通过积分误差 ≤ 区间长度×最大偏差，证明极限与积分可交换。",
+          "formula": "∫lim f_n=lim∫f_n",
+          "viz": "area:exp"
+        },
+        {
+          "prose": "sin(nx)/n 一致趋零，导数 cos(nx) 不逐点收敛，说明不能仅靠一致收敛逐项求导。",
+          "formula": "f_n→0, f_n' 不收敛",
+          "viz": "plot:sin"
+        },
+        {
+          "prose": "幂级数在收敛半径内部的紧区间上一致收敛；Fourier 部分和在跳跃附近有 Gibbs 现象。",
+          "formula": "R=1/limsup|a_n|^(1/n)",
+          "viz": "comparison:fourier"
+        },
+        {
+          "prose": "比较 x^n 在 [0,r] 且 r<1 与在 [0,1] 上的一致收敛，计算两种 sup 误差。",
+          "formula": "r^n→0",
+          "viz": "error:xpower"
+        },
+        {
+          "prose": "Picard 迭代是函数序列收敛的应用，它将在微分方程中构造真实的解。",
+          "formula": "一致收敛 → 可积极限",
+          "viz": "flow:series"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "title": "微分方程",
+      "subtitle": "知道变化规律，能否预测未来？",
+      "slug": "differential-equations",
+      "fn": "exp",
+      "sections": [
+        {
+          "prose": "P'=rP 的增长规律给出指数轨道 P=P₀e^(rt)，初值决定具体解。",
+          "formula": "P'=rP",
+          "viz": "plot:exp"
+        },
+        {
+          "prose": "初值问题 y'=F(t,y) 等价于积分方程 y=y₀+∫F(s,y(s))ds。",
+          "formula": "y=y₀+∫F(s,y(s))ds",
+          "viz": "flow:ode"
+        },
+        {
+          "prose": "Picard–Lindelöf：F 连续且关于 y 局部 Lipschitz 时，积分算子在小时间区间上成为压缩映射，存在唯一不动点。",
+          "formula": "Lh<1 ⇒ 压缩",
+          "viz": "sequence:geometric"
+        },
+        {
+          "prose": "Logistic 方程 P'=rP(1−P/K) 的正初值解趋向容量 K，增长率在 P=K/2 最大。",
+          "formula": "P'=rP(1−P/K)",
+          "viz": "plot:logistic"
+        },
+        {
+          "prose": "y'=√|y|，y(0)=0 有延迟起步的一族解，说明右侧连续不保证唯一。",
+          "formula": "连续 ≠ 唯一",
+          "viz": "plot:x2"
+        },
+        {
+          "prose": "阻尼振子能量 E'=−cv²≤0；欠阻尼时相轨道向原点螺旋衰减。",
+          "formula": "E'=-cv²≤0",
+          "viz": "phase:spiral"
+        },
+        {
+          "prose": "Euler 方法用 Y_(n+1)=Y_n+hF(t_n,Y_n) 预测下一步，在适当光滑与 Lipschitz 条件下全局误差 O(h)。",
+          "formula": "Euler 误差 O(h)",
+          "viz": "comparison:euler"
+        },
+        {
+          "prose": "多维动力系统的线性化需要 Jacobian 的特征值来判定局部稳定性。",
+          "formula": "J_F=DF",
+          "viz": "flow:ode"
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "title": "多元微分",
+      "subtitle": "高维空间中的导数是什么？",
+      "slug": "multivariable-derivatives",
+      "fn": "bowl",
+      "sections": [
+        {
+          "prose": "f=x²+2y² 在 (1,1) 附近展开为 3+2h+4k+h²+2k²，因此切平面由线性部分决定。",
+          "formula": "df=2h+4k",
+          "viz": "mesh:bowl"
+        },
+        {
+          "prose": "Fréchet 可微要求存在唯一线性映射 A 使 f(a+h)=f(a)+Ah+o(||h||)；标量情形 A 由梯度表示。",
+          "formula": "Df(a)[h]=∇f(a)·h",
+          "viz": "vector:grad"
+        },
+        {
+          "prose": "由局部线性化可证明可微推出连续，复合映射的导数是 Jacobian 矩阵乘积。",
+          "formula": "J_(F∘G)=J_FJ_G",
+          "viz": "flow:jacobian"
+        },
+        {
+          "prose": "f=x²+2xy+3y²−4x−8y 在 (1,1) 有正定 Hessian；配方 (h+k)²+2k² 证明全局极小。",
+          "formula": "Δf=(h+k)²+2k²",
+          "viz": "level:ellipse"
+        },
+        {
+          "prose": "方向导数只检查固定直线，不保证所有路径上具有统一小 o 余项；Hessian 退化也不能直接判断极值。",
+          "formula": "方向导数 ⇏ 可微",
+          "viz": "level:cross"
+        },
+        {
+          "prose": "隐式曲线 F=0 且 F_y≠0 时可局部解出 y(x)；正则约束 g=c 上极值满足 ∇f=λ∇g。",
+          "formula": "∇f=λ∇g",
+          "viz": "vector:normal"
+        },
+        {
+          "prose": "x⁴+y⁴、−x⁴−y⁴、x⁴−y⁴ 在原点二阶导数都为零，但极值类型不同。",
+          "formula": "H=0 时需高阶分析",
+          "viz": "mesh:saddle"
+        },
+        {
+          "prose": "Jacobian 作为线性映射，其行列式绝对值代表局部面积、体积的缩放因子。",
+          "formula": "体积倍率=|det J|",
+          "viz": "flow:jacobian"
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "title": "多重积分",
+      "subtitle": "如何计算高维空间的整体累积？",
+      "slug": "multiple-integrals",
+      "fn": "bowl",
+      "sections": [
+        {
+          "prose": "在单位方形上分割 f=1+x²+y² 下方的立柱，二维中点 Riemann 和趋向 5/3。",
+          "formula": "∫∫(1+x²+y²)dA=5/3",
+          "viz": "mesh:bowl"
+        },
+        {
+          "prose": "多维 Riemann 和 Σf(ξ_i)|Q_i| 要求任意细分及取样趋同；Jordan 可测要求边界零含量。",
+          "formula": "S(P)=Σf(ξ_i)|Q_i|",
+          "viz": "riemann:x2"
+        },
+        {
+          "prose": "连续函数由一致连续性保证可积，Fubini 通过截面积分把二维积分化为一维迭代积分。",
+          "formula": "∫∫f=∫dx∫fdy",
+          "viz": "flow:fubini"
+        },
+        {
+          "prose": "极坐标 Jacobian 为 r，圆盘面积由 ∫_0^(2π)∫_0^R r drdθ=πR² 推导。",
+          "formula": "dxdy=r drdθ",
+          "viz": "polar:sector"
+        },
+        {
+          "prose": "θ 从 0 到 4π 的极坐标参数域将圆盘重复覆盖两次，局部 Jacobian 无法修复全局重复计数。",
+          "formula": "换元须考虑覆盖次数",
+          "viz": "polar:circles"
+        },
+        {
+          "prose": "球坐标的三条局部正交长度因子为 1、ρ、ρsinφ，因此体积元为 ρ²sinφdρdφdθ。",
+          "formula": "dV=ρ²sinφ dρdφdθ",
+          "viz": "sphere:wire"
+        },
+        {
+          "prose": "先用有限区域 Fubini，再用圆盘极坐标夹逼，可严格证明 Gaussian 积分等于 √π。",
+          "formula": "∫_ℝe^(−x²)dx=√π",
+          "viz": "area:gauss"
+        },
+        {
+          "prose": "十二讲主线：极限控制误差、导数建立局部线性、积分完成整体累积；Jacobian 换元将两者结合。",
+          "formula": "局部模型 + 极限 = 整体",
+          "viz": "flow:jacobian"
+        }
+      ]
+    }
+  ]
+}
