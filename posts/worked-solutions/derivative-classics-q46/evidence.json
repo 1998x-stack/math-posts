@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 46,
+    "pages": [
+      52,
+      53
+    ],
+    "school": "江西师大附中 · 2024届高考三模",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-answer",
+    "checked_elements": [
+      "all subquestions",
+      "parameter boundaries",
+      "official printed answer",
+      "formula structure"
+    ]
+  },
+  "answer": {
+    "official": "a≤0 时在 (0,+∞) 单调递减。a>0 时在 (0,1/2a) 减、(1/2a,+∞) 增。对于 a>0、x>0，有 f(x)−9ln a≥5−7ln2>0。",
+    "independent_check": "Original equations re-derived step-by-step; strict inequalities and endpoints checked."
+  },
+  "editorial_note": "原题与答案取自用户上传 PDF，图像、独立证明、迁移讨论由本站新增。",
+  "visual": {
+    "type": "8 original inline accessible SVGs and a standalone SVG cover",
+    "inline_svg_count": 8,
+    "interactive_parameter": "a",
+    "qa": "Browser inspection not yet verified; CI pending",
+    "standalone_svg_count": 8,
+    "standalone_svg_files": [
+      "assets/fig-01.svg",
+      "assets/fig-02.svg",
+      "assets/fig-03.svg",
+      "assets/fig-04.svg",
+      "assets/fig-05.svg",
+      "assets/fig-06.svg",
+      "assets/fig-07.svg",
+      "assets/fig-08.svg"
+    ],
+    "export_note": "Inline SVG exported as original standalone SVG with explicit fills and strokes; browser pixel comparison not yet verified"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 37,
+    "pages": [
+      43,
+      44
+    ],
+    "school": "江苏南京外国语学校 2024年2月开学考试",
+    "material": "user-uploaded PDF; not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-uploaded-PDF-text",
+    "checked_elements": [
+      "all subparts",
+      "functions and domains",
+      "inequality signs",
+      "reference answer"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）a≤2 时 0 个极值点，a>2 时 2 个；（2）k>1−a²/4 且 b=−a²/4−1/2<1/2−a。",
+    "independent_check": "a=2 时 f′=(eˣ−1)² 不变号，没有极值。；a=3 时截距 −11/4，小于题目上界 −5/2。"
+  },
+  "editorial_note": "题源与独立推导分开；绘图与延伸解释为本站补充。",
+  "diagrams": {
+    "count": 8,
+    "files": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/structure.svg",
+      "assets/comparison.svg",
+      "assets/auxiliary.svg",
+      "assets/verification.svg",
+      "assets/transfer.svg"
+    ],
+    "qa": "Browser and CI verification pending"
+  },
+  "publication": {
+    "status": "published",
+    "reference_pdf_public_url": null
+  }
+}

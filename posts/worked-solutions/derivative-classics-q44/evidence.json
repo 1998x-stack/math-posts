@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 44,
+    "pages": [
+      49,
+      50
+    ],
+    "school": "湖南长沙一中 · 2024届最后一卷",
+    "material": "user-uploaded private PDF; no public download URL",
+    "checksum_sha256": "375c40bcb5f176576841cad38f1d520350ab17bf6d831e4508d480fdab188e9c"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-text-and-rendered-pages",
+    "checked_elements": [
+      "full problem",
+      "domain and parameters",
+      "reference solution",
+      "endpoint conditions"
+    ]
+  },
+  "answer": {
+    "source_reference": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。",
+    "independent_check": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。",
+    "official": "（1）−1−1/e；（2）m>−1 时零个，m=−1 时一个，m<−1 时两个。"
+  },
+  "editorial_note": "题源第49—50页利用参数分离与两层辅助函数，本站额外构建严格凸性比较法和交互零点合并演示。",
+  "visual": {
+    "count": 8,
+    "assets": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/family.svg",
+      "assets/experiment.svg",
+      "assets/threshold.svg",
+      "assets/parameter.svg",
+      "assets/roadmap.svg"
+    ],
+    "source": "original mathematical curves sampled on stated numerical domains",
+    "qa": "static validation completed; browser/CI check pending"
+  },
+  "publication": {
+    "status": "published"
+  },
+  "qa": {
+    "source_checked": true,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
+  }
+}

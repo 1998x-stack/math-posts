@@ -6207,5 +6207,2092 @@
         "function-plot"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q13",
+    "title": "对数幂函数的双层最值：为什么参数只能取 1/e",
+    "subtitle": "先对 x 求极值，再对参数函数 a ln a 求极值，借助两层求导解决恒成立。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先对 x 求极值，再对参数函数 a ln a 求极值，借助两层求导解决恒成立。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 13,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      18,
+      19
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第13题先对 x 求极值，再对参数函数 a ln a 求极值，借助两层求导解决恒成"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q14",
+    "title": "恒成立与隐式零点：无需解根也能精确求最小值",
+    "subtitle": "分离参数后构造辅助函数，用零点满足的等式消去未知量，精确得到 −1/e²。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "分离参数后构造辅助函数，用零点满足的等式消去未知量，精确得到 −1/e²。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 14,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      19,
+      20
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第14题分离参数后构造辅助函数，用零点满足的等式消去未知量，精确得到 −1/e²。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "optimization"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q15",
+    "title": "导数建立余弦下界，再用裂项相消证明数列不等式",
+    "subtitle": "三问递进：函数最值、cosx≥1−x²/2、余弦和严格放缩与裂项。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "三问递进：函数最值、cosx≥1−x²/2、余弦和严格放缩与裂项。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 15,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      21,
+      22
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第15题三问递进：函数最值、cosx≥1−x²/2、余弦和严格放缩与裂项。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "sequences",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q16",
+    "title": "区间端点也随参数移动：双驻点决定最小值位置",
+    "subtitle": "因式分解得到 x=2 和 x=a，再依据区间 [0,a] 进行分类并反求参数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "因式分解得到 x=2 和 x=a，再依据区间 [0,a] 进行分类并反求参数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 16,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      22,
+      23
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第16题因式分解得到 x=2 和 x=a，再依据区间 [0,a] 进行分类并反求参"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q17",
+    "title": "存在性与全域排除：一个指数上界锁定 a 的最大值",
+    "subtitle": "先找可行点 x=0，再利用二次函数上界排除 a>1/2 的全部情况。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先找可行点 x=0，再利用二次函数上界排除 a>1/2 的全部情况。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 17,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      23,
+      24
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第17题先找可行点 x=0，再利用二次函数上界排除 a>1/2 的全部情况。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "reasoning"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q18",
+    "title": "隐式极值点的运动：反函数为什么能替代求根",
+    "subtitle": "构造 Hₛ 分析唯一峰顶，再从零点方程反解 s=Φ(x) 证明峰点随 s 递增。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "构造 Hₛ 分析唯一峰顶，再从零点方程反解 s=Φ(x) 证明峰点随 s 递增。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 18,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      24,
+      25
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第18题构造 Hₛ 分析唯一峰顶，再从零点方程反解 s=Φ(x) 证明峰点随 s "
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization",
+        "reasoning"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q19",
+    "title": "两驻点与一个端点：含参对数函数的最大值竞争",
+    "subtitle": "已知 x=1 是极值点，先消去 b，再判断第二驻点与右端点谁决定最大值。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "已知 x=1 是极值点，先消去 b，再判断第二驻点与右端点谁决定最大值。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 19,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      25,
+      26
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第19题已知 x=1 是极值点，先消去 b，再判断第二驻点与右端点谁决定最大值。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q20",
+    "title": "从驻点到端点：三次函数的最大值竞争",
+    "subtitle": "真正改变最大值归属的是 a=4，而非驻点进入区间的 a=12。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "真正改变最大值归属的是 a=4，而非驻点进入区间的 a=12。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 20,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      26,
+      27
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第20题：真正改变最大值归属的是 a=4，而非驻点进入区间的 a=12。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q21",
+    "title": "双变量割线不等式：用比例换元锁定临界参数",
+    "subtitle": "从割线斜率差商到一个辅助函数，解释为什么参数下界是 −12。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 23,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "从割线斜率差商到一个辅助函数，解释为什么参数下界是 −12。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 21,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      27,
+      28
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第21题：从割线斜率差商到一个辅助函数，解释为什么参数下界是 −12。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions",
+        "reasoning"
+      ],
+      "method": [
+        "algebraic-transform",
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q22",
+    "title": "存在极值点的真正条件：导数必须变号",
+    "subtitle": "对数与根号的严格比较，以及参数水平线与辅助函数值域的关系。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 22,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "对数与根号的严格比较，以及参数水平线与辅助函数值域的关系。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 22,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      28,
+      29
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第22题：对数与根号的严格比较，以及参数水平线与辅助函数值域的关系。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q23",
+    "title": "指数曲线与直线的切线边界：恒成立参数 a≤1",
+    "subtitle": "第（1）问研究整条实轴；第（2）问只看右半轴，临界值来自端点切线斜率。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "第（1）问研究整条实轴；第（2）问只看右半轴，临界值来自端点切线斜率。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 23,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      29,
+      30
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第23题：第（1）问研究整条实轴；第（2）问只看右半轴，临界值来自端点切线斜率。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q24",
+    "title": "临界参数为什么是 2：固定点附近的三层导数",
+    "subtitle": "所有曲线在 (1,0) 处具有水平切线，但只有 a≥2 才在右半轴严格为负。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "所有曲线在 (1,0) 处具有水平切线，但只有 a≥2 才在右半轴严格为负。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 24,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      30,
+      31
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第24题：所有曲线在 (1,0) 处具有水平切线，但只有 a≥2 才在右半轴严格为负。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions",
+        "reasoning"
+      ],
+      "method": [
+        "casework",
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q25",
+    "title": "对数曲线的切线截距与参数最大值",
+    "subtitle": "一问从切线截距解参数，另一问先判断最高点落在端点还是驻点。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "一问从切线截距解参数，另一问先判断最高点落在端点还是驻点。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 25,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      31
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第25题：一问从切线截距解参数，另一问先判断最高点落在端点还是驻点。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions"
+      ],
+      "method": [
+        "parameter-analysis",
+        "casework",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q26",
+    "title": "双极值点弦斜率与对数平均不等式",
+    "subtitle": "把极值点两根的和与积用足，最后将对数引理用于有放回抽球概率。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 24,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "把极值点两根的和与积用足，最后将对数引理用于有放回抽球概率。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 26,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      31,
+      32,
+      33
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第26题：把极值点两根的和与积用足，最后将对数引理用于有放回抽球概率。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "probability-statistics",
+        "reasoning"
+      ],
+      "method": [
+        "algebraic-transform",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q27",
+    "title": "三角切线与平方和型不等式证明",
+    "subtitle": "从端点极限找必要条件，再用导数因式分解证明充分性。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "从端点极限找必要条件，再用导数因式分解证明充分性。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 27,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      33,
+      34
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第27题：从端点极限找必要条件，再用导数因式分解证明充分性。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q28",
+    "title": "移动窗口的极差与正弦极值点对称",
+    "subtitle": "由无极值条件锁定频率，利用四分之一周期窗口研究极差，再对驻点消参。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 30,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "由无极值条件锁定频率，利用四分之一周期窗口研究极差，再对驻点消参。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 28,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      34,
+      35,
+      36
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第28题：由无极值条件锁定频率，利用四分之一周期窗口研究极差，再对驻点消参。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "trigonometry",
+        "derivatives",
+        "optimization",
+        "reasoning"
+      ],
+      "method": [
+        "casework",
+        "construction",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q29",
+    "title": "三次函数极值点与闭区间恒成立",
+    "subtitle": "导函数的根确定 a、b；恒成立先求真正在 [1,5] 内的最大值。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "导函数的根确定 a、b；恒成立先求真正在 [1,5] 内的最大值。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 29,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      36,
+      37
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第29题：导函数的根确定 a、b；恒成立先求真正在 [1,5] 内的最大值。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q30",
+    "title": "从极值到最优参数：先固定 m，再寻找全域最低点",
+    "subtitle": "一个指数乘积的极值，如何变成关于 ln m 的全称不等式？",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 16,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "一个指数乘积的极值，如何变成关于 ln m 的全称不等式？",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 30,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      37
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第30题：一个指数乘积的极值，如何变成关于 ln m 的全称不等式？"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q31",
+    "title": "整数参数为何让双零点消失：构造函数与值域隔离",
+    "subtitle": "用指数变换把 a 从零点方程中剥离，让整数量化条件真正起作用。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "用指数变换把 a 从零点方程中剥离，让整数量化条件真正起作用。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 31,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      37,
+      38
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第31题：用指数变换把 a 从零点方程中剥离，让整数量化条件真正起作用。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "reasoning"
+      ],
+      "method": [
+        "casework",
+        "algebraic-transform",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q32",
+    "title": "一条动直线，两个交点：韦达定理直接控制距离乘积",
+    "subtitle": "无需求出交点根式；距离乘积只取决于两根之积和直线斜率。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "无需求出交点根式；距离乘积只取决于两根之积和直线斜率。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 32,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      38,
+      39
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第32题：无需求出交点根式；距离乘积只取决于两根之积和直线斜率。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "analytic-geometry",
+        "functions"
+      ],
+      "method": [
+        "algebraic-transform",
+        "casework",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q33",
+    "title": "先对 x 取极小，再对 a 取极小：指数不等式的双层优化",
+    "subtitle": "同一个最值可用导数精确求出，也可用指数函数的切线不等式一步获得。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "同一个最值可用导数精确求出，也可用指数函数的切线不等式一步获得。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 33,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      39,
+      40
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第33题：同一个最值可用导数精确求出，也可用指数函数的切线不等式一步获得。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "optimization"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q34",
+    "title": "指数曲线何时刚好压住正弦：全域不等式的相切边界",
+    "subtitle": "把所有 x>0 的比较转化为衰减正弦函数的全局最高点，再读出临界参数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 19,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "把所有 x>0 的比较转化为衰减正弦函数的全局最高点，再读出临界参数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 34,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      40,
+      41
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第34题：把所有 x>0 的比较转化为衰减正弦函数的全局最高点，再读出临界参数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "inequalities"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q35",
+    "title": "双极值点的函数值之和：韦达代换锁定参数",
+    "subtitle": "不求两根的复杂根式，直接用根的和与积消去极值点。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "不求两根的复杂根式，直接用根的和与积消去极值点。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 35,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      41,
+      42
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "不求两根的复杂根式，直接用根的和与积消去极值点。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "optimization"
+      ],
+      "method": [
+        "algebraic-transform",
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q36",
+    "title": "二重零点与极值：三次函数的三等分数列",
+    "subtitle": "先发现极值点，再把空缺的 2d 间隔补成两个 d。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先发现极值点，再把空缺的 2d 间隔补成两个 d。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 36,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      42,
+      43
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "先发现极值点，再把空缺的 2d 间隔补成两个 d。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "sequences",
+        "functions"
+      ],
+      "method": [
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q37",
+    "title": "指数型双极值点与割线的斜率、截距比较",
+    "subtitle": "把 eˣ 视为二次方程的变量，极值点的横坐标恰好互为相反数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "把 eˣ 视为二次方程的变量，极值点的横坐标恰好互为相反数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 37,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      43,
+      44
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "把 eˣ 视为二次方程的变量，极值点的横坐标恰好互为相反数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "algebraic-transform",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q38",
+    "title": "对数数列与割线斜率：等比到等差的桥梁",
+    "subtitle": "对数把乘法变加法；端点斜率比较则化为一个严格递增的辅助函数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "对数把乘法变加法；端点斜率比较则化为一个严格递增的辅助函数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 38,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      44,
+      45,
+      46
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "对数把乘法变加法；端点斜率比较则化为一个严格递增的辅助函数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "sequences",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "construction",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "number-line",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q39",
+    "title": "由导数条件反求参数：切线与指数乘积双极值",
+    "subtitle": "两个导数等式反求三次函数，求导 g=f′e⁻ˣ 后只需分析一个二次因式。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "两个导数等式反求三次函数，求导 g=f′e⁻ˣ 后只需分析一个二次因式。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 39,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      46
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "两个导数等式反求三次函数，求导 g=f′e⁻ˣ 后只需分析一个二次因式。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q45",
+    "title": "切线不在给定点：从切点唯一性到含参零点",
+    "subtitle": "固定零点与严格凹性怎样锁定第二个零点",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "固定零点与严格凹性怎样锁定第二个零点",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 45,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      51,
+      52
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "固定零点与严格凹性怎样锁定第二个零点"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q46",
+    "title": "双变量逐层优化：用两次极小值证明严格不等式",
+    "subtitle": "先定 a 求 x，再定 x 的最优值研究 a",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先定 a 求 x，再定 x 的最优值研究 a",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 46,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      52,
+      53
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "先定 a 求 x，再定 x 的最优值研究 a"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q47",
+    "title": "从端点探路到临界参数：一个恒成立不等式",
+    "subtitle": "必要条件与充分条件为什么必须分开证明",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "必要条件与充分条件为什么必须分开证明",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 47,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      53
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "必要条件与充分条件为什么必须分开证明"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q48",
+    "title": "最优对数下界：从导数到裂项相消",
+    "subtitle": "参数上界 a=2 让复杂对数和变成奇数倒数的首尾相消",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "参数上界 a=2 让复杂对数和变成奇数倒数的首尾相消",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 48,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      54
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "参数上界 a=2 让复杂对数和变成奇数倒数的首尾相消"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "sequences"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q49",
+    "title": "指数与三角函数的连续三问：零点、切线与恒成立",
+    "subtitle": "第二问的函数正好成为第三问的二阶导数",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "第二问的函数正好成为第三问的二阶导数",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 49,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      54,
+      55,
+      56
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第二问的函数正好成为第三问的二阶导数"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "trigonometry",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q40",
+    "title": "从导数正性到恒成立边界：为什么 a=2 可以取到",
+    "subtitle": "两个小问共用一个辅助函数，将对数导数的符号转化为临界参数。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "两个小问共用一个辅助函数，将对数导数的符号转化为临界参数。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 40,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      46,
+      47
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第40题：两个小问共用一个辅助函数，将对数导数的符号转化为临界参数。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q41",
+    "title": "指数乘积的区间最值：驻点何时进入 [0,1]",
+    "subtitle": "已知最小值为 −1，如何从左端导数反推出 k 的精确范围？",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "已知最小值为 −1，如何从左端导数反推出 k 的精确范围？",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 41,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      47,
+      48
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第41题：已知最小值为 −1，如何从左端导数反推出 k 的精确范围？"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "optimization",
+        "inequalities"
+      ],
+      "method": [
+        "parameter-analysis",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q42",
+    "title": "极值条件不足以确定两个参数：原题缺项与条件化证明",
+    "subtitle": "参考解析暗用了 f(0)=2；保留原题原貌，解释为什么 a、b 本来并不唯一。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "draft",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 18,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "参考解析暗用了 f(0)=2；保留原题原貌，解释为什么 a、b 本来并不唯一。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 42,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      48,
+      49
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第42题：参考解析暗用了 f(0)=2；保留原题原貌，解释为什么 a、b 本来并不唯一。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "reasoning"
+      ],
+      "method": [
+        "counterexample",
+        "construction"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q43",
+    "title": "水平驻点不是极值：两个极值点如何在 a=1 合并",
+    "subtitle": "用 y=(1−x)e^x 与水平线 y=a 的交点，判断驻点的出现、合并和消失。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "用 y=(1−x)e^x 与水平线 y=a 的交点，判断驻点的出现、合并和消失。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 43,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      49
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第43题：用 y=(1−x)e^x 与水平线 y=a 的交点，判断驻点的出现、合并和消失。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions"
+      ],
+      "method": [
+        "parameter-analysis",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q44",
+    "title": "两零点合并成相切点：m=−1 的凸性临界",
+    "subtitle": "差函数两端趋于正无穷，参数决定它的谷底是否低于横轴。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "SVG图解"
+    ],
+    "summary": "差函数两端趋于正无穷，参数决定它的谷底是否低于横轴。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 44,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      49,
+      50
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "第44题：差函数两端趋于正无穷，参数决定它的谷底是否低于横轴。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "number-shape",
+        "parameter-analysis"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table",
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q50",
+    "title": "严格恒成立：为什么参数必须大于 2−e",
+    "subtitle": "先对 x 求峰值，再检查严格边界点",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "先对 x 求峰值，再检查严格边界点",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 50,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      56
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "先对 x 求峰值，再检查严格边界点"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q51",
+    "title": "双层最值：从 x 的谷底到参数 a 的下界",
+    "subtitle": "导数因式分解、参数作差与负完全平方",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "导数因式分解、参数作差与负完全平方",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 51,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      56,
+      57
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "导数因式分解、参数作差与负完全平方"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q52",
+    "title": "值域约束：从内部零最小值推出参数方程",
+    "subtitle": "利用 g(x₀)=g′(x₀)=0 消元，不必求复杂切点",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "利用 g(x₀)=g′(x₀)=0 消元，不必求复杂切点",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 52,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      57,
+      58
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "利用 g(x₀)=g′(x₀)=0 消元，不必求复杂切点"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q53",
+    "title": "指数与对数曲线的两条公切线",
+    "subtitle": "相切条件是斜率与截距同时相等；换元则解决双变量不等式",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "相切条件是斜率与截距同时相等；换元则解决双变量不等式",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 53,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      58,
+      59
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "相切条件是斜率与截距同时相等；换元则解决双变量不等式"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q54",
+    "title": "零点和极值点有两个不同临界参数",
+    "subtitle": "−1/e 控制零点；−1/2 控制双极值，最后利用极值点等式消元",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 20,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "−1/e 控制零点；−1/2 控制双极值，最后利用极值点等式消元",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 54,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      59,
+      60,
+      61
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "−1/e 控制零点；−1/2 控制双极值，最后利用极值点等式消元"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "inequalities",
+        "functions"
+      ],
+      "method": [
+        "construction",
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q55",
+    "title": "递推数列下降幅度为何缩小：导数与离散凸性",
+    "subtitle": "同一个差函数 m(x)=h(x)−x 连续解决两个不等式",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "reading_minutes": 22,
+    "tags": [
+      "导数及其应用",
+      "名校模拟",
+      "解答题",
+      "数学图解"
+    ],
+    "summary": "从参数单调性到离散凸性：递推数列从第二项下降、下降幅度不断减小。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 55,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      61,
+      62
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "递推函数 h 与位移差 m 共同控制数列变化"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "sequences",
+        "inequalities"
+      ],
+      "method": [
+        "construction",
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "huangpu-2025-q01",
+    "title": "两个有限集合的并集：共同元素只写一次",
+    "subtitle": "把两集合的所有元素合在一起，得到三个不同的数",
+    "category": "fill-in",
+    "topic": "combinatorics",
+    "status": "published",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "reading_minutes": 4,
+    "tags": [
+      "集合",
+      "并集",
+      "填空题",
+      "2025黄浦一模"
+    ],
+    "summary": "题目给出 A={1,2}、B={1,3}，逐项判断并集成员并检查共同元素不重复。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "question_number": 1,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "A 独有 2，B 独有 3，共同元素 1；两圆全部为并集"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "sets"
+      ],
+      "method": [],
+      "visual": []
+    }
   }
 ]

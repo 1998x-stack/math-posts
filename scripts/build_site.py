@@ -21,9 +21,11 @@ from xml.etree import ElementTree as ET
 if __package__:
     from .related_posts import enrich_article_related, load_reading_paths
     from .atlas import load_atlas, build_papers_index, build_paper_detail
+    from .special_metadata import enrich_special_head, series_search_records
 else:
     from related_posts import enrich_article_related, load_reading_paths
     from atlas import load_atlas, build_papers_index, build_paper_detail
+    from special_metadata import enrich_special_head, series_search_records
 
 ROOT=Path(__file__).resolve().parents[1]
 DEFAULT_URL='https://1998x-stack.github.io/math-posts/'
@@ -219,7 +221,7 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
         feature_markup=f'''<aside class="hero-feature" aria-label="推荐阅读">
             <div class="feature-top"><span>EDITOR'S STARTING POINT</span><span>01 / GUIDE</span></div>
             <div class="feature-art feature-art--cover"><img src="{article_url(feature)+feature['cover']['src']}" alt="{H(feature['cover']['caption'],quote=True)}" loading="eager" decoding="async"></div>
-            <div class="feature-copy"><span class="feature-kicker">本期精选 · {H(labels[(feature['category'],feature['topic'])])}</span>
+            <div class="feature-copy"><span class="feature-kicker">编辑精选 · {H(labels[(feature['category'],feature['topic'])])}</span>
                 <h2><a href="{article_url(feature)}">{H(feature['title'])} <span aria-hidden="true">↗</span></a></h2>
                 <p>{H(feature['subtitle'])}</p>
                 <div class="feature-foot"><span>{feature['reading_minutes']} 分钟深度阅读</span><a href="{article_url(feature)}">进入这篇数学题解 →</a></div>
@@ -270,7 +272,7 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
         )
 
     spotlight=[]
-    for slug,eyebrow in [('jianping-2021-q04','正方体与空间向量'),('jianping-2021-q13','空间轨迹与双曲线'),('jianping-2021-q17','三棱锥与二面角')]:
+    for slug,eyebrow in [('derivative-classics-q04','导数与双零点偏移'),('shanghai-2024-geometry-pudong-q20','解析几何与椭圆焦点弦'),('jianping-2021-q04','空间向量与立体几何')]:
         if slug not in by_slug:continue
         p=by_slug[slug]
         spotlight.append(
@@ -325,7 +327,7 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
       <div class="hero-left">
         <div class="eyebrow"><span class="eyebrow-dot"></span> MATH / VISUAL PROBLEM ATLAS</div>
         <h1 id="home-title">让抽象的数学题，<br>变成<span class="marker">看得见</span>的推导。</h1>
-        <p class="hero-text">从 PDF 原题出发，先看关键观察，再一步步推导；遇到空间几何，通过可旋转的三维场景建立直觉。</p>
+        <p class="hero-text">从真实试卷题目与专题母题出发，先观察关键结构，再逐步核对推导；空间几何配有可视化场景帮助建立直觉。</p>
         <div class="hero-actions"><a class="primary-link" href="#reading-paths">选择一条学习路径 <span aria-hidden="true">↗</span></a><a class="secondary-link" href="#discover">搜索数学题目 ↗</a></div>
         <div class="hero-stats" aria-label="知识库概览"><div><strong>{count}</strong><span>篇数学题解</span></div><div><strong>{len(knowledge_map["areas"]) if knowledge_map else len(active)}</strong><span>大知识领域</span></div><div><strong>{len(route_cards)}</strong><span>条学习路径</span></div></div>
       </div>{feature_markup}
@@ -333,7 +335,7 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
     <nav class="entry-strip" aria-label="探索方式"><div class="container entry-grid">
       <a href="#categories"><span class="entry-index">01 / SUBJECTS</span><strong>按知识点探索</strong><span>深入七大数学领域与先修知识 ↗</span></a>
       <a href="papers/"><span class="entry-index">02 / PAPERS</span><strong>按试卷与题号浏览</strong><span>学校 · 地区 · 一模 / 二模 ↗</span></a>
-       <a href="#reading-paths"><span class="entry-index">03 / PATHS</span><strong>按学习顺序阅读</strong><span>沿题目知识点逐步进阶 ↗</span></a>
+       <a href="#special-series"><span class="entry-index">03 / SERIES</span><strong>专题课程与压轴题</strong><span>导数 · 代数 · 几何 · 数论 ↗</span></a>
       <a href="#discover"><span class="entry-index">04 / INDEX</span><strong>直接查找一篇文章</strong><span>按关键词与主题筛选 ↗</span></a>
     </div></nav>
     <section class="container spotlight-section" aria-labelledby="spotlight-title">
@@ -366,13 +368,14 @@ def build_home(categories,posts,base,papers=None,taxonomy=None,knowledge_map=Non
         <button type="button" class="facet-reset" data-filter-reset>清除筛选</button>
         <span class="visible-count" aria-live="polite" data-visible-count>共 {count} 篇文章</span>
       </div>
+      <section class="special-matches" data-special-search hidden aria-labelledby="special-results-heading"><div class="special-match-head"><h3 id="special-results-heading">专题课程匹配</h3><span data-special-count></span></div><div class="special-match-list" data-special-results></div><p class="special-search-hint">专题课程按关键词匹配；试卷来源、答题形式等筛选只作用于下方题库。</p></section>
       <div class="index-list" data-post-grid data-page-size="{HOME_PAGE_SIZE}">{''.join(search_cards)}</div>
       <p class="empty-result" hidden data-no-results>没有找到匹配的文章。试试更简短的关键词，或清除筛选条件。</p>
       <div class="index-footer"><nav class="pagination" data-home-pagination aria-label="文章索引分页" hidden></nav><a href="archive/">查看完整时间归档 ↗</a></div>
     </section>
     <section class="closing"><div class="container"><div class="eyebrow">OPEN MATHEMATICS / SOURCE-VERIFIED</div>
       <h2>从原题到答案，每一步都可以核对。</h2>
-      <p>每篇题解连接 PDF 来源页码、数学推导与图形实验。想按知识体系检索？前往知识地图；想了解内容生产方式？阅读仓库规范。</p>
+      <p>试卷题解标明原题来源与核对范围，独立专题讲义明确教学编写边界；推导与图形实验相互印证。想按知识体系检索？前往知识地图。</p>
       <div class="closing-actions"><a href="topics/">探索知识地图 ↗</a><a href="https://github.com/1998x-stack/math-posts">查看数学题库仓库 ↗</a></div>
     </div></section>'''
     return html_page(title='math-posts · 数学题目与知识图谱',description='按知识点、学校试卷、原卷题号、解题方法与可视化浏览数学题；每题具有可核对的数学推导。',canonical=base,body=body)
@@ -600,6 +603,75 @@ def build_feed(categories:list,posts:list,base:str)->str:
     return ET.tostring(rss,encoding='utf-8',xml_declaration=True).decode('utf-8')+'\n'
 
 
+def load_specials(root:Path):
+    """Only explicitly registered special pages may enter the public build."""
+    series=json.loads((root/'content/specials.json').read_text(encoding='utf-8'))
+    assert isinstance(series,list) and series, 'Specials registry must be nonempty'
+    seen=set()
+    for item in series:
+        slug=item.get('slug','')
+        assert VALID_SLUG.fullmatch(slug) and slug not in seen,slug
+        seen.add(slug)
+        assert isinstance(item.get('order'),int) and item['order']>=0,slug
+        assert all(isinstance(item.get(k),str) and item[k].strip() for k in ('title','eyebrow','description')),slug
+        pages=item.get('pages')
+        assert isinstance(pages,list) and len(pages)>1 and pages[0]=='index.html',slug
+        assert len(pages)==len(set(pages)),slug
+        assert all(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_.-]*\.html',p) for p in pages),slug
+        dirs=item.get('asset_dirs')
+        assert isinstance(dirs,list) and len(dirs)==len(set(dirs)),slug
+        assert all(d in ('assets','svg') for d in dirs),slug
+        src=root/'specials'/slug
+        assert src.is_dir(),f'Missing series: {slug}'
+        actual={p.name for p in src.glob('*.html')}
+        assert actual==set(pages),f'Unregistered/missing pages in {slug}: {actual.symmetric_difference(pages)}'
+        assert all((src/d).is_dir() for d in dirs),f'Missing assets in {slug}'
+    assert len({s['order'] for s in series})==len(series),'Duplicate series order'
+    return sorted(series,key=lambda x:x['order'])
+
+
+def render_special_gallery(series):
+    """One editorial grid replacing multiple single-card sections."""
+    if not series:return ''
+    cards=[]
+    for item in series:
+        url=f'specials/{item["slug"]}/'
+        cards.append(
+            '<article class="route-card special-card">'
+            '<div class="route-top"><span>'+H(item['eyebrow'])+'</span><span>'+str(len(item['pages'])-1)+' 篇</span></div>'
+            '<h3><a href="'+H(url,quote=True)+'">'+H(item['title'])+'</a></h3>'
+            '<p>'+H(item['description'])+'</p>'
+            '<a class="route-start" href="'+H(url,quote=True)+'">阅读专题 <span aria-hidden="true">↗</span></a>'
+            '</article>'
+        )
+    return ('<section id="special-series" class="container spotlight-section special-series" aria-labelledby="special-series-title">'
+        '<div class="section-header"><div><div class="eyebrow muted">CURATED MATHEMATICS / DEEP DIVES</div>'
+        '<h2 id="special-series-title">数学专题 · 从一题走向一类题</h2></div>'
+        '<p>专题讲义与原卷题解分开收录；每套课程有独立的学习路径。</p></div>'
+        '<div class="route-grid special-grid">'+''.join(cards)+'</div></section>')
+
+
+def build_specials(root:Path,out:Path,base:str):
+    series=load_specials(root)
+    urls=[]
+    for item in series:
+        slug=item['slug']
+        src=root/'specials'/slug
+        dst=out/'specials'/slug
+        dst.mkdir(parents=True,exist_ok=True)
+        for name in item['pages']:
+            route=f'specials/{slug}/'+('' if name=='index.html' else name)
+            source=(src/name).read_text(encoding='utf-8')
+            transformed=enrich_special_head(source,url_join(base,route),item['description'])
+            (dst/name).write_text(transformed,encoding='utf-8')
+            urls.append(url_join(base,route))
+        for d in item['asset_dirs']:
+            shutil.copytree(src/d,dst/d)
+        for stylesheet in src.glob('*.css'):
+            shutil.copy2(stylesheet,dst/stylesheet.name)
+    return urls,render_special_gallery(series)
+
+
 def build(root:Path,out:Path,base:str):
     base=base.rstrip('/')+'/'
     assert base.startswith('https://') or base.startswith('http://localhost:'), 'Provide valid HTTPS base URL'
@@ -608,26 +680,11 @@ def build(root:Path,out:Path,base:str):
     categories,posts,knowledge_map=data(root)
     papers,taxonomy=load_atlas(root,posts,knowledge_map)
     home=build_home(categories,posts,base,papers,taxonomy,knowledge_map)
-    special=root/'specials/ellipse-triangle'
-    special_urls=[]
-    if special.is_dir():
-        target=out/'specials/ellipse-triangle'
-        target.mkdir(parents=True,exist_ok=True)
-        pages=['index.html','01-affine.html','02-trigonometry.html','03-vieta.html','04-cauchy.html','05-hadamard.html','06-tangent.html','07-conjugate.html']
-        for name in pages:
-            shutil.copy2(special/name,target/name)
-            special_urls.append(url_join(base,'specials/ellipse-triangle/'+('' if name=='index.html' else name)))
-        shutil.copytree(special/'svg',target/'svg')
+    special_urls, special_gallery=build_specials(root,out,base)
+    if special_gallery:
         marker='<section id="categories"'
-        assert marker in home
-        home=home.replace(marker, '<section class="container spotlight-section" aria-labelledby="special-title"><div class="section-header"><div><div class="eyebrow muted">MATHEMATICAL EXPLORATIONS</div><h2 id="special-title">数学专题 · 一题多解</h2></div></div><div class="route-grid"><article class="route-card"><h3><a href="specials/ellipse-triangle/">椭圆内接三角形：七种证明</a></h3><p>从仿射变换到共轭直径，七篇独立图解与交互实验。</p><a class="route-start" href="specials/ellipse-triangle/">进入专题 →</a></article></div></section>'+marker,1)
-    pole_special=root/'specials/pole-polar'
-    if pole_special.is_dir():
-        pole_target=out/'specials/pole-polar'
-        shutil.copytree(pole_special,pole_target,ignore=shutil.ignore_patterns('README.md','evidence'))
-        for page in sorted(pole_special.glob('*.html')):
-            special_urls.append(url_join(base,'specials/pole-polar/'+('' if page.name=='index.html' else page.name)))
-        home=home.replace('<section id="categories"', '<section class="container spotlight-section"><h2>数学专题 · 极点—极线</h2><p><a href="specials/pole-polar/">从圆反演到射影对偶：十一讲</a></p></section><section id="categories"',1)
+        assert home.count(marker)==1, 'Homepage categories anchor must be unique'
+        home=home.replace(marker,special_gallery+marker,1)
     write(out,'index.html',home)
     write(out,'papers/index.html',build_papers_index(papers,posts,base,html_page))
     public_papers=[paper for paper in papers if any(p["paper_id"]==paper["id"] and p["status"]=="published" for p in posts)]
@@ -663,6 +720,7 @@ def build(root:Path,out:Path,base:str):
               'facet_terms':' '.join(facet_tokens[tag] for values in p['facets'].values() for tag in values)}
             for p in ordered]
     write(out,'posts.json',json.dumps(search,ensure_ascii=False,indent=2)+'\n')
+    write(out,'specials-search.json',json.dumps(series_search_records(root,load_specials(root)),ensure_ascii=False,separators=(',',':'))+'\n')
     urls=[base]+[url_join(base,archive_page_url(i)) for i in range(1,archive_page_count(posts)+1)]+[url_join(base,'topics/'),url_join(base,'question-types/'),url_join(base,'papers/')]+[url_join(base,f'papers/{paper["id"]}/') for paper in public_papers]+[url_join(base,f'categories/{c["slug"]}/') for c in categories]+[url_join(base,article_url(p)) for p in published]
     urls.extend(special_urls)
     sitemap=''.join(f'<url><loc>{X(u)}</loc></url>' for u in urls)

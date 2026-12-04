@@ -1,0 +1,40 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 27,
+    "pages": [
+      33,
+      34
+    ],
+    "school": "湖南师大附中 · 2023—2024 高三下一模",
+    "material": "user-uploaded private PDF, no public URL"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-pages",
+    "checked_elements": [
+      "complete subparts",
+      "reference answers",
+      "parameters, strict inequalities and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）πx−2y+2−π²/2=0；（2）a≤3；sin²x·tan x>x³。",
+    "independent_check": "见 index.html 中的完整推导、退化情形和验证"
+  },
+  "editorial_note": "用户上传PDF中的【答案】与【详解】属于题源；本站图解、解释和交互属独立编辑补充。",
+  "math_equations": [
+    "切线方程的来源",
+    "把恒成立不等式改写",
+    "求出 a≤3 这个必要条件",
+    "证明边界 a=3 确实成立",
+    "构造末问的差函数",
+    "配平方调用前一问结论"
+  ],
+  "visual": {
+    "type": "standalone SVG and parameter-driven interactive chart",
+    "default_value": 3,
+    "qa": "CI/browser status not yet verified"
+  }
+}

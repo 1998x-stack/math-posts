@@ -1,0 +1,52 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 43,
+    "pages": [
+      49
+    ],
+    "school": "重庆西南大学附中 · 2024届高考全真模拟",
+    "material": "user-uploaded private PDF; no public download URL",
+    "checksum_sha256": "375c40bcb5f176576841cad38f1d520350ab17bf6d831e4508d480fdab188e9c"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-text-and-rendered-pages",
+    "checked_elements": [
+      "full problem",
+      "domain and parameters",
+      "reference solution",
+      "endpoint conditions"
+    ]
+  },
+  "answer": {
+    "source_reference": "（1）a=1，切线 y=1；（2）0<a<1。",
+    "independent_check": "（1）a=1，切线 y=1；（2）0<a<1。",
+    "official": "（1）a=1，切线 y=1；（2）0<a<1。"
+  },
+  "editorial_note": "来源PDF第49页的原题与参考答案已核对；本站额外添加峰顶相切、双极值点合并及参数动态变化的可视化。",
+  "visual": {
+    "count": 8,
+    "assets": [
+      "assets/cover.svg",
+      "assets/derivative.svg",
+      "assets/sign.svg",
+      "assets/family.svg",
+      "assets/experiment.svg",
+      "assets/threshold.svg",
+      "assets/parameter.svg",
+      "assets/roadmap.svg"
+    ],
+    "source": "original mathematical curves sampled on stated numerical domains",
+    "qa": "static validation completed; browser/CI check pending"
+  },
+  "publication": {
+    "status": "published"
+  },
+  "qa": {
+    "source_checked": true,
+    "mathematical_boundaries_checked": true,
+    "browser_qa": "pending GitHub Actions"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "series_id": "derivative-zero-offset",
+  "title": "构造函数与对称比较 · 零点等式挖掘隐藏关系",
+  "published_material": "standalone pedagogical series, not an additional exam paper",
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_format": "user-uploaded PDF",
+    "access": "conversation attachment; not public and not linked",
+    "page_count": 62,
+    "question_number": 4,
+    "question_page": 6,
+    "school": "山东省实验中学（2024届高三高考定心卷）",
+    "source_answer": "（1）m∈(0,e]；（2）x1+x2>2",
+    "source_solution": "对称差 P(t)=f(1+t)-f(1-t) 与反射点 2-x1"
+  },
+  "expanded_lecture": {
+    "title": "导数压轴专题_对称比较与零点关系_三道变式详解.pdf",
+    "page_count": 15,
+    "origin": "generated during this conversation",
+    "content_map": {
+      "01-core.html": "讲义第3–8页；母题与对数平均数推导",
+      "02-product.html": "讲义第9–10页；变式一",
+      "03-quadratic.html": "讲义第11–12页；变式二",
+      "04-convex.html": "讲义第13–14页；变式三"
+    }
+  },
+  "chapters": [
+    {
+      "file": "01-core.html",
+      "original_question": true,
+      "reference_answer_from_source": true,
+      "additional_proofs": [
+        "logarithmic-mean inequalities",
+        "x1*x2<1"
+      ],
+      "example": {
+        "m": 4
+      }
+    },
+    {
+      "file": "02-product.html",
+      "original_question": false,
+      "editorial_exercise": true,
+      "conditions": "0<q<1/e",
+      "result": "x1+x2>2, x1*x2<1",
+      "example": {
+        "q": 0.2
+      }
+    },
+    {
+      "file": "03-quadratic.html",
+      "original_question": false,
+      "editorial_exercise": true,
+      "conditions": "c>(1+ln2)/2",
+      "result": "x1+x2>sqrt(2), x1*x2<1/2",
+      "example": {
+        "c": 1
+      }
+    },
+    {
+      "file": "04-convex.html",
+      "original_question": false,
+      "editorial_exercise": true,
+      "conditions": "lambda>0,c>lambda*(1-ln(lambda))",
+      "result": "x1+x2<2ln(lambda), exp((x1+x2)/2)<lambda",
+      "example": {
+        "lambda": 1,
+        "c": 2
+      }
+    }
+  ],
+  "qa": {
+    "source_checked": "user-uploaded original PDF and subsequently generated 15-page tutorial",
+    "independent_math": "both symbolic derivations and numerical examples described; automated tests in tests/test_derivative_zero_offset.py",
+    "browser_checked": false,
+    "ci_status": "not yet verified",
+    "note": "Browser/CI status must be updated only after actual checks."
+  }
+}

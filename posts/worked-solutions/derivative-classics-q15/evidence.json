@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 15,
+    "pages": [
+      21,
+      22
+    ],
+    "school": "长沙长郡中学 · 2024届高考适应性试题",
+    "material": "user-uploaded private PDF, not public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "full question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：第（1）问 π/4−1，后两问证明见解析。",
+    "independent_check": "a<1/2 时 f″(0)=2a−1<0，原点成为局部极大值，因此 a≥1/2 还是全域非负的必要条件。"
+  },
+  "editorial_note": "原卷提供【答案】【详解】，本文额外的教学步骤、独立核验与函数 SVG 是独立编写，不冒充原卷。",
+  "math_equations": [
+    "先利用偶性",
+    "第一问求谷底",
+    "第二问再次求导",
+    "第三问逐项放缩",
+    "裂项相消"
+  ],
+  "visual": {
+    "type": "sampled standalone SVG + HTML parameter explorer",
+    "parameter_values": [
+      [
+        "a=1/π",
+        0.3183098861837907
+      ],
+      [
+        "a=1/2",
+        0.5
+      ],
+      [
+        "a=0.65",
+        0.65
+      ]
+    ],
+    "default_value": 0.3183098861837907,
+    "qa": "browser QA pending"
+  }
+}

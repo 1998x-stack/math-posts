@@ -161,7 +161,17 @@
             "derivative-classics-q06",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "songjiang-2023-mock-q14"
+            "songjiang-2023-mock-q14",
+            "derivative-classics-q25",
+            "derivative-classics-q27",
+            "derivative-classics-q28",
+            "derivative-classics-q29",
+            "derivative-classics-q35",
+            "derivative-classics-q36",
+            "derivative-classics-q37",
+            "derivative-classics-q38",
+            "derivative-classics-q39",
+            "derivative-classics-q53"
           ],
           "outcomes": [
             "用平均变化率理解瞬时变化率",
@@ -192,7 +202,44 @@
             "derivative-classics-q08",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "songjiang-2023-mock-q19"
+            "songjiang-2023-mock-q19",
+            "derivative-classics-q13",
+            "derivative-classics-q14",
+            "derivative-classics-q15",
+            "derivative-classics-q16",
+            "derivative-classics-q17",
+            "derivative-classics-q18",
+            "derivative-classics-q19",
+            "derivative-classics-q20",
+            "derivative-classics-q21",
+            "derivative-classics-q22",
+            "derivative-classics-q23",
+            "derivative-classics-q24",
+            "derivative-classics-q25",
+            "derivative-classics-q26",
+            "derivative-classics-q27",
+            "derivative-classics-q28",
+            "derivative-classics-q29",
+            "derivative-classics-q45",
+            "derivative-classics-q46",
+            "derivative-classics-q47",
+            "derivative-classics-q48",
+            "derivative-classics-q49",
+            "derivative-classics-q35",
+            "derivative-classics-q36",
+            "derivative-classics-q37",
+            "derivative-classics-q38",
+            "derivative-classics-q39",
+            "derivative-classics-q40",
+            "derivative-classics-q41",
+            "derivative-classics-q43",
+            "derivative-classics-q44",
+            "derivative-classics-q50",
+            "derivative-classics-q51",
+            "derivative-classics-q52",
+            "derivative-classics-q53",
+            "derivative-classics-q54",
+            "derivative-classics-q55"
           ],
           "outcomes": [
             "用导数判断单调区间",
@@ -300,7 +347,9 @@
             "jianping-2021-q12",
             "shanghai-putuo-2023-q04",
             "chongming-2023-q10",
-            "derivative-classics-q09"
+            "derivative-classics-q09",
+            "derivative-classics-q31",
+            "derivative-classics-q34"
           ],
           "outcomes": [
             "结合周期性统计区间内交点",
@@ -333,7 +382,8 @@
             "week12-gaosan-q12",
             "jiading-2023-q18",
             "songjiang-2023-mock-q12",
-            "songjiang-2023-mock-q21"
+            "songjiang-2023-mock-q21",
+            "derivative-classics-q55"
           ],
           "outcomes": [
             "从规律或递推关系表示数列",
@@ -562,7 +612,8 @@
           "posts": [
             "jianping-2021-q02",
             "songjiang-2023-mock-q07",
-            "yangpu-2023-q06"
+            "yangpu-2023-q06",
+            "derivative-classics-q32"
           ],
           "outcomes": [
             "用坐标描述点和方向",
@@ -882,7 +933,8 @@
             "shanghai-putuo-2023-q03",
             "songjiang-2023-mock-q13",
             "shanghai-putuo-2023-q14",
-            "chongming-2023-q14"
+            "chongming-2023-q14",
+            "derivative-classics-q26"
           ],
           "outcomes": [
             "判断不等式变形是否保持方向",
@@ -907,7 +959,8 @@
             "chongming-2023-q01",
             "songjiang-2023-mock-q01",
             "yangpu-2023-q02",
-            "songjiang-2023-mock-q21"
+            "songjiang-2023-mock-q21",
+            "huangpu-2025-q01"
           ],
           "outcomes": [
             "将条件集合转化成区间",
@@ -963,7 +1016,10 @@
             "jiading-2023-q20",
             "songjiang-2023-mock-q19",
             "shanghai-putuo-2023-q11",
-            "shanghai-putuo-2023-q12"
+            "shanghai-putuo-2023-q12",
+            "derivative-classics-q20",
+            "derivative-classics-q30",
+            "derivative-classics-q33"
           ],
           "outcomes": [
             "把文字条件转成变量、约束和目标",

@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 14,
+    "pages": [
+      19,
+      20
+    ],
+    "school": "长沙长郡中学 · 2024届考前模拟",
+    "material": "user-uploaded private PDF, not public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "full question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：第（1）问增减增；第（2）问 a≤−1/e²。",
+    "independent_check": "α≈3.146193；利用零点方程计算 h(α) 可精确为 −e⁻²，而非数值近似。"
+  },
+  "editorial_note": "原卷提供【答案】【详解】，本文额外的教学步骤、独立核验与函数 SVG 是独立编写，不冒充原卷。",
+  "math_equations": [
+    "第一问因式分解",
+    "分离参数",
+    "辅助函数导数",
+    "借零点等式消去 α",
+    "比较区间端点"
+  ],
+  "visual": {
+    "type": "sampled standalone SVG + HTML parameter explorer",
+    "parameter_values": [
+      [
+        "a=−0.20",
+        -0.2
+      ],
+      [
+        "临界 a=−1/e²",
+        -0.1353352832366127
+      ],
+      [
+        "a=−0.10",
+        -0.1
+      ]
+    ],
+    "default_value": -0.1353352832366127,
+    "qa": "browser QA pending"
+  }
+}

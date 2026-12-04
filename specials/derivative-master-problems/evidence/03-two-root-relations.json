@@ -1,0 +1,15 @@
+{
+  "slug": "03-two-root-relations",
+  "title": "双根关系与对数夹逼",
+  "origin": "original pedagogical problems based on conversation 2026-12-01",
+  "original_exam": false,
+  "official_solution": false,
+  "math_checks": {
+    "domain_checked": true,
+    "parameters_checked": true,
+    "strict_inequality_checked": true,
+    "proof_in_article": true
+  },
+  "key_claim": "两个根分别满足同一个等式时，先作差消去参数，再尝试比值 t=β/α、和差或对称变换。目标是将两个未知量降为一个可求导变量。",
+  "notes": "Original teaching material; interactively generated samples are not substitutes for proof."
+}

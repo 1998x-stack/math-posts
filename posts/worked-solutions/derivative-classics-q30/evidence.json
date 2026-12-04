@@ -1,0 +1,36 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 30,
+    "pages": [
+      37
+    ],
+    "school": "湖北武汉二中 · 2024高三最后一卷",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-PDF-text-and-rendered-reference",
+    "checked_elements": [
+      "full question and subparts",
+      "printed answer",
+      "parameter and domain boundaries"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）极小值 −m/e²，无极大值；（2）m 最大值 e²。",
+    "independent_check": "题源参考答案：（1）极小值 −m/e²，无极大值；（2）m 最大值 e²。本站核对：G′(0)=0，G″>0，m=e² 在 x=0 取等。"
+  },
+  "editorial_note": "题源第37页原题为 m(x+1)eˣ，而【详解】首行写 m(x+2)eˣ，属原解析文本笔误；以题干及随后正确导数、结论为准，保留说明。",
+  "visual": {
+    "type": "independent standalone SVG and offline parameter-driven SVG",
+    "default_value": 7.3890560989306495,
+    "parameter_values": [
+      7.3890560989306495,
+      3,
+      10
+    ],
+    "qa": "browser QA pending; repo CI needed"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 28,
+    "pages": [
+      34,
+      35,
+      36
+    ],
+    "school": "湖南师大附中 · 2024 年二模",
+    "material": "user-uploaded private PDF, no public URL"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-pages",
+    "checked_elements": [
+      "complete subparts",
+      "reference answers",
+      "parameters, strict inequalities and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）[π/8+nπ,5π/8+nπ]；（2）[(2−√2)/2,√2]；（3）k=π/2。",
+    "independent_check": "见 index.html 中的完整推导、退化情形和验证"
+  },
+  "editorial_note": "用户上传PDF中的【答案】与【详解】属于题源；本站图解、解释和交互属独立编辑补充。",
+  "math_equations": [
+    "为什么无极值条件十分重要",
+    "由第三个值关系求频率",
+    "求递减区间",
+    "双点差的最大值就是窗口极差",
+    "无内部极值：端点差最多 √2",
+    "包含极值点：最小极差",
+    "严格按顺序进行图像变换",
+    "极值点方程不用显式求解",
+    "用驻点等式消去 k",
+    "由余弦对称求出 k"
+  ],
+  "visual": {
+    "type": "standalone SVG and parameter-driven interactive chart",
+    "default_value": 0,
+    "qa": "CI/browser status not yet verified"
+  }
+}

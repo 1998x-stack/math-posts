@@ -27,8 +27,8 @@
       "title": "导数及其应用大题（解析版）",
       "format": "pdf",
       "access": "user-uploaded",
-      "page_count": null,
-      "checksum_sha256": null,
+      "page_count": 62,
+      "checksum_sha256": "375c40bcb5f176576841cad38f1d520350ab17bf6d831e4508d480fdab188e9c",
       "public_url": null,
       "notes": "来源由用户上传；仅登记元数据，不在公开站点伪造 PDF 下载链接。"
     },
@@ -101,6 +101,26 @@
       "checksum_sha256": null,
       "public_url": null,
       "notes": "来源由用户上传；仅登记元数据，不在公开站点伪造 PDF 下载链接。"
+    },
+    {
+      "id": "shanghai-2025-first-mock-questions-source",
+      "title": "2025届上海高三一模汇编",
+      "format": "pdf",
+      "access": "user-uploaded",
+      "page_count": 108,
+      "checksum_sha256": "a883494fdd7f63489ac36300d887bd024ed954cb0bd4bf9417bc507b31a5d7b6",
+      "public_url": null,
+      "notes": "用户桌面本地题源；仅登记元数据，不公开 PDF 地址。"
+    },
+    {
+      "id": "shanghai-2025-first-mock-answers-source",
+      "title": "2025届上海高三一模汇编 答案",
+      "format": "pdf",
+      "access": "user-uploaded",
+      "page_count": 64,
+      "checksum_sha256": "88520037c0c3a3136d28035567754dee6ded29b38d2e50d978caefc93fb83b67",
+      "public_url": null,
+      "notes": "用户桌面本地题源；仅登记元数据，不公开 PDF 地址。"
     }
   ]
 }
