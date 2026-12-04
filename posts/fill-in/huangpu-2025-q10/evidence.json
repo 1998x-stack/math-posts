@@ -4,7 +4,12 @@
     "question_number": 10,
     "question_pdf_page": 3,
     "answer_pdf_page": 2,
-    "answers_source_id": "shanghai-2025-first-mock-answers-53p-source"
+    "answers_source_id": "shanghai-2025-first-mock-answers-53p-source",
+    "question": 10,
+    "pages": [
+      3
+    ],
+    "region": "黄浦区"
   },
   "reference_answer": "√2/2",
   "independent_check": "z₁=0在圆上，z₂=−1/2+i/2在垂直平分线上，两点距√2/2；与几何下界相同。",
@@ -14,6 +19,12 @@
     "answer_checked": true,
     "math_checked": true,
     "browser": "not-run",
-    "ci": "not-run"
+    "ci": "not-run",
+    "source_checked": true,
+    "browser_visual_test": "not-run"
+  },
+  "answer": {
+    "official": "√2/2",
+    "independent_check": "z₁=0在圆上，z₂=−1/2+i/2在垂直平分线上，两点距√2/2；与几何下界相同。"
   }
 }

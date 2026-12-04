@@ -5,7 +5,11 @@
     "answer_pdf_page": 2,
     "paper_id": "huangpu-2025-first-mock",
     "question_source": "shanghai-2025-first-mock-questions-source",
-    "answer_source": "shanghai-2025-first-mock-answers-53p-source"
+    "answer_source": "shanghai-2025-first-mock-answers-53p-source",
+    "pages": [
+      2
+    ],
+    "region": "黄浦区"
   },
   "reference_answer": "2π",
   "independent_check": "展开矩形的长是2π，宽是1，面积仍为2π；与参考答案一致。",
@@ -14,6 +18,11 @@
     "source_checked": true,
     "math_checked": true,
     "browser_test": "not-run",
-    "ci": "not-run"
+    "ci": "not-run",
+    "browser_visual_test": "not-run"
+  },
+  "answer": {
+    "official": "2π",
+    "independent_check": "展开矩形的长是2π，宽是1，面积仍为2π；与参考答案一致。"
   }
 }
