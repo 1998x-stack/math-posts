@@ -617,7 +617,8 @@
             "jianping-2021-q02",
             "songjiang-2023-mock-q07",
             "yangpu-2023-q06",
-            "derivative-classics-q32"
+            "derivative-classics-q32",
+            "hongkou-2023-q11"
           ],
           "outcomes": [
             "用坐标描述点和方向",
@@ -662,7 +663,8 @@
             "三角不等式"
           ],
           "posts": [
-            "shanghai-putuo-2023-q15"
+            "shanghai-putuo-2023-q15",
+            "hongkou-2023-q11"
           ],
           "outcomes": [
             "整理向量线性关系并转化为向量和",
@@ -690,7 +692,8 @@
             "hongkou-2023-q05",
             "yangpu-2023-q05",
             "shanghai-putuo-2023-q01",
-            "huangpu-2025-q10"
+            "huangpu-2025-q10",
+            "hongkou-2023-q14"
           ],
           "outcomes": [
             "将复数 a+bi 对应到平面点 (a,b)",
@@ -714,7 +717,8 @@
             "shanghai-2024-geometry-jingan-q20",
             "week12-gaosan-q09",
             "chongming-2023-q06",
-            "shanghai-putuo-2023-q09"
+            "shanghai-putuo-2023-q09",
+            "hongkou-2023-q13"
           ],
           "outcomes": [
             "在常见直线方程间转换",
@@ -760,7 +764,9 @@
             "shanghai-putuo-2023-q07",
             "yangpu-2023-q08",
             "chongming-2023-q12",
-            "huangpu-2025-q03"
+            "huangpu-2025-q03",
+            "hongkou-2023-q12",
+            "hongkou-2023-q15"
           ],
           "outcomes": [
             "从定义和标准方程识别圆锥曲线",
@@ -797,7 +803,9 @@
             "shanghai-2024-geometry-huangpu-q20",
             "shanghai-2024-geometry-yangpu-q20",
             "songjiang-2023-mock-q10",
-            "jiading-2023-q20"
+            "jiading-2023-q20",
+            "hongkou-2023-q12",
+            "hongkou-2023-q15"
           ],
           "outcomes": [
             "用联立与韦达关系处理弦问题",
@@ -1064,7 +1072,8 @@
             "songjiang-2023-mock-q13",
             "yangpu-2023-q12",
             "yangpu-2023-q14",
-            "yangpu-2023-q15"
+            "yangpu-2023-q15",
+            "hongkou-2023-q13"
           ],
           "outcomes": [
             "在代数式、图像和几何对象间切换",
