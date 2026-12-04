@@ -8942,5 +8942,108 @@
         "coordinate-plane"
       ]
     }
+  },
+  {
+    "slug": "derivative-classics-q11",
+    "title": "根式指数函数的单峰结构：最大值为 1/2 时参数为何是 −2/e",
+    "subtitle": "华师一题源：√x·e^(ax) 的导数符号由 1+2ax 决定，最大值 1/2 唯一锁定 a=−2/e。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "reading_minutes": 17,
+    "tags": [
+      "导数及其应用",
+      "函数与导数",
+      "解答题",
+      "根式函数",
+      "指数函数",
+      "单峰结构",
+      "参数最值"
+    ],
+    "summary": "研究根式指数函数的参数单调性，证明唯一峰顶并由最大值条件求出 a=−2/e。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 11,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      15
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "按 a=−2/e 采样的根式指数函数，在 x=e/4 处唯一达到 1/2 的全局最大值。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "optimization"
+      ],
+      "method": [
+        "parameter-analysis",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
+  },
+  {
+    "slug": "derivative-classics-q12",
+    "title": "无极值点与恒成立不等式：同一参数的两道门槛",
+    "subtitle": "华师一考前测试：导数无变号零点的参数范围为 [−e/2,0]；三次多项式恒成立条件给出 a≥(7−e²)/4。",
+    "category": "worked-solutions",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "reading_minutes": 28,
+    "tags": [
+      "导数及其应用",
+      "函数与导数",
+      "解答题",
+      "参数分类",
+      "极值点",
+      "恒成立不等式",
+      "辅助函数"
+    ],
+    "summary": "分两问研究参数：先判导函数的变号零点，再通过辅助函数的局部峰值确定恒成立参数下界。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "derivatives-application-classics-2024-2025",
+    "source_kind": "solved-math-pdf",
+    "question_number": 12,
+    "question_type": "worked-solutions",
+    "source_pages": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "比较 f′ 的变号零点与辅助函数 φₐ 的参数阈值，两个问题各自保留闭端点。"
+    },
+    "paper_id": "derivative-classics-collection",
+    "facets": {
+      "concept": [
+        "derivatives",
+        "functions",
+        "inequalities",
+        "reasoning"
+      ],
+      "method": [
+        "parameter-analysis",
+        "casework",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot",
+        "sign-table"
+      ]
+    }
   }
 ]
