@@ -615,7 +615,7 @@ def load_specials(root:Path):
         assert isinstance(item.get('order'),int) and item['order']>=0,slug
         assert all(isinstance(item.get(k),str) and item[k].strip() for k in ('title','eyebrow','description')),slug
         pages=item.get('pages')
-        assert isinstance(pages,list) and len(pages)>1 and pages[0]=='index.html',slug
+        assert isinstance(pages,list) and len(pages)>=1 and pages[0]=='index.html',slug
         assert len(pages)==len(set(pages)),slug
         assert all(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_.-]*\.html',p) for p in pages),slug
         dirs=item.get('asset_dirs')
