@@ -1,0 +1,21 @@
+{
+  "source": {
+    "paper_id": "huangpu-2025-first-mock",
+    "question_number": 2,
+    "question_pdf_page": 2,
+    "answer_pdf_page": 2,
+    "question_source_id": "shanghai-2025-first-mock-questions-source",
+    "answer_source_id": "shanghai-2025-first-mock-answers-53p-source"
+  },
+  "answer": {
+    "official": "(1,2)",
+    "independently_verified": true
+  },
+  "qa": {
+    "source_checked": true,
+    "math_checked": true,
+    "browser_test": "not-run",
+    "ci": "not-run"
+  },
+  "figure_assertion": "解集严格位于两个根之间；两端点空心"
+}
