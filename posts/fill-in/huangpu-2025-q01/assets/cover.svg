@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+  <title id="title">集合 A 与 B 的并集</title>
+  <desc id="desc">左圆 A 独有元素 2，右圆 B 独有元素 3，两圆交叠处为共同元素 1。两个圆均着色，表示并集包含这三个元素。</desc>
+  <rect width="720" height="360" rx="24" fill="#f3f8f7"/>
+  <circle cx="290" cy="184" r="119" fill="#65b5ad" fill-opacity=".58" stroke="#15786f" stroke-width="3"/>
+  <circle cx="430" cy="184" r="119" fill="#e6a06e" fill-opacity=".56" stroke="#a76335" stroke-width="3"/>
+  <text x="196" y="91" font-size="26" font-family="system-ui,sans-serif" font-weight="700" fill="#125e58">A</text>
+  <text x="507" y="91" font-size="26" font-family="system-ui,sans-serif" font-weight="700" fill="#87502e">B</text>
+  <text x="232" y="198" text-anchor="middle" font-size="43" font-family="system-ui,sans-serif" fill="#173d3c">2</text>
+  <text x="360" y="198" text-anchor="middle" font-size="43" font-family="system-ui,sans-serif" fill="#173d3c">1</text>
+  <text x="488" y="198" text-anchor="middle" font-size="43" font-family="system-ui,sans-serif" fill="#173d3c">3</text>
+  <text x="360" y="331" text-anchor="middle" font-size="20" font-family="system-ui,sans-serif" fill="#365b5a">A ∪ B = {1, 2, 3}</text>
+</svg>
