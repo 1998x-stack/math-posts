@@ -77,8 +77,8 @@ def validate(path: Path) -> dict:
     if not soup.select_one('.formula-bank'):
         warnings.append('No optional formula bank; ensure formulas remain in their original reasoning steps')
     raw_text = ' '.join(str(node) for node in soup.find_all(string=True)
-                        if not (node.parent and node.parent.find_parent(
-                          ['math','svg','script','style','pre','code'])))
+                        if not (node.parent and (node.parent.name in ('math','svg','script','style','pre','code') or node.parent.find_parent(
+                          ['math','svg','script','style','pre','code']))))
     slash = chr(92)
     if any(s in raw_text for s in (slash+'frac',slash+'sqrt',slash+'(', '$')):
         failures.append('Visible raw LaTeX in body')

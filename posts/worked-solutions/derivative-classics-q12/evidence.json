@@ -8,45 +8,62 @@
       17,
       18
     ],
-    "question_pages": [
-      15
-    ],
-    "answer_pages": [
-      15,
-      16,
-      17,
-      18
-    ],
     "school": "湖北武汉华师一 · 2024届高三考前测试",
-    "material": "user-uploaded 62-page project PDF; not a public URL"
+    "material": "用户上传的题源 PDF；未公开托管"
   },
   "transcription": {
-    "status": "checked-against-rendered-pages",
+    "status": "checked-against-source-pages",
     "checked_elements": [
       "full_question",
-      "all_subquestions",
-      "function_definition",
-      "parameter_domain",
-      "inequality_signs",
       "reference_answer",
-      "source_explanation",
-      "page_boundaries"
+      "all_subquestions",
+      "domains_and_endpoints"
     ]
   },
   "answer": {
-    "official": "原卷参考答案：（1）−e/2≤a≤0；（2）[(7−e²)/4,+∞)。",
-    "independent_check": "第一问 a=−e/2 时导数仅在 x=1 取零且不变号；第二问阈值处 φ(2)=0，阈值以下 φ(2)>0，辅助函数分类与原卷范围一致。"
+    "official": "PDF 参考答案：（1）−e/2≤a≤0；（2）[(7−e²)/4,+∞)。",
+    "independent_check": "独立核验：a=−e/2 时 f′(1)=f″(1)=0，f′在1两侧为正；a*=(7−e²)/4≈−0.097264 时 D(0)=D(2)=D′(2)=0。h′ 的因式分解证明全域最大值在2。"
   },
-  "editorial_note": "原卷第15–18页跨页包含第12题的题干与完整详解；本文逐页保留参数分类，并独立复核边界与临界点。",
+  "editorial_note": "题源参考答案与独立逐步推导分开；动态图由实际公式数值采样，默认静态图与独立 SVG 使用同一生成器；原创变式非题源。 原解无交点的表述应包括不变号相切；本文明确补强。",
   "qa": {
     "source_checked": true,
-    "math_review": "independent-derivation-reviewed",
-    "visual_review": "SVG samples g_a and phi_a for threshold and out-of-range parameters.",
-    "source_pages_verified": [
-      15,
-      16,
-      17,
-      18
-    ]
-  }
+    "static_authoring_checks": true,
+    "browser_checked": false,
+    "ci_checked": false
+  },
+  "math_equations": [
+    "f′(x)=e^x+2ax",
+    "f′(x)=0 ⇔ xe^{-x}=-F{1}{2a}",
+    "g(x)=xe^{-x}",
+    "g′(x)=(1-x)e^{-x}",
+    "f′(x)=e^x(1+2ag(x))",
+    "a>0: -F{1}{2a}<0",
+    "a<-F{e}{2}: 0<-F{1}{2a}<F{1}{e}",
+    "a=-F{e}{2}: f′(x)=e^x-ex>=0",
+    "-F{e}{2}<a<0 ⇒ f′(x)>=e^x(1+F{2a}{e})>0",
+    "-F{e}{2}<=a<=0",
+    "x_0=ln(-2a)",
+    "G_{min}=(-2a)(1-ln(-2a))",
+    "G_{min}>=0 ⇔ -2a<=e",
+    "e^x+ax^2>=F{1}{2}x^3+x+1",
+    "a>=h(x)=F{F{1}{2}x^3+x+1-e^x}{x^2}",
+    "h′(x)=F{(2-x)e^x+F{1}{2}x^3-x-2}{x^3}",
+    "F{1}{2}x^3-x-2=(x-2)(F{1}{2}x^2+x+1)",
+    "h′(x)=F{(2-x)(e^x-1-x-F{1}{2}x^2)}{x^3}",
+    "m′(x)=e^x-1-x",
+    "m″(x)=e^x-1>0",
+    "m′(0)=m(0)=0",
+    "m″>0 ⇒ m′>0 ⇒ m>0",
+    "h_{max}=h(2)=F{7-e^2}{4}",
+    "a>=F{7-e^2}{4}",
+    "φ_a(x)=e^{-x}(F{1}{2}x^3-ax^2+x+1)-1",
+    "φ_a′(x)=-F{1}{2}xe^{-x}(x-2)(x-2a-1)",
+    "a_* =F{7-e^2}{4}",
+    "φ_{a_*}(0)=φ_{a_*}(2)=0",
+    "-F{1}{2}<a_*<F{1}{2}",
+    "0<2a_*+1<2",
+    "D_a(x)=e^x+ax^2-F{1}{2}x^3-x-1",
+    "xD_a′(x)-2D_a(x)=(x-2)(e^x-1-x-F{1}{2}x^2)",
+    "D_a(x)=D_a′(x)=0 ⇒ x=2"
+  ]
 }

@@ -7,8 +7,8 @@
       12,
       13
     ],
-    "school": "安徽合肥市第一中学 · 2025届高三阶段性诊断",
-    "material": "project PDF, not a public PDF URL"
+    "school": "安徽省合肥市第一中学 · 2025届高三阶段性诊断检测",
+    "material": "用户上传的题源 PDF；未公开托管"
   },
   "transcription": {
     "status": "checked-against-rendered-pages",
@@ -16,19 +16,44 @@
       "full_question",
       "reference_answer",
       "all_subquestions",
-      "page_breaks",
-      "endpoints_and_root_summation"
+      "domains_and_endpoints"
     ]
   },
   "answer": {
-    "official": "PDF 参考答案：（1）a=2；（2）唯一零点；（3）按参考解析证明正弦和的严格上下界。",
-    "independent_check": "数值求根 x≈3.075638 落在(1+π/2,1+π)内；sin1≈0.84147>1/2，补上来源证明中k=1的边界核验。"
+    "official": "PDF 参考答案：a=2；正半轴唯一零点；第三问证明见解析。",
+    "independent_check": "独立核验：本题零点由数值二分在 B、C 间定位；图解使用实际 f 及上包络，数值不代替严格证明。"
   },
-  "editorial_note": "原PDF第9题第三问参考证明在将 k=1 代入局部单调区间时存在范围缺口；本站独立提供全k严格的正弦下界证明并逐项核对原卷，不擅自更改题干或参考结论。",
+  "editorial_note": "原PDF第9题第三问参考证明在将 k=1 代入局部单调区间时存在范围缺口；本站独立提供全k严格的正弦下界证明并逐项核对原卷，不擅自更改题干或参考结论。 题源参考答案与独立逐步推导分开；动态图由实际公式数值采样，默认静态图与独立 SVG 使用同一生成器；原创变式非题源。 原解 k=1 越出局部递增区间，本文单独验证。",
   "math_equations": [
-    "参数由极值导数确定",
-    "函数的唯一负向穿越位置",
-    "逐项正弦下界",
-    "部分和最终双边严格不等式"
-  ]
+    "f′(x)=a cos(x-1)-1-F{1}{x^2}",
+    "f′(1)=a-2=0",
+    "a=2",
+    "f″(1)=2>0",
+    "f′(x)<=1-F{1}{x^2}<0",
+    "f(x)>=f(1)=1>0",
+    "f″(x)=-2 sin(x-1)+F{2}{x^3}",
+    "f‴(x)=-2 cos(x-1)-F{6}{x^4}<0",
+    "f″(1)=2>0, f″(B)=-2+F{2}{B^3}<0",
+    "f(1)=1",
+    "f(B)=2-F{π}{2}+F{1}{B}>0",
+    "f(C)=-π+F{1}{C}<0",
+    "f′(x)<0 (B<x<C)",
+    "f(x)<=3-x+F{1}{x}",
+    "f(x)<=2-π+F{1}{1+π}<0",
+    "f′(1+F{π}{4})=R{2}-1-F{1}{(1+F{π}{4})^2}>0",
+    "sin t>F{1}{2}(1+t-F{1}{1+t})",
+    "sin t>F{t(t+2)}{2(1+t)}>F{t}{1+t}",
+    "0<t<=F{π}{4}",
+    "sin(F{1}{k^2})>F{1}{k^2+1}>F{1}{k(k+1)}",
+    "sin 1>sin(F{π}{6})=F{1}{2}",
+    "sin(F{1}{k^2})<F{1}{k^2}<F{1}{k-1}-F{1}{k}",
+    "S{k=1}{n}(F{1}{k}-F{1}{k+1})=1-F{1}{n+1}",
+    "sin 1+S{k=2}{n}(F{1}{k-1}-F{1}{k})<2-F{1}{n}"
+  ],
+  "qa": {
+    "source_checked": true,
+    "static_authoring_checks": true,
+    "browser_checked": false,
+    "ci_checked": false
+  }
 }
