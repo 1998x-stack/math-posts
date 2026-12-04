@@ -170,3 +170,7 @@ GitHub Actions 在 PR 上只验证，main 分支部署 Pages；确认成功之�
 ## 数学专题：牛顿迭代法
 
 [专题源码](specials/newton-method/) · [阅读入口（部署后）](https://1998x-stack.github.io/math-posts/specials/newton-method/)。包含 8 张 SVG、12 个 MathML 公式、切线迭代和数值实验、局部收敛证明、反例与 Python 验证。不计入考试题目统计；以 CI 和实际页面为发布依据。
+
+## 2025届上海高三一模汇编 · 十个专题首篇
+
+试题卷108页、**本次答案卷53页**；共16区、336个原题号。按专题完成黄浦 Q02–Q10 及 Q12 共十篇原生 MathML 与 SVG 图解，逐题证据标注新旧答案版本差异。黄浦 Q11 原卷两处不同长度都写成 AB，保持来源冲突草稿、不擅自修正文。其余未转写的地区题目保留在 [336题来源与批次台账](docs/collections/2025-shanghai-first-mock-audit.md)，不会冒充已完成题解。部署以 PR CI 与 Pages 实测结果为准。

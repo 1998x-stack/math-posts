@@ -1,0 +1,34 @@
+{
+  "source": {
+    "paper_id": "huangpu-2025-first-mock",
+    "question": 8,
+    "question_pdf_pages": [
+      2
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "question_source": "shanghai-2025-first-mock-questions-source",
+    "answer_source": "shanghai-2025-first-mock-answers-53p-source",
+    "pages": [
+      2
+    ],
+    "region": "黄浦区",
+    "question_pdf_page": 2,
+    "answer_pdf_page": 2
+  },
+  "reference_answer": "4/3",
+  "independent_verification": "逐项重写：DN=(DA+2DB+BC)/3；系数相加为4/3。",
+  "figure_assertion": "D为四面体顶点，N在△ABC的重心位置，图示为空间投影不表示真实边长比。",
+  "qa": {
+    "source_checked": true,
+    "math_checked": true,
+    "browser": "not-run",
+    "ci": "not-run",
+    "browser_visual_test": "not-run"
+  },
+  "answer": {
+    "official": "4/3",
+    "independent_check": "逐项重写：DN=(DA+2DB+BC)/3；系数相加为4/3。"
+  }
+}

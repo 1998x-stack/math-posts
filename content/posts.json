@@ -8294,5 +8294,430 @@
       "method": [],
       "visual": []
     }
+  },
+  {
+    "slug": "huangpu-2025-q02",
+    "title": "二次不等式的负号区间：为什么只保留两根之间",
+    "subtitle": "符号判断与严格不等号的开端点",
+    "category": "fill-in",
+    "topic": "optimization",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 8,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "inequalities"
+    ],
+    "summary": "符号判断与严格不等号的开端点",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 2,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "符号判断与严格不等号的开端点"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "number-line"
+      ]
+    }
+  },
+  {
+    "slug": "huangpu-2025-q03",
+    "title": "椭圆焦距：为什么要先做半轴平方差",
+    "subtitle": "利用a²−b²求焦点之间距离",
+    "category": "fill-in",
+    "topic": "analytic-geometry",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 8,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "conics"
+    ],
+    "summary": "利用a²−b²求焦点之间距离",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 3,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "利用a²−b²求焦点之间距离"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "conics"
+      ],
+      "method": [
+        "algebraic-transform",
+        "number-shape"
+      ],
+      "visual": [
+        "coordinate-plane"
+      ]
+    }
+  },
+  {
+    "slug": "huangpu-2025-q04",
+    "title": "圆柱侧面积为什么等于底面周长乘高",
+    "subtitle": "把侧面展开为矩形并区分侧面积与总表面积",
+    "category": "fill-in",
+    "topic": "solid-geometry",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 8,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "solid-geometry"
+    ],
+    "summary": "把侧面展开为矩形并区分侧面积与总表面积",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 4,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "把侧面展开为矩形并区分侧面积与总表面积"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "solid-geometry"
+      ],
+      "method": [
+        "construction"
+      ],
+      "visual": []
+    }
+  },
+  {
+    "slug": "huangpu-2025-q05",
+    "title": "二项式常数项：定位指数零次幂",
+    "subtitle": "通过指数6−2k=0锁定中央项组合系数",
+    "category": "fill-in",
+    "topic": "combinatorics",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 8,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "counting"
+    ],
+    "summary": "通过指数6−2k=0锁定中央项组合系数",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 5,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "通过指数6−2k=0锁定中央项组合系数"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "counting"
+      ],
+      "method": [
+        "algebraic-transform"
+      ],
+      "visual": []
+    }
+  },
+  {
+    "slug": "huangpu-2025-q06",
+    "title": "带权固定和的乘积最值：为何应先把 4y 看成整体",
+    "subtitle": "带权线性约束下的基本不等式取等",
+    "category": "fill-in",
+    "topic": "optimization",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 8,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "optimization",
+      "inequalities"
+    ],
+    "summary": "带权线性约束下的基本不等式取等",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 6,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "带权线性约束下的基本不等式取等"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "optimization",
+        "inequalities"
+      ],
+      "method": [
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "huangpu-2025-q07",
+    "title": "频率分布直方图：组数为什么需要向上取整",
+    "subtitle": "从指定起点和最大观测值计算覆盖组数",
+    "category": "fill-in",
+    "topic": "probability-statistics",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 8,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "probability-statistics"
+    ],
+    "summary": "从指定起点和最大观测值计算覆盖组数",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 7,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "从指定起点和最大观测值计算覆盖组数"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "probability-statistics"
+      ],
+      "method": [
+        "casework"
+      ],
+      "visual": []
+    }
+  },
+  {
+    "slug": "huangpu-2025-q08",
+    "title": "空间向量分解：三角形重心为何自动给出三个三分之一",
+    "subtitle": "重心向量公式与空间向量首尾相加",
+    "category": "fill-in",
+    "topic": "solid-geometry",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 11,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "vector",
+      "solid-geometry"
+    ],
+    "summary": "重心向量公式与空间向量首尾相加",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 8,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "重心向量公式与空间向量首尾相加"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "vector",
+        "solid-geometry"
+      ],
+      "method": [
+        "algebraic-transform"
+      ],
+      "visual": []
+    }
+  },
+  {
+    "slug": "huangpu-2025-q09",
+    "title": "分段函数的不等式：负数半轴才有解",
+    "subtitle": "利用分段符号和替换 t=−x求严格区间",
+    "category": "fill-in",
+    "topic": "functions",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 11,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "functions",
+      "inequalities"
+    ],
+    "summary": "利用分段符号和替换 t=−x求严格区间",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 9,
+    "question_type": "fill-in",
+    "source_pages": [
+      3
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "利用分段符号和替换 t=−x求严格区间"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "functions",
+        "inequalities"
+      ],
+      "method": [
+        "casework",
+        "algebraic-transform"
+      ],
+      "visual": [
+        "function-plot"
+      ]
+    }
+  },
+  {
+    "slug": "huangpu-2025-q10",
+    "title": "复平面最短距离：圆盘与直线为什么只差 √2/2",
+    "subtitle": "复数模化圆盘、垂直平分线与几何最短距",
+    "category": "fill-in",
+    "topic": "complex-numbers",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 11,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "complex-numbers",
+      "analytic-geometry"
+    ],
+    "summary": "复数模化圆盘、垂直平分线与几何最短距",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 10,
+    "question_type": "fill-in",
+    "source_pages": [
+      3
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "复数模化圆盘、垂直平分线与几何最短距"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "complex-numbers",
+        "analytic-geometry"
+      ],
+      "method": [
+        "coordinate-method",
+        "number-shape"
+      ],
+      "visual": [
+        "complex-plane"
+      ]
+    }
+  },
+  {
+    "slug": "huangpu-2025-q12",
+    "title": "整数数列与离散最值：为什么 b 最后只能等于 −6",
+    "subtitle": "三个连续平方配方与正整数顶点约束",
+    "category": "fill-in",
+    "topic": "sequences",
+    "status": "published",
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "reading_minutes": 13,
+    "tags": [
+      "2025上海一模",
+      "黄浦区",
+      "填空题",
+      "sequences",
+      "optimization"
+    ],
+    "summary": "三个连续平方配方与正整数顶点约束",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "question_number": 12,
+    "question_type": "fill-in",
+    "source_pages": [
+      3
+    ],
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "三个连续平方配方与正整数顶点约束"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "sequences",
+        "optimization"
+      ],
+      "method": [
+        "parameter-analysis",
+        "casework"
+      ],
+      "visual": []
+    }
   }
 ]
