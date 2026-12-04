@@ -182,5 +182,18 @@
     "asset_dirs": [
       "svg"
     ]
+  },
+  {
+    "slug": "newton-method",
+    "order": 25,
+    "eyebrow": "NUMERICAL METHODS",
+    "title": "牛顿迭代法：从切线到收敛",
+    "description": "用切线迭代寻找方程的根，观察收敛、循环与重根等情形。",
+    "pages": [
+      "index.html"
+    ],
+    "asset_dirs": [
+      "assets"
+    ]
   }
 ]
