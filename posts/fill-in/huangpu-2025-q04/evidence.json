@@ -9,7 +9,7 @@
   },
   "reference_answer": "2π",
   "independent_check": "展开矩形的长是2π，宽是1，面积仍为2π；与参考答案一致。",
-  "figure_assertion": "展开矩形的横边是底圆周长2πr，纵边是圆柱高h。",
+  "figure_assertion": "展开矩形按长宽比例2π:1画出；只包含侧面不含上下底。",
   "qa": {
     "source_checked": true,
     "math_checked": true,

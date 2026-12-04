@@ -13,7 +13,7 @@
   },
   "reference_answer": "11",
   "independent_verification": "从151.5开始连排11个半开区间，最后一组包含184；答案11与参考相符。",
-  "figure_assertion": "从151.5到184.5用11段宽3的连续区间覆盖最大值184。",
+  "figure_assertion": "只有分组范围与组距已知，不能假装已知各组频数；图仅显示11个等宽组界。",
   "qa": {
     "source_checked": true,
     "math_checked": true,
