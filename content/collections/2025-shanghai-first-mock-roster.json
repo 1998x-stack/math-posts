@@ -513,9 +513,12 @@
         2,
         2
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 7,
       "answer_exact_page": 2,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "双曲线焦点弦、斜率定值与弦长几何",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "huangpu-2025-q21",
@@ -533,9 +536,12 @@
         2,
         2
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 8,
       "answer_exact_page": 2,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "极值点相对两个零点中点的左/右偏移",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "songjiang-2025-q01",
@@ -933,9 +939,12 @@
         3,
         3
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 14,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆—双曲线共轴关系与斜率参数",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "songjiang-2025-q21",
@@ -953,9 +962,12 @@
         3,
         3
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 15,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "相依切线：割线与切线的平行性",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "fengxian-2025-q01",
@@ -1353,9 +1365,12 @@
         4,
         4
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 22,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆焦点延长线与弦的交点关系",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "fengxian-2025-q21",
@@ -1373,9 +1388,12 @@
         4,
         4
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 23,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "k点切线：同一切线接触多点",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "changning-2025-q01",
@@ -1773,9 +1791,12 @@
         5,
         5
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 28,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆焦点、面积与双弦向量正交",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "changning-2025-q21",
@@ -1793,9 +1814,12 @@
         5,
         5
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 29,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "双曲正余弦函数与函数最值",
+      "concept": "functions",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "hongkou-2025-q01",
@@ -2193,9 +2217,12 @@
         6,
         6
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 35,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆焦点角、内接三角形面积",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "hongkou-2025-q21",
@@ -2213,9 +2240,12 @@
         6,
         6
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 36,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "带参差商正性 P(a) 的函数性质",
+      "concept": "functions",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "jiading-2025-q01",
@@ -2613,9 +2643,12 @@
         7,
         7
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 42,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆焦点弦、三角形面积与条件控制",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "jiading-2025-q21",
@@ -2633,9 +2666,12 @@
         7,
         7
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 43,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "A值函数、全域差值集合与极值点",
+      "concept": "functions",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "xuhui-2025-q01",
@@ -3033,9 +3069,12 @@
         8,
         13
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 49,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "双曲线渐近线、焦点弦、圆截弧",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "xuhui-2025-q21",
@@ -3053,9 +3092,12 @@
         8,
         13
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 50,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "导函数的 T 类数与梯度复合",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "baoshan-2025-q01",
@@ -3453,9 +3495,12 @@
         14,
         20
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 55,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆弦中点、垂直条件与定点",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "baoshan-2025-q21",
@@ -3473,9 +3518,12 @@
         14,
         20
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 56,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "两函数驻点之间的 P(k) 性质",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "yangpu-2025-q01",
@@ -3873,9 +3921,12 @@
         21,
         21
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 61,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "抛物线平行弦、交线共线性与长度",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "yangpu-2025-q21",
@@ -3893,9 +3944,12 @@
         21,
         21
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 62,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "p生成函数、线性插值与函数结构",
+      "concept": "functions",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "jingan-2025-q01",
@@ -4293,9 +4347,12 @@
         22,
         25
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 67,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "抛物线截域、内接矩形与圆柱建模",
+      "concept": "optimization",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "jingan-2025-q21",
@@ -4313,9 +4370,12 @@
         22,
         25
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 68,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "U型函数、超可加型不等式与函数构造",
+      "concept": "functions",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "jinshan-2025-q01",
@@ -4713,9 +4773,12 @@
         26,
         31
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 73,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "共焦椭圆与抛物线、垂直焦点弦",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "jinshan-2025-q21",
@@ -4733,9 +4796,12 @@
         26,
         31
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 74,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "T点：切线与割线平行的存在性",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "chongming-2025-q01",
@@ -5133,9 +5199,12 @@
         32,
         32
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 79,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "竖向长轴椭圆焦点弦与向量数量积",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "chongming-2025-q21",
@@ -5153,9 +5222,12 @@
         32,
         32
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 80,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "一线切：两曲线共点同切线",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "qingpu-2025-q01",
@@ -5553,9 +5625,12 @@
         33,
         36
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 85,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆焦点弦、角度约束与斜率",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "qingpu-2025-q21",
@@ -5573,9 +5648,12 @@
         33,
         36
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 86,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "指数对数函数、三点等差与割线",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "pudong-2025-q01",
@@ -5973,9 +6051,12 @@
         37,
         43
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 92,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "椭圆中心弦、焦点向量和与交点",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "pudong-2025-q21",
@@ -5993,9 +6074,12 @@
         37,
         43
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 93,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "A/B类点：切线条数和垂直切线",
+      "concept": "derivatives",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "minhang-2025-q01",
@@ -6393,9 +6477,12 @@
         44,
         47
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 99,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "单位圆与双曲线的相切及弦交",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "minhang-2025-q21",
@@ -6413,9 +6500,12 @@
         44,
         47
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 100,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "S值：水平线唯一交点与函数值",
+      "concept": "functions",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "putuo-2025-q01",
@@ -6813,9 +6903,12 @@
         48,
         53
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 107,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "双曲线焦点、斜率与参数弦",
+      "concept": "conics",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     },
     {
       "id": "putuo-2025-q21",
@@ -6833,9 +6926,12 @@
         48,
         53
       ],
-      "source_question_exact_page": null,
+      "source_question_exact_page": 108,
       "answer_exact_page": null,
-      "status": "untranscribed"
+      "status": "topic-mapped-not-transcribed",
+      "topic": "P(t)性质：正项数列的相邻项约束",
+      "concept": "sequences",
+      "review_scope": "已对照试题PDF该页的题型描述与主研究对象；具体公式、小问、答案和推导未完整校对"
     }
   ]
 }
