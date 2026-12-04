@@ -1,0 +1,19 @@
+{
+  "source": {
+    "paper_id": "huangpu-2025-first-mock",
+    "question_number": 10,
+    "question_pdf_page": 3,
+    "answer_pdf_page": 2,
+    "answers_source_id": "shanghai-2025-first-mock-answers-53p-source"
+  },
+  "reference_answer": "√2/2",
+  "independent_check": "z₁=0在圆上，z₂=−1/2+i/2在垂直平分线上，两点距√2/2；与几何下界相同。",
+  "figure_assertion": "圆心(1,−1)半径√2的闭圆盘和直线y=x+1的最短连线沿法向，且经过原点。",
+  "qa": {
+    "question_render_checked": true,
+    "answer_checked": true,
+    "math_checked": true,
+    "browser": "not-run",
+    "ci": "not-run"
+  }
+}
