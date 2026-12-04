@@ -121,6 +121,36 @@
       "checksum_sha256": "88520037c0c3a3136d28035567754dee6ded29b38d2e50d978caefc93fb83b67",
       "public_url": null,
       "notes": "用户桌面本地题源；仅登记元数据，不公开 PDF 地址。"
+    },
+    {
+      "id": "shanghai-2025-first-mock-answers-53p-source",
+      "title": "2025届上海高三一模汇编 答案（本次上传的53页PDF）",
+      "format": "pdf",
+      "access": "user-uploaded",
+      "page_count": 53,
+      "checksum_sha256": "e980fe7abe620223b8751b31b87a5b04a7529155e370ba2d2b4d5a42242ec708",
+      "public_url": null,
+      "notes": "本次上传53页版本，与历史64页PDF不同，页码不得混用"
+    },
+    {
+      "id": "shanghai-2025-first-mock-questions-docx-source",
+      "title": "2025届上海高三一模汇编（本次上传DOCX）",
+      "format": "docx",
+      "access": "user-uploaded",
+      "page_count": null,
+      "checksum_sha256": "31167d93ed3f745a2c33ac6ed09264e57104b8d54079d02074f9b3c7651f0b79",
+      "public_url": null,
+      "notes": "辅助对照原始公式排版，不公开原始文档"
+    },
+    {
+      "id": "shanghai-2025-first-mock-answers-docx-source",
+      "title": "2025届上海高三一模汇编 答案（本次上传DOCX）",
+      "format": "docx",
+      "access": "user-uploaded",
+      "page_count": null,
+      "checksum_sha256": "7007bd828959f4f50892b5b5bab536f31e1c773a10eeb545119678c3652fadd8",
+      "public_url": null,
+      "notes": "辅助对照答案排版，不公开原始文档"
     }
   ]
 }

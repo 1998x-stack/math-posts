@@ -1,0 +1,6841 @@
+{
+  "title": "2025届上海高三一模·16区试卷来源索引",
+  "version": 1,
+  "source_question_pdf_sha256": "a883494fdd7f63489ac36300d887bd024ed954cb0bd4bf9417bc507b31a5d7b6",
+  "source_answer_pdf_sha256": "e980fe7abe620223b8751b31b87a5b04a7529155e370ba2d2b4d5a42242ec708",
+  "pdf_page_count": {
+    "questions": 108,
+    "answers": 53
+  },
+  "notices": [
+    "该索引是16份独立地区试卷的题号台账，不代表336道题已完成精确转写。",
+    "source_pdf_region_pages、answer_pdf_region_pages 为所属区范围，非单题精确页码；未核对则 exact_page=null。",
+    "本批 PDF 答案册 53 页，与历史登记的 64 页 PDF 不是同一文件，不可混用页码。",
+    "原始文件包含部分原卷排印错误和提取不可靠的数学符号，公开发布必须逐题复核。"
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "topic": "二次不等式的符号区间",
+      "concept": "inequalities",
+      "featured_question": "huangpu-2025-q02",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 2,
+      "topic": "椭圆焦距的平方差",
+      "concept": "conics",
+      "featured_question": "huangpu-2025-q03",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 3,
+      "topic": "圆柱侧面展开与周长",
+      "concept": "solid-geometry",
+      "featured_question": "huangpu-2025-q04",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 4,
+      "topic": "二项展开常数项",
+      "concept": "counting",
+      "featured_question": "huangpu-2025-q05",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 5,
+      "topic": "固定线性和的乘积最值",
+      "concept": "optimization",
+      "featured_question": "huangpu-2025-q06",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 6,
+      "topic": "频率分布直方图的组数",
+      "concept": "probability-statistics",
+      "featured_question": "huangpu-2025-q07",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 7,
+      "topic": "正四面体中心的向量分解",
+      "concept": "vector",
+      "featured_question": "huangpu-2025-q08",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 8,
+      "topic": "分段函数与严格不等式",
+      "concept": "functions",
+      "featured_question": "huangpu-2025-q09",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 9,
+      "topic": "复平面圆盘与直线的距离",
+      "concept": "complex-numbers",
+      "featured_question": "huangpu-2025-q10",
+      "status": "authored-in-branch"
+    },
+    {
+      "batch": 10,
+      "topic": "整数参数与离散二次最值",
+      "concept": "sequences",
+      "featured_question": "huangpu-2025-q12",
+      "status": "authored-in-branch"
+    }
+  ],
+  "questions": [
+    {
+      "id": "huangpu-2025-q01",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-existing"
+    },
+    {
+      "id": "huangpu-2025-q02",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 1,
+      "topic": "二次不等式的符号区间",
+      "concept": "inequalities"
+    },
+    {
+      "id": "huangpu-2025-q03",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 2,
+      "topic": "椭圆焦距的平方差",
+      "concept": "conics"
+    },
+    {
+      "id": "huangpu-2025-q04",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 3,
+      "topic": "圆柱侧面展开与周长",
+      "concept": "solid-geometry"
+    },
+    {
+      "id": "huangpu-2025-q05",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 4,
+      "topic": "二项展开常数项",
+      "concept": "counting"
+    },
+    {
+      "id": "huangpu-2025-q06",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 5,
+      "topic": "固定线性和的乘积最值",
+      "concept": "optimization"
+    },
+    {
+      "id": "huangpu-2025-q07",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 6,
+      "topic": "频率分布直方图的组数",
+      "concept": "probability-statistics"
+    },
+    {
+      "id": "huangpu-2025-q08",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 2,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 7,
+      "topic": "正四面体中心的向量分解",
+      "concept": "vector"
+    },
+    {
+      "id": "huangpu-2025-q09",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 3,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 8,
+      "topic": "分段函数与严格不等式",
+      "concept": "functions"
+    },
+    {
+      "id": "huangpu-2025-q10",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 3,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 9,
+      "topic": "复平面圆盘与直线的距离",
+      "concept": "complex-numbers"
+    },
+    {
+      "id": "huangpu-2025-q11",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 3,
+      "answer_exact_page": 2,
+      "status": "source-conflict-draft",
+      "editorial_issue": "原卷连续出现 AB=8cm 与 AB=6cm，需核对 BC 的标注；不得自动改写为 BC=6cm"
+    },
+    {
+      "id": "huangpu-2025-q12",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 3,
+      "answer_exact_page": 2,
+      "status": "published-new",
+      "batch": 10,
+      "topic": "整数参数与离散二次最值",
+      "concept": "sequences"
+    },
+    {
+      "id": "huangpu-2025-q13",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 4,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q14",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 4,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q15",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 4,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q16",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": 4,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q17",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q18",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q19",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q20",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "huangpu-2025-q21",
+      "paper_id": "huangpu-2025-first-mock",
+      "region": "黄浦区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        2,
+        8
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        2,
+        2
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": 2,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q01",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q02",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q03",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q04",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q05",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q06",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q07",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q08",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q09",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q10",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q11",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q12",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q13",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q14",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q15",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q16",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q17",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q18",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q19",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q20",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "songjiang-2025-q21",
+      "paper_id": "songjiang-2025-first-mock",
+      "region": "松江区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        9,
+        15
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        3,
+        3
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q01",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q02",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q03",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q04",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q05",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q06",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q07",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q08",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q09",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q10",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q11",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q12",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q13",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q14",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q15",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q16",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q17",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q18",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q19",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q20",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "fengxian-2025-q21",
+      "paper_id": "fengxian-2025-first-mock",
+      "region": "奉贤区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        16,
+        23
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        4,
+        4
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q01",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q02",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q03",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q04",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q05",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q06",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q07",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q08",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q09",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q10",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q11",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q12",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q13",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q14",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q15",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q16",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q17",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q18",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q19",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q20",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "changning-2025-q21",
+      "paper_id": "changning-2025-first-mock",
+      "region": "长宁区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        24,
+        29
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        5,
+        5
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q01",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q02",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q03",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q04",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q05",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q06",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q07",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q08",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q09",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q10",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q11",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q12",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q13",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q14",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q15",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q16",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q17",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q18",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q19",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q20",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "hongkou-2025-q21",
+      "paper_id": "hongkou-2025-first-mock",
+      "region": "虹口区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        30,
+        36
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        6,
+        6
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q01",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q02",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q03",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q04",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q05",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q06",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q07",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q08",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q09",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q10",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q11",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q12",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q13",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q14",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q15",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q16",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q17",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q18",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q19",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q20",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jiading-2025-q21",
+      "paper_id": "jiading-2025-first-mock",
+      "region": "嘉定区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        37,
+        43
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        7,
+        7
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q01",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q02",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q03",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q04",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q05",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q06",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q07",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q08",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q09",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q10",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q11",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q12",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q13",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q14",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q15",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q16",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q17",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q18",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q19",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q20",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "xuhui-2025-q21",
+      "paper_id": "xuhui-2025-first-mock",
+      "region": "徐汇区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        44,
+        50
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        8,
+        13
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q01",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q02",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q03",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q04",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q05",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q06",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q07",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q08",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q09",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q10",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q11",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q12",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q13",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q14",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q15",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q16",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q17",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q18",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q19",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q20",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "baoshan-2025-q21",
+      "paper_id": "baoshan-2025-first-mock",
+      "region": "宝山区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        51,
+        56
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        14,
+        20
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q01",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q02",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q03",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q04",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q05",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q06",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q07",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q08",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q09",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q10",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q11",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q12",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q13",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q14",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q15",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q16",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q17",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q18",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q19",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q20",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "yangpu-2025-q21",
+      "paper_id": "yangpu-2025-first-mock",
+      "region": "杨浦区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        57,
+        62
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        21,
+        21
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q01",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q02",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q03",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q04",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q05",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q06",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q07",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q08",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q09",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q10",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q11",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q12",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q13",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q14",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q15",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q16",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q17",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q18",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q19",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q20",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jingan-2025-q21",
+      "paper_id": "jingan-2025-first-mock",
+      "region": "静安区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        63,
+        68
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        22,
+        25
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q01",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q02",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q03",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q04",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q05",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q06",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q07",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q08",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q09",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q10",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q11",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q12",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q13",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q14",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q15",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q16",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q17",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q18",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q19",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q20",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "jinshan-2025-q21",
+      "paper_id": "jinshan-2025-first-mock",
+      "region": "金山区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        69,
+        74
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        26,
+        31
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q01",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q02",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q03",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q04",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q05",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q06",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q07",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q08",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q09",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q10",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q11",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q12",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q13",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q14",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q15",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q16",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q17",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q18",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q19",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q20",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "chongming-2025-q21",
+      "paper_id": "chongming-2025-first-mock",
+      "region": "崇明区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        75,
+        80
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        32,
+        32
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q01",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q02",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q03",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q04",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q05",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q06",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q07",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q08",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q09",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q10",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q11",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q12",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q13",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q14",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q15",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q16",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q17",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q18",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q19",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q20",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "qingpu-2025-q21",
+      "paper_id": "qingpu-2025-first-mock",
+      "region": "青浦区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        81,
+        86
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        33,
+        36
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q01",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q02",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q03",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q04",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q05",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q06",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q07",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q08",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q09",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q10",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q11",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q12",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q13",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q14",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q15",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q16",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q17",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q18",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q19",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q20",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "pudong-2025-q21",
+      "paper_id": "pudong-2025-first-mock",
+      "region": "浦东新区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        87,
+        93
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        37,
+        43
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q01",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q02",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q03",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q04",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q05",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q06",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q07",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q08",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q09",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q10",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q11",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q12",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q13",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q14",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q15",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q16",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q17",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q18",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q19",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q20",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "minhang-2025-q21",
+      "paper_id": "minhang-2025-first-mock",
+      "region": "闵行区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        94,
+        100
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        44,
+        47
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q01",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 1,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q02",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 2,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q03",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 3,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q04",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 4,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q05",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 5,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q06",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 6,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q07",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 7,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q08",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 8,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q09",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 9,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q10",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 10,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q11",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 11,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q12",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 12,
+      "question_type": "fill-in",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q13",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 13,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q14",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 14,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q15",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 15,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q16",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 16,
+      "question_type": "multiple-choice",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q17",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 17,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q18",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 18,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q19",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 19,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q20",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 20,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    },
+    {
+      "id": "putuo-2025-q21",
+      "paper_id": "putuo-2025-first-mock",
+      "region": "普陀区",
+      "question_number": 21,
+      "question_type": "worked-solutions",
+      "source_document": "shanghai-2025-first-mock-questions-source",
+      "source_pdf_region_pages": [
+        101,
+        108
+      ],
+      "answer_document": "shanghai-2025-first-mock-answers-53p-source",
+      "answer_pdf_region_pages": [
+        48,
+        53
+      ],
+      "source_question_exact_page": null,
+      "answer_exact_page": null,
+      "status": "untranscribed"
+    }
+  ]
+}
