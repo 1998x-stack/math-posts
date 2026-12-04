@@ -8256,5 +8256,43 @@
         "sign-table"
       ]
     }
+  },
+  {
+    "slug": "huangpu-2025-q01",
+    "title": "两个有限集合的并集：共同元素只写一次",
+    "subtitle": "把两集合的所有元素合在一起，得到三个不同的数",
+    "category": "fill-in",
+    "topic": "combinatorics",
+    "status": "published",
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "reading_minutes": 4,
+    "tags": [
+      "集合",
+      "并集",
+      "填空题",
+      "2025黄浦一模"
+    ],
+    "summary": "题目给出 A={1,2}、B={1,3}，逐项判断并集成员并检查共同元素不重复。",
+    "paper": "https://github.com/1998x-stack/math-posts/blob/main/content/source-notes.md",
+    "question_number": 1,
+    "question_type": "fill-in",
+    "source_pages": [
+      2
+    ],
+    "source_exam": "2025-shanghai-huangpu-first-mock",
+    "source_region": "黄浦区",
+    "cover": {
+      "src": "assets/cover.svg",
+      "caption": "A 独有 2，B 独有 3，共同元素 1；两圆全部为并集"
+    },
+    "paper_id": "huangpu-2025-first-mock",
+    "facets": {
+      "concept": [
+        "sets"
+      ],
+      "method": [],
+      "visual": []
+    }
   }
 ]

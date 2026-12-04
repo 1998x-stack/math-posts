@@ -348,5 +348,19 @@
     "source_title": "142-2023嘉定一模.pdf",
     "source_access": "user-uploaded",
     "description": "仅收录目前已经过校验的第11–20题；第1–10题暂未登记，未知原卷总题数。"
+  },
+  {
+    "source_access": "user-uploaded",
+    "description": "2025届黄浦区高三一模；参考答案来自同系列答案汇编。",
+    "id": "huangpu-2025-first-mock",
+    "title": "黄浦区2025届高三一模试卷",
+    "kind": "exam",
+    "region": "上海市黄浦区",
+    "school": null,
+    "year": 2025,
+    "exam_type": "一模",
+    "source_id": "shanghai-2025-first-mock-questions-source",
+    "total_questions": 21,
+    "source_title": "2025届上海高三一模汇编"
   }
 ]
