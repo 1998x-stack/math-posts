@@ -667,6 +667,8 @@ def build_specials(root:Path,out:Path,base:str):
             urls.append(url_join(base,route))
         for d in item['asset_dirs']:
             shutil.copytree(src/d,dst/d)
+        for stylesheet in src.glob('*.css'):
+            shutil.copy2(stylesheet,dst/stylesheet.name)
     return urls,render_special_gallery(series)
 
 

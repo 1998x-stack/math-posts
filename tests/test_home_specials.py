@@ -8,13 +8,13 @@ from scripts.build_site import DEFAULT_URL, ROOT, build_specials, load_specials,
 
 def test_registry_covers_exactly_the_authored_special_folders():
     series=load_specials(ROOT)
-    assert len(series)==7
+    assert len(series)==8
     assert {x['slug'] for x in series}=={
         'derivative-master-problems','derivative-zero-offset','ellipse-triangle',
         'geometry-transformations','algebra-structures','number-theory',
-        'university-calculus',
+        'university-calculus','pole-polar',
     }
-    assert sum(len(item['pages'])-1 for item in series)==64
+    assert sum(len(item['pages'])-1 for item in series)==75
     assert len({item['order'] for item in series})==len(series)
     assert all(item['title'] and item['description'] for item in series)
 

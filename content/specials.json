@@ -158,5 +158,29 @@
       "assets",
       "svg"
     ]
+  },
+  {
+    "slug": "pole-polar",
+    "order": 45,
+    "eyebrow": "PROJECTIVE GEOMETRY · 11 LECTURES",
+    "title": "极点—极线与射影几何",
+    "description": "十一讲从圆反演与接触弦出发，走向调和共轭、Pascal 定理和对偶圆锥曲线。",
+    "pages": [
+      "index.html",
+      "01-inversion.html",
+      "02-contact.html",
+      "03-la-hire.html",
+      "04-harmonic.html",
+      "05-conjugate.html",
+      "06-quadrangle.html",
+      "07-self-polar.html",
+      "08-pascal.html",
+      "09-brianchon.html",
+      "10-duality.html",
+      "11-dual-conic.html"
+    ],
+    "asset_dirs": [
+      "svg"
+    ]
   }
 ]
