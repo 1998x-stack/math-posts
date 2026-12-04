@@ -1,0 +1,30 @@
+{
+  "source": {
+    "paper_id": "huangpu-2025-first-mock",
+    "question_number": 12,
+    "question_pdf_page": 3,
+    "answer_pdf_page": 2,
+    "answers_source_id": "shanghai-2025-first-mock-answers-53p-source",
+    "question": 12,
+    "pages": [
+      3
+    ],
+    "region": "黄浦区"
+  },
+  "reference_answer": "−6",
+  "independent_check": "b=−6时三项和=3(m−5)²−7，在m=5确取到−7；b≥−1分支判别式负，排除。",
+  "figure_assertion": "固定b=−6时，正整数m处的离散抛物线3(m−5)²−7在m=5处达到最小值−7。",
+  "qa": {
+    "question_render_checked": true,
+    "answer_checked": true,
+    "math_checked": true,
+    "browser": "not-run",
+    "ci": "not-run",
+    "source_checked": true,
+    "browser_visual_test": "not-run"
+  },
+  "answer": {
+    "official": "−6",
+    "independent_check": "b=−6时三项和=3(m−5)²−7，在m=5确取到−7；b≥−1分支判别式负，排除。"
+  }
+}

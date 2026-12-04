@@ -1,0 +1,199 @@
+[
+  {
+    "slug": "university-calculus",
+    "order": 5,
+    "eyebrow": "UNIVERSITY CALCULUS · 12 LECTURES",
+    "title": "大学微积分：从极限到高维积分",
+    "description": "十二讲连贯课程：极限、导数、中值定理、Taylor、积分、反常积分、级数、微分方程、多元微分与多重积分；96幅数学 SVG。",
+    "pages": [
+      "index.html",
+      "01-limits-continuity.html",
+      "02-derivatives-differentials.html",
+      "03-mean-value-theorems.html",
+      "04-taylor-theorem.html",
+      "05-riemann-integral.html",
+      "06-integration-methods.html",
+      "07-improper-integrals.html",
+      "08-infinite-series.html",
+      "09-function-series.html",
+      "10-differential-equations.html",
+      "11-multivariable-derivatives.html",
+      "12-multiple-integrals.html"
+    ],
+    "asset_dirs": [
+      "assets"
+    ]
+  },
+  {
+    "slug": "derivative-master-problems",
+    "order": 10,
+    "eyebrow": "CALCULUS · MASTER PROBLEMS",
+    "title": "导数压轴五大母题",
+    "description": "含参数零点、最优常数、双根关系、指数对数方程与切线条数；从交互图像走向完整证明。",
+    "pages": [
+      "index.html",
+      "01-parameter-root-count.html",
+      "02-sharp-inequality.html",
+      "03-two-root-relations.html",
+      "04-exponential-logarithmic.html",
+      "05-tangents-from-point.html"
+    ],
+    "asset_dirs": [
+      "assets",
+      "svg"
+    ]
+  },
+  {
+    "slug": "derivative-zero-offset",
+    "order": 20,
+    "eyebrow": "CALCULUS · PROOF METHODS",
+    "title": "两个零点为何不一定对称？",
+    "description": "反射比较、对数平均数、消参和三道变式，深入理解双零点位置与函数形状。",
+    "pages": [
+      "index.html",
+      "01-core.html",
+      "02-product.html",
+      "03-quadratic.html",
+      "04-convex.html"
+    ],
+    "asset_dirs": [
+      "assets",
+      "svg"
+    ]
+  },
+  {
+    "slug": "ellipse-triangle",
+    "order": 30,
+    "eyebrow": "ANALYTIC GEOMETRY",
+    "title": "椭圆内接三角形：七种证明",
+    "description": "仿射变换、三角函数、韦达定理、切线与共轭直径，比较七种不同的数学视角。",
+    "pages": [
+      "index.html",
+      "01-affine.html",
+      "02-trigonometry.html",
+      "03-vieta.html",
+      "04-cauchy.html",
+      "05-hadamard.html",
+      "06-tangent.html",
+      "07-conjugate.html"
+    ],
+    "asset_dirs": [
+      "svg"
+    ]
+  },
+  {
+    "slug": "geometry-transformations",
+    "order": 40,
+    "eyebrow": "OLYMPIAD GEOMETRY",
+    "title": "竞赛几何：变换与不变量",
+    "description": "十二讲覆盖反演、螺旋相似、圆幂、欧拉线、米克尔点、极线与射影几何。",
+    "pages": [
+      "index.html",
+      "01-inversion.html",
+      "02-spiral-similarity.html",
+      "03-affine.html",
+      "04-ceva-menelaus.html",
+      "05-radical-axis.html",
+      "06-euler-nine-point.html",
+      "07-ptolemy.html",
+      "08-simson.html",
+      "09-miquel.html",
+      "10-cross-ratio.html",
+      "11-polar-line.html",
+      "12-pascal.html"
+    ],
+    "asset_dirs": [
+      "assets",
+      "svg"
+    ]
+  },
+  {
+    "slug": "algebra-structures",
+    "order": 50,
+    "eyebrow": "OLYMPIAD ALGEBRA",
+    "title": "代数结构与多项式",
+    "description": "韦达、牛顿恒等式、插值、复数与单位根、切比雪夫、递推、矩阵和代数构造。",
+    "pages": [
+      "index.html",
+      "01-vieta-symmetry.html",
+      "02-newton-sums.html",
+      "03-factor-remainder.html",
+      "04-lagrange-interpolation.html",
+      "05-cauchy-equation.html",
+      "06-complex-rotation.html",
+      "07-roots-of-unity.html",
+      "08-chebyshev.html",
+      "09-characteristic-recurrence.html",
+      "10-fibonacci-matrix.html",
+      "11-finite-difference.html",
+      "12-sophie-germain.html"
+    ],
+    "asset_dirs": [
+      "assets",
+      "svg"
+    ]
+  },
+  {
+    "slug": "number-theory",
+    "order": 60,
+    "eyebrow": "OLYMPIAD NUMBER THEORY",
+    "title": "整数世界与数论：十二讲",
+    "description": "从整除、欧几里得算法与同余入手，学习中国剩余定理、费马小定理与平方剩余。",
+    "pages": [
+      "index.html",
+      "01-division.html",
+      "02-euclid.html",
+      "03-bezout.html",
+      "04-factor.html",
+      "05-sieve.html",
+      "06-modular.html",
+      "07-inverse.html",
+      "08-crt.html",
+      "09-binary.html",
+      "10-fermat.html",
+      "11-totient.html",
+      "12-squares.html"
+    ],
+    "asset_dirs": [
+      "assets",
+      "svg"
+    ]
+  },
+  {
+    "slug": "pole-polar",
+    "order": 45,
+    "eyebrow": "PROJECTIVE GEOMETRY · 11 LECTURES",
+    "title": "极点—极线与射影几何",
+    "description": "十一讲从圆反演与接触弦出发，走向调和共轭、Pascal 定理和对偶圆锥曲线。",
+    "pages": [
+      "index.html",
+      "01-inversion.html",
+      "02-contact.html",
+      "03-la-hire.html",
+      "04-harmonic.html",
+      "05-conjugate.html",
+      "06-quadrangle.html",
+      "07-self-polar.html",
+      "08-pascal.html",
+      "09-brianchon.html",
+      "10-duality.html",
+      "11-dual-conic.html"
+    ],
+    "asset_dirs": [
+      "svg"
+    ]
+  },
+  {
+    "slug": "newton-method",
+    "order": 25,
+    "eyebrow": "NUMERICAL METHODS",
+    "title": "牛顿迭代法：从切线到收敛",
+    "description": "用切线迭代寻找方程的根，观察收敛、循环与重根等情形。",
+    "pages": [
+      "index.html"
+    ],
+    "asset_dirs": [
+      "assets"
+    ]
+  }
+]

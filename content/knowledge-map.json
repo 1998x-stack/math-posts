@@ -77,7 +77,8 @@
             "yangpu-2023-q03",
             "hongkou-2023-q09",
             "songjiang-2023-mock-q15",
-            "shanghai-putuo-2023-q14"
+            "shanghai-putuo-2023-q14",
+            "songjiang-2023-mock-q21"
           ],
           "outcomes": [
             "掌握对数函数的定义域与单调性",
@@ -104,7 +105,8 @@
             "yangpu-2023-q01",
             "hongkou-2023-q09",
             "hongkou-2023-q10",
-            "shanghai-putuo-2023-q11"
+            "shanghai-putuo-2023-q11",
+            "chongming-2023-q13"
           ],
           "outcomes": [
             "判断单调性与奇偶性",
@@ -127,7 +129,8 @@
           "posts": [
             "jianping-2021-q21",
             "week12-gaosan-q07",
-            "songjiang-2023-mock-q14"
+            "songjiang-2023-mock-q14",
+            "huangpu-2025-q09"
           ],
           "outcomes": [
             "分析分段表达式与图像变化",
@@ -159,7 +162,17 @@
             "derivative-classics-q06",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "songjiang-2023-mock-q14"
+            "songjiang-2023-mock-q14",
+            "derivative-classics-q25",
+            "derivative-classics-q27",
+            "derivative-classics-q28",
+            "derivative-classics-q29",
+            "derivative-classics-q35",
+            "derivative-classics-q36",
+            "derivative-classics-q37",
+            "derivative-classics-q38",
+            "derivative-classics-q39",
+            "derivative-classics-q53"
           ],
           "outcomes": [
             "用平均变化率理解瞬时变化率",
@@ -190,7 +203,44 @@
             "derivative-classics-q08",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "songjiang-2023-mock-q19"
+            "songjiang-2023-mock-q19",
+            "derivative-classics-q13",
+            "derivative-classics-q14",
+            "derivative-classics-q15",
+            "derivative-classics-q16",
+            "derivative-classics-q17",
+            "derivative-classics-q18",
+            "derivative-classics-q19",
+            "derivative-classics-q20",
+            "derivative-classics-q21",
+            "derivative-classics-q22",
+            "derivative-classics-q23",
+            "derivative-classics-q24",
+            "derivative-classics-q25",
+            "derivative-classics-q26",
+            "derivative-classics-q27",
+            "derivative-classics-q28",
+            "derivative-classics-q29",
+            "derivative-classics-q45",
+            "derivative-classics-q46",
+            "derivative-classics-q47",
+            "derivative-classics-q48",
+            "derivative-classics-q49",
+            "derivative-classics-q35",
+            "derivative-classics-q36",
+            "derivative-classics-q37",
+            "derivative-classics-q38",
+            "derivative-classics-q39",
+            "derivative-classics-q40",
+            "derivative-classics-q41",
+            "derivative-classics-q43",
+            "derivative-classics-q44",
+            "derivative-classics-q50",
+            "derivative-classics-q51",
+            "derivative-classics-q52",
+            "derivative-classics-q53",
+            "derivative-classics-q54",
+            "derivative-classics-q55"
           ],
           "outcomes": [
             "用导数判断单调区间",
@@ -251,7 +301,8 @@
             "shanghai-putuo-2023-q05",
             "week12-gaosan-q12",
             "chongming-2023-q07",
-            "hongkou-2023-q10"
+            "hongkou-2023-q10",
+            "chongming-2023-q15"
           ],
           "outcomes": [
             "在单位圆上定位角与函数值",
@@ -297,7 +348,9 @@
             "jianping-2021-q12",
             "shanghai-putuo-2023-q04",
             "chongming-2023-q10",
-            "derivative-classics-q09"
+            "derivative-classics-q09",
+            "derivative-classics-q31",
+            "derivative-classics-q34"
           ],
           "outcomes": [
             "结合周期性统计区间内交点",
@@ -329,7 +382,9 @@
             "jianping-2021-q14",
             "week12-gaosan-q12",
             "jiading-2023-q18",
-            "songjiang-2023-mock-q12"
+            "songjiang-2023-mock-q12",
+            "songjiang-2023-mock-q21",
+            "derivative-classics-q55"
           ],
           "outcomes": [
             "从规律或递推关系表示数列",
@@ -400,7 +455,8 @@
             "jianping-2021-q06",
             "jianping-2021-q10",
             "week12-gaosan-q12",
-            "songjiang-2023-mock-q12"
+            "songjiang-2023-mock-q12",
+            "huangpu-2025-q12"
           ],
           "outcomes": [
             "区分连续顶点与整数 n 的取值",
@@ -480,7 +536,8 @@
           ],
           "posts": [
             "week12-gaosan-q06",
-            "chongming-2023-q08"
+            "chongming-2023-q08",
+            "huangpu-2025-q04"
           ],
           "outcomes": [
             "区分圆锥母线、底面半径与垂直高",
@@ -503,7 +560,8 @@
             "jianping-2021-q04",
             "jianping-2021-q17",
             "jiading-2023-q11",
-            "jiading-2023-q17"
+            "jiading-2023-q17",
+            "huangpu-2025-q08"
           ],
           "outcomes": [
             "建立空间坐标系并表示向量",
@@ -559,6 +617,7 @@
             "jianping-2021-q02",
             "songjiang-2023-mock-q07",
             "yangpu-2023-q06",
+            "derivative-classics-q32",
             "hongkou-2023-q11"
           ],
           "outcomes": [
@@ -582,7 +641,8 @@
           ],
           "posts": [
             "week12-gaosan-q11",
-            "week12-gaosan-q14"
+            "week12-gaosan-q14",
+            "chongming-2023-q11"
           ],
           "outcomes": [
             "利用单位向量夹角及内积建立等式和范围",
@@ -632,6 +692,7 @@
             "hongkou-2023-q05",
             "yangpu-2023-q05",
             "shanghai-putuo-2023-q01",
+            "huangpu-2025-q10",
             "hongkou-2023-q14"
           ],
           "outcomes": [
@@ -702,6 +763,8 @@
             "jiading-2023-q20",
             "shanghai-putuo-2023-q07",
             "yangpu-2023-q08",
+            "chongming-2023-q12",
+            "huangpu-2025-q03",
             "hongkou-2023-q12",
             "hongkou-2023-q15"
           ],
@@ -780,7 +843,8 @@
             "shanghai-putuo-2023-q06",
             "hongkou-2023-q08",
             "yangpu-2023-q10",
-            "yangpu-2023-q13"
+            "yangpu-2023-q13",
+            "huangpu-2025-q05"
           ],
           "outcomes": [
             "区分分类加法与分步乘法",
@@ -844,7 +908,8 @@
           ],
           "posts": [
             "shanghai-putuo-2023-q10",
-            "yangpu-2023-q07"
+            "yangpu-2023-q07",
+            "huangpu-2025-q07"
           ],
           "outcomes": [
             "理解样本与总体的关系",
@@ -883,7 +948,10 @@
             "hongkou-2023-q01",
             "shanghai-putuo-2023-q03",
             "songjiang-2023-mock-q13",
-            "shanghai-putuo-2023-q14"
+            "shanghai-putuo-2023-q14",
+            "chongming-2023-q14",
+            "derivative-classics-q26",
+            "huangpu-2025-q02"
           ],
           "outcomes": [
             "判断不等式变形是否保持方向",
@@ -907,7 +975,9 @@
             "week12-gaosan-q03",
             "chongming-2023-q01",
             "songjiang-2023-mock-q01",
-            "yangpu-2023-q02"
+            "yangpu-2023-q02",
+            "songjiang-2023-mock-q21",
+            "huangpu-2025-q01"
           ],
           "outcomes": [
             "将条件集合转化成区间",
@@ -935,7 +1005,8 @@
             "derivative-classics-q08",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "shanghai-putuo-2023-q12"
+            "shanghai-putuo-2023-q12",
+            "huangpu-2025-q06"
           ],
           "outcomes": [
             "识别基本不等式和平方和下界",
@@ -963,7 +1034,10 @@
             "jiading-2023-q20",
             "songjiang-2023-mock-q19",
             "shanghai-putuo-2023-q11",
-            "shanghai-putuo-2023-q12"
+            "shanghai-putuo-2023-q12",
+            "derivative-classics-q20",
+            "derivative-classics-q30",
+            "derivative-classics-q33"
           ],
           "outcomes": [
             "把文字条件转成变量、约束和目标",

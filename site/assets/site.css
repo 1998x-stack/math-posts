@@ -536,3 +536,45 @@
 @media(max-width:680px){.paper-entry-section{padding:40px 0}.paper-browser{padding:30px 0 70px}.paper-browser-grid{grid-template-columns:1fr}.paper-question{grid-template-columns:72px minmax(0,1fr);gap:10px}.paper-question>a:last-child{grid-column:2}.latest .filter-field{flex:1 1 145px;justify-content:space-between}.latest .filter-field select{min-width:0;max-width:160px}.paper-highlight-grid{grid-template-columns:1fr 1fr}.paper-highlight{padding:14px;min-height:120px}}
 @media(max-width:400px){.entry-grid{grid-template-columns:1fr}.paper-highlight-grid{grid-template-columns:1fr}.paper-question{grid-template-columns:1fr;gap:4px}.paper-question>a:last-child{grid-column:1}}
 @media print{.paper-card,.paper-question,.paper-highlight{break-inside:avoid}.facet-reset{display:none}}
+
+/* Homepage audit: four exploration entries fit one desktop row.
+   The six independent courses share one clear learning catalogue. */
+@media (min-width:1101px){
+  .entry-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .entry-grid a{padding-inline:clamp(15px,1.65vw,29px)}
+}
+.special-series{padding-top:70px;padding-bottom:78px;border-bottom:1px solid var(--home-line)}
+.special-grid{align-items:stretch}
+.special-card{min-height:246px}
+.special-card h3{margin:12px 0 8px}
+.special-card .route-top{gap:12px}
+.special-card .route-top span:last-child{white-space:nowrap}
+.special-card .route-start{margin-top:auto}
+@media(max-width:760px){
+  .special-series{padding-top:49px;padding-bottom:55px}
+  .special-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .special-card{min-height:225px}
+}
+@media(max-width:560px){
+  .special-grid{grid-template-columns:1fr}
+  .special-card{min-height:0}
+}
+@media print{
+  .special-card{break-inside:avoid}
+}
+
+/* Search also discovers authored chapter pages without mixing them into exam facets. */
+.special-matches{margin:22px 0 26px;padding:22px;border:1px solid var(--home-line);background:#f5f8f3;border-radius:10px}
+.special-matches[hidden]{display:none!important}
+.special-match-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:13px}
+.special-match-head h3{margin:0;font-size:19px;color:#265951}
+.special-match-head span{font-size:11px;color:#607d72;white-space:nowrap}
+.special-match-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.special-match-card{min-width:0;background:#fffefb;padding:14px 15px;border:1px solid #d8e5dd;border-radius:7px}
+.special-match-card small{display:block;color:#7f9184;font-size:10px;font-weight:700;line-height:1.5}
+.special-match-card h4{margin:5px 0;font-size:15px;line-height:1.5}
+.special-match-card h4 a{color:#24675f;text-underline-offset:.18em;overflow-wrap:anywhere}
+.special-match-card p{margin:0;color:#688077;font-size:11px;line-height:1.7}
+.special-search-hint{margin:13px 0 0;color:#60776f;font-size:11px;line-height:1.7}
+@media(max-width:620px){.special-matches{padding:15px}.special-match-list{grid-template-columns:1fr}}
+@media print{.special-matches{display:none}}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 22,
+    "pages": [
+      28,
+      29
+    ],
+    "school": "河北石家庄第二中学 · 2024届高三一模",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "complete question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）证明见解析；（2）0<t<2。",
+    "independent_check": "R(x) 从右极限 2 严格下降到 0；t∈(0,2) 时 φ′ 从负变正且仅变号一次。"
+  },
+  "editorial_note": "题干与原PDF【答案】依据用户上传的解析版；原卷解析之外的教学步骤、原创函数SVG与参数实验均属本站独立补充。",
+  "math_equations": [
+    "第（1）问构造差函数",
+    "负平方证明严格递减",
+    "先化简第（2）问并求导",
+    "分离参数使图像问题变简单",
+    "证明辅助函数严格递减",
+    "用值域与导数变号结束证明",
+    "对照题源的指数换元法"
+  ],
+  "visual": {
+    "type": "standalone function SVG + offline parameter-driven SVG",
+    "default_value": 1,
+    "parameter_values": [
+      -0.5,
+      0,
+      1,
+      2,
+      2.5
+    ],
+    "qa": "browser QA pending"
+  }
+}

@@ -381,7 +381,7 @@ def test_chongming_2023_next_five_visual_mathml_and_source_pages():
 
 def test_songjiang_second_ten_source_and_semantic_mathml():
     from bs4 import BeautifulSoup
-    docs=sorted([p for p in manifest() if p.get("source_exam")=="songjiang-2023-first-mock" and p["question_number"]>=11],key=lambda p:p["question_number"])
+    docs=sorted([p for p in manifest() if p.get("source_exam")=="songjiang-2023-first-mock" and 11<=p["question_number"]<=20],key=lambda p:p["question_number"])
     assert [p["question_number"] for p in docs]==list(range(11,21))
     assert [p["status"] for p in docs]==["published"]*5+["draft"]+["published"]*3+["draft"]
     assert [p["category"] for p in docs]==["fill-in"]*2+["multiple-choice"]*4+["worked-solutions"]*4
@@ -482,3 +482,140 @@ def test_reviewed_mathml_has_no_known_fused_or_undefined_identifiers():
         soup=BeautifulSoup((ROOT/'posts'/p['category']/slug/'index.html').read_text('utf-8'),'html.parser')
         for mi in soup.select('math mi'):
             assert mi.get_text(strip=True) not in bad,(slug,mi.get_text(strip=True))
+
+def test_songjiang_q21_source_mathml_and_publication():
+    import xml.etree.ElementTree as ET
+    from bs4 import BeautifulSoup
+    post=next(p for p in manifest() if p["slug"]=="songjiang-2023-mock-q21")
+    assert post["paper_id"]=="songjiang-2023-mock"
+    assert post["source_id"]=="songjiang-2023-mock-source"
+    assert post["question_number"]==21 and post["status"]=="published"
+    assert post["category"]=="worked-solutions" and post["topic"]=="sequences"
+    assert post["source_pages"]==[6] and post["reference_answer_pages"]==[7,8]
+    assert {"functions","sequences","sets"} <= set(post["facets"]["concept"])
+    assert "casework" in post["facets"]["method"] and "number-line" in post["facets"]["visual"]
+    root=ROOT/"posts"/post["category"]/post["slug"]
+    html=(root/"index.html").read_text("utf-8")
+    evidence=json.loads((root/"evidence.json").read_text("utf-8"))
+    assert html.index('id="overview"') < html.index('id="question"') < html.index('id="solution"')
+    assert 'id="visual"' in html and '<svg' in html and 'threshold-title' in html
+    assert html.count('class="step-note"')>=3 and html.count('<math')>=20
+    assert "H 是两支离散数列的并，不是连续区间" in html
+    assert "上确界，不是最大值" in html
+    assert evidence["source"]["pages"]==[6]
+    assert evidence["source"]["answers_pages"]==[7,8]
+    assert evidence["transcription"]["status"]=="checked-against-rendered-pages"
+    assert evidence["qa"]["source_checked"] is True and evidence["qa"]["algebra_checked"] is True
+    assert "e^4+1" in evidence["answer"]["official"] and "e^4−e" in evidence["answer"]["official"]
+    soup=BeautifulSoup(html,"html.parser")
+    for frac in soup.select("math mfrac"):
+        children=[child for child in frac.children if getattr(child,"name",None)]
+        assert len(children)==2, f"Invalid MathML fraction in Q21: {frac}"
+    for op in soup.select("math munderover"):
+        children=[child for child in op.children if getattr(child,"name",None)]
+        assert len(children)==3, f"Invalid MathML sum limits in Q21: {op}"
+    for path in [root/"assets/cover.svg",root/"assets/sequence-threshold.svg"]:
+        tree=ET.parse(path)
+        assert tree.find(".//{http://www.w3.org/2000/svg}title") is not None
+        assert tree.find(".//{http://www.w3.org/2000/svg}desc") is not None
+    assert '<mo>frac</mo>' not in html and '<mo>mathrm</mo>' not in html
+    assert '<mo>text</mo>' not in html and '<mo>cdots</mo>' not in html
+
+
+def test_songjiang_q21_independent_sequence_and_threshold_invariants():
+    import math
+    e=math.e
+    def g(n):
+        return (3*n-1)//2 if n%2 else (3*n-2)//2
+    assert [g(n) for n in range(1,9)]==[1,2,4,5,7,8,10,11]
+    terms=[math.exp(g(n)+1) for n in range(1,9)]
+    expected=[e**2,e**3,e**5,e**6,e**8,e**9,e**11,e**12]
+    assert all(math.isclose(x,y,rel_tol=1e-12) for x,y in zip(terms,expected))
+    C=(e**2+e**3)/(e**3-1)
+    A=(1+e**2)/(e**3-1)
+    assert math.isclose(C-A,1,rel_tol=1e-12)
+    for m in range(1,9):
+        direct_even=sum(math.exp(g(n)+1) for n in range(1,2*m+1))
+        T_even=C*(e**(3*m)-1)
+        assert math.isclose(direct_even,T_even,rel_tol=1e-12)
+        direct_odd=direct_even+e**(3*m+2)
+        T_odd=T_even+e**(3*m+2)
+        assert math.isclose(direct_odd,T_odd,rel_tol=1e-12)
+        w_even=T_even/e**(3*m)
+        assert math.isclose(w_even,C*(1-e**(-3*m)),rel_tol=1e-12)
+        assert w_even<C
+    assert math.isclose(A-C/e**3,1/e,rel_tol=1e-12)
+    for m in range(8):
+        w_odd=A-C/e**(3*m+3)
+        assert w_odd<A
+    diameter=C-1/e
+    answer=(e**4+1)/(e**4-e)
+    assert math.isclose(diameter,answer,rel_tol=1e-12)
+    assert diameter>0
+    assert math.isclose(C*(1-e**-3),(1+e)/e,rel_tol=1e-12)
+    assert C*(1-e**-60)-1/e > diameter-1e-6
+
+
+def test_chongming_2023_q11_q15_source_mathml_svg_and_taxonomy():
+    from bs4 import BeautifulSoup
+    batch=sorted([p for p in manifest() if p.get('source_exam')=='2023-shanghai-chongming-first-mock' and 11<=p['question_number']<=15],key=lambda p:p['question_number'])
+    assert [p['question_number'] for p in batch]==[11,12,13,14,15]
+    assert [p['category'] for p in batch]==['fill-in','fill-in','multiple-choice','multiple-choice','multiple-choice']
+    expected=['[−4,12]','2+√3','D','A（充分不必要）','B（π/2）']
+    for item,official in zip(batch,expected):
+        directory=ROOT/'posts'/item['category']/item['slug']
+        html=(directory/'index.html').read_text('utf-8')
+        cover=(directory/'assets/cover.svg').read_text('utf-8')
+        evidence=json.loads((directory/'evidence.json').read_text('utf-8'))
+        assert item['source_pages']==[2] and item['reference_answer_pages']==[7]
+        assert evidence['source']['pages']==[2] and evidence['source']['answer_pages']==[7]
+        assert evidence['answer']['official']==official
+        assert evidence['answer']['independent_check']
+        assert html.index('id="overview"')<html.index('id="question"')
+        assert '<math display="block"' in html and 'data-math-scroll' in html
+        assert '<svg' in html and '<title' in cover and '<desc' in cover
+        assert html.count('class="step-note"')>=4
+        soup=BeautifulSoup(html,'html.parser')
+        assert len(soup.select('h1'))==1
+        assert not any(p.find('div') for p in soup.find_all('p'))
+        for frac in soup.select('math mfrac'):
+            assert len([x for x in frac.children if getattr(x,'name',None)])==2
+        for sub in soup.select('math msub'):
+            assert len([x for x in sub.children if getattr(x,'name',None)])==2
+            assert [x for x in sub.children if getattr(x,'name',None)][0].get_text(strip=True)
+    assert all(x in batch[2]['facets']['concept'] for x in ['functions'])
+    assert batch[3]['facets']['method']==['algebraic-transform','counterexample']
+    assert batch[4]['facets']['visual']==['function-plot']
+
+
+def test_chongming_2023_q11_q15_independent_math_invariants_and_paper_registry():
+    # Q11: linear functional at all vertices and full interval along AD.
+    rt3=math.sqrt(3)
+    vertices=[(0,0),(2,0),(3,rt3),(2,2*rt3),(0,2*rt3),(-1,rt3)]
+    values=[2*x+2*rt3*y-4 for x,y in vertices]
+    assert all(math.isclose(a,b,abs_tol=1e-10) for a,b in zip(values,[-4,0,8,12,8,0]))
+    assert math.isclose(min(values),-4,abs_tol=1e-10) and math.isclose(max(values),12,abs_tol=1e-10)
+    assert [(-4+16*t) for t in (0,.25,.5,.75,1)]==[-4,0,4,8,12]
+    # Q12: a*b=c², focus distances and the angle all agree with e=2+sqrt(3).
+    c=2; a=4+2*rt3; b=4-2*rt3; px,py=2,4*rt3
+    d1=math.dist((px,py),(-c,0)); d2=math.dist((px,py),(c,0))
+    assert math.isclose(a*b,c*c,abs_tol=1e-10)
+    assert math.isclose(d1,a+b,abs_tol=1e-10) and math.isclose(d2,a-b,abs_tol=1e-10)
+    cosine=(d1*d1+d2*d2-(2*c)**2)/(2*d1*d2)
+    assert math.isclose(cosine,math.sqrt(3)/2,abs_tol=1e-10)
+    assert math.isclose(c/b,2+rt3,abs_tol=1e-10)
+    # Q13: sin is odd and increasing on (0,1); -x^3 decreases there.
+    assert math.isclose(math.sin(-.4),-math.sin(.4),abs_tol=1e-12)
+    assert math.cos(.9)>0 and -3*(.9**2)<0
+    # Q14: x=-1 satisfies x!=1 but not the strict rational inequality.
+    assert -1!=1 and -1+1/(-1)<=2
+    # Q15: target range endpoints and first beta attaining the maximum.
+    assert math.isclose(math.sin(-5*math.pi/6-math.pi/6),0,abs_tol=1e-12)
+    assert math.isclose(math.sin(-math.pi/2-math.pi/6),-math.sqrt(3)/2,abs_tol=1e-12)
+    assert math.isclose(math.sin(math.pi/2-math.pi/6),math.sqrt(3)/2,abs_tol=1e-12)
+    assert math.cos(math.pi/3)>0
+    docs=json.loads((ROOT/'content/source_documents.json').read_text('utf-8'))['documents']
+    source=next(x for x in docs if x['id']=='chongming-2023-mock-source')
+    paper=json.loads((ROOT/'content/papers.json').read_text('utf-8'))
+    exam=next(x for x in paper if x['id']=='chongming-2023-mock')
+    assert source['page_count']==13 and exam['total_questions']==21

@@ -1,0 +1,38 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 25,
+    "pages": [
+      31
+    ],
+    "school": "东北师大附中 · 2024 高三六模",
+    "material": "user-uploaded private PDF, no public URL"
+  },
+  "transcription": {
+    "status": "checked-against-original-PDF-pages",
+    "checked_elements": [
+      "complete subparts",
+      "reference answers",
+      "parameters, strict inequalities and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）a=3；（2）存在 a=e+1。",
+    "independent_check": "见 index.html 中的完整推导、退化情形和验证"
+  },
+  "editorial_note": "用户上传PDF中的【答案】与【详解】属于题源；本站图解、解释和交互属独立编辑补充。",
+  "math_equations": [
+    "切点、斜率与点斜式",
+    "两个截距相等",
+    "从导数零点找到参数分界",
+    "排除整段递增情形",
+    "有内部驻点时求最大值"
+  ],
+  "visual": {
+    "type": "standalone SVG and parameter-driven interactive chart",
+    "default_value": 3.718281828459045,
+    "qa": "CI/browser status not yet verified"
+  }
+}

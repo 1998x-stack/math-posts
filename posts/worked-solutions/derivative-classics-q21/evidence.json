@@ -1,0 +1,48 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 21,
+    "pages": [
+      27,
+      28
+    ],
+    "school": "湖南长沙雅礼中学 · 2024届高三4月测试",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "complete question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）1；（2）[−12,+∞)。",
+    "independent_check": "a=−12 时 φ′(t)>0 对所有 t>1 成立；a=−16 时 t 足够接近 1，φ(t)<0。"
+  },
+  "editorial_note": "题干与原PDF【答案】依据用户上传的解析版；原卷解析之外的教学步骤、原创函数SVG与参数实验均属本站独立补充。",
+  "math_equations": [
+    "第（1）问研究导函数的单调性",
+    "确定第（1）问最大值",
+    "还原割线条件并消去分母",
+    "整理多项式和比例项",
+    "两变量变成尺度 s 与比例 t",
+    "构造辅助函数并求导",
+    "充分性：a≥−12",
+    "必要性：a<−12"
+  ],
+  "visual": {
+    "type": "standalone function SVG + offline parameter-driven SVG",
+    "default_value": -12,
+    "parameter_values": [
+      -16,
+      -12,
+      -8,
+      0
+    ],
+    "qa": "browser QA pending"
+  }
+}

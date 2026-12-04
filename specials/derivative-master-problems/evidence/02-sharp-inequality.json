@@ -1,0 +1,15 @@
+{
+  "slug": "02-sharp-inequality",
+  "title": "恒成立与最佳常数",
+  "origin": "original pedagogical problems based on conversation 2026-12-01",
+  "original_exam": false,
+  "official_solution": false,
+  "math_checks": {
+    "domain_checked": true,
+    "parameters_checked": true,
+    "strict_inequality_checked": true,
+    "proof_in_article": true
+  },
+  "key_claim": "最优常数题常用“两段证明”：在预期等号点附近推出任何可行参数的上界，再验证边界参数在整个定义域内成立。",
+  "notes": "Original teaching material; interactively generated samples are not substitutes for proof."
+}

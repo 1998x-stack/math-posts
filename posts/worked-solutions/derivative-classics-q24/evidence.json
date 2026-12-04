@@ -1,0 +1,49 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 24,
+    "pages": [
+      30,
+      31
+    ],
+    "school": "吉林长春东北师大附中 · 2024届高三五模",
+    "material": "user-uploaded private PDF, not a public URL"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "complete question and subparts",
+      "reference answer",
+      "parameter domains and interval endpoints"
+    ]
+  },
+  "answer": {
+    "official": "题源参考答案：（1）最小值 0；（2）a≥2。",
+    "independent_check": "a=2 时 f′(x)=2(1+ln x−x)<0 对所有 x>1 成立；a=1.5 时 f″(1)=0.75>0，右侧存在 f>0。"
+  },
+  "editorial_note": "题干与原PDF【答案】依据用户上传的解析版；原卷解析之外的教学步骤、原创函数SVG与参数实验均属本站独立补充。",
+  "math_equations": [
+    "第（1）问代入 a=1",
+    "找到所有参数共同的起点",
+    "拆出辅助函数判断导数",
+    "a=1 直接排除",
+    "1<a<2：存在正值反例区间",
+    "a≥2：全区间成立",
+    "用二阶导解释临界点"
+  ],
+  "visual": {
+    "type": "standalone function SVG + offline parameter-driven SVG",
+    "default_value": 2,
+    "parameter_values": [
+      1,
+      1.5,
+      1.75,
+      2,
+      2.5,
+      3
+    ],
+    "qa": "browser QA pending"
+  }
+}

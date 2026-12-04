@@ -16,7 +16,19 @@
 
 ## 仓库结构
 
-`skills/math-visual-posts/` 是 canonical 数学题解 Skill（PDF 校对、MathML、SVG、Three.js、浏览器 QA）。`posts/` 是逐题 Post；`content/` 定义试卷题型、七大领域知识地图（先修关系、难度、能力目标与例题映射）、发布状态和阅读路径；`scripts/` 生成静态站点；`site/assets/` 承载 CSS 与 JS。
+`skills/math-visual-posts/` 是 canonical 数学题解 Skill（PDF 校对、MathML、SVG、Three.js、浏览器 QA）。`posts/` 保存逐题 Post；`specials/` 保存独立专题课程；`content/` 管理试卷、知识地图、标签、发布状态与阅读路径；`scripts/` 构建静态站点；`site/assets/` 承载全站 CSS 与 JS。
+
+| 维护对象 | 唯一入口 | 发布规则 |
+|---|---|---|
+| 试卷题目 | `content/posts.json` + `posts/<category>/<slug>/` | 仅 `published` 进入网站；原题与独立推导分开注明 |
+| 专题课程 | [`content/specials.json`](content/specials.json) + [`specials/`](specials/) | `pages` 显式列出公开 HTML，`asset_dirs` 限制静态资源；不复制证据或编写脚本 |
+| 学习路线与知识结构 | `content/reading_paths.json`、`content/knowledge-map.json` | 只引用已公开题目 |
+| 首页与页面生成 | [`scripts/build_site.py`](scripts/build_site.py) | 专题首页卡片由同一清单自动生成，避免重复硬编码 |
+| 质量守门 | `tests/`、`scripts/validate_site.py`、`scripts/browser_smoke.py` | 构建、链接、数学排版、移动端和交互经 CI 验证后合并 |
+
+**专题搜索与分享：** 首页关键词搜索可同时发现试卷题解与独立专题章节；题型、试卷来源等筛选只作用于试卷题库。专题页面的 canonical、Open Graph 元数据与搜索索引由构建脚本从已登记的专题 HTML 自动生成，编辑时不必逐篇维护重复的公开 URL。`specials-search.json` 仅包含已显式登记的公开页面，不读取 `source/` 和 `evidence.json`。
+
+**专题阅读：** [导数五大母题](https://1998x-stack.github.io/math-posts/specials/derivative-master-problems/) · [双零点偏移](https://1998x-stack.github.io/math-posts/specials/derivative-zero-offset/) · [椭圆七证](https://1998x-stack.github.io/math-posts/specials/ellipse-triangle/) · [几何变换](https://1998x-stack.github.io/math-posts/specials/geometry-transformations/) · [代数结构](https://1998x-stack.github.io/math-posts/specials/algebra-structures/) · [数论](https://1998x-stack.github.io/math-posts/specials/number-theory/)
 
 ## 本地运行
 
@@ -109,7 +121,7 @@ GitHub Actions 在 PR 上只验证，main 分支部署 Pages；确认成功之�
 
 ### 本轮 MathML / SVG 复审整合
 
-- 从旧 MathML PR 安全移植 81 篇文章的公式原位排版，保留 132 道题完整索引；黄浦 Q20 旧页面因“共焦”概念错误不移植。
+- 从旧 MathML PR 安全移植 81 篇文章的公式原位排版，保留既有题目索引并新增松江 Q21；黄浦 Q20 旧页面因“共焦”概念错误不移植。
 - [81 篇公式回归清单](content/mathml-coverage.json)只约束已完成该批次改造的页面，不把固定公式数量推广到所有题目。
 - [MathML 排版规范](skills/math-visual-posts/references/math-typesetting.md)、[SVG 生产规范](skills/math-visual-posts/references/svg-production.md)与[浏览器 QA](skills/math-visual-posts/references/browser-qa.md)共同作为后续新题与旧文修复标准。
 - CI 运行 SVG 结构/引用审计并上传 JSON 工件；缺失描述先作为可见 warning 跟踪，结构错误阻断构建。
@@ -127,6 +139,41 @@ GitHub Actions 在 PR 上只验证，main 分支部署 Pages；确认成功之�
 
 本批新增 2 道填空题与 3 道选择题：等差数列前项和去重、复合函数方程根数、抽样概率、线面位置关系、三角形充分必要条件。原题位于用户上传 PDF 第 1–2 页，参考答案在第 8 页；五篇文章均保留原题、原生 MathML、独立推导、专属 SVG 与 evidence.json。原卷仅提供参考答案，不把本站解答冒充官方解析。至此杨浦一模已按原卷顺序登记第 1–15 题，原卷共 21 题。
 
+
+## 松江区2023届高三一模 · 最后一题 Q21 完成
+
+已逐页复核完整用户上传PDF：题干第6页、答案第7–8页。第21题已加入 **指数函数 → 删项数列奇偶分组 → 集合直径/上确界** 的完整教学文章，含原题 MathML、逐步独立推导、两张可访问SVG和数学回归测试。结果与原卷参考答案一致：f(x)=e^(x+1)，g(n)按奇偶分段，全部阈度为 [(e⁴+1)/(e⁴−e),+∞)。
+
+至此松江原卷的21道题均已登记；第8、9、16、20题仍按各自来源疑点保持 draft，不会因补齐最后一题而放宽发布门槛。原卷总题数21、PDF页数8已核实登记。详见 [题源与核验记录](content/source-notes.md)。
+
+
+**崇明一模第 11–15 题**已完成并登记：第11题向量数量积、第12题共焦椭圆双曲线、第13题奇偶性与单调性、第14题充分必要条件、第15题正弦函数唯一反解。五篇均含原题 MathML、逐步独立推导、专属 SVG 与 PDF 第2页题干/第7页答案证据；完整21题试卷元数据及13页源文件页数已核实。第16题留待下一批。
+
+
+## 数学专题：椭圆内接三角形的七种证明
+
+[专题源码](specials/ellipse-triangle/) · [专题阅读入口](https://1998x-stack.github.io/math-posts/specials/ellipse-triangle/)。七篇独立 HTML、49 幅 SVG、94 条编号 MathML 公式及交互实验，附数学验证脚本与此前的 Chromium QA 报告。本专题为独立数学教学推导，不是考试原卷，不计入试卷题目统计。部署状态以 Actions 与实际页面为准。
+
+## 整数世界与数论：十二讲
+
+[专题首页](specials/number-theory/)提供 12 篇原生 MathML 与交互式 SVG 教学文章：整除、欧几里得算法、贝祖、素因子分解、埃氏筛、模运算、逆元、CRT、快速幂、费马、欧拉与二次剩余。作为独立数学专题加入网站首页与 sitemap，不混入考试试卷元数据。是否部署成功以实际 GitHub Actions/Pages 结果为准。
+
+## 双零点偏移：对称比较与零点等式
+
+[专题首页](specials/derivative-zero-offset/)包含母题与三道迁移题共四篇教学长文，围绕构造对称差、反射点比较、零点消参、对数平均数和指数割线。全部核心证明配原生 MathML，四张独立函数 SVG 与参数互动；源卷第 4 题仍链接到原有题库，不重复登记试卷题号。原 PDF 不公开上传。部署以 PR 检查与 Pages 状态为准。
+
+
+## 导数系列第30—34题：参数最值与相切边界
+
+新增武汉二中（指数乘积与最优参数）、华南师大附中（整数参数与零点）、杭州二中（动直线韦达距离积）、郑州一中（双层最值与切线放缩）、合肥一中（指数正弦临界相切）五篇解答题。每篇采用 Olah 式渐进讲述、原生 MathML、独立 SVG 与参数交互，并忠实记录原题 PDF 页码及参考答案。第30、31、32题分别含原解析笔误、开区间上确界、交点退化的核对说明。发布以 GitHub Actions 与 Pages 实际结果为准。
+
+## 数学专题：牛顿迭代法
+
+[专题源码](specials/newton-method/) · [阅读入口（部署后）](https://1998x-stack.github.io/math-posts/specials/newton-method/)。包含 8 张 SVG、12 个 MathML 公式、切线迭代和数值实验、局部收敛证明、反例与 Python 验证。不计入考试题目统计；以 CI 和实际页面为发布依据。
+
+## 2025届上海高三一模汇编 · 十个专题首篇
+
+试题卷108页、**本次答案卷53页**；共16区、336个原题号。按专题完成黄浦 Q02–Q10 及 Q12 共十篇原生 MathML 与 SVG 图解，逐题证据标注新旧答案版本差异。黄浦 Q11 原卷两处不同长度都写成 AB，保持来源冲突草稿、不擅自修正文。其余未转写的地区题目保留在 [336题来源与批次台账](docs/collections/2025-shanghai-first-mock-audit.md)，不会冒充已完成题解。部署以 PR CI 与 Pages 实测结果为准。
 
 ## 虹口区 2023 届一模 · 第三批（第 11–15 题）
 

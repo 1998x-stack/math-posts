@@ -1,0 +1,50 @@
+{
+  "source": {
+    "title": "导数及其应用大题（解析版）",
+    "source_id": "derivative-classics-collection-source",
+    "paper_id": "derivative-classics-collection",
+    "question": 55,
+    "pages": [
+      61,
+      62
+    ],
+    "school": "湖北襄阳五中 · 2024届高三五模",
+    "material": "user-uploaded private PDF, not a public URL",
+    "pdf_sha256": "375c40bcb5f176576841cad38f1d520350ab17bf6d831e4508d480fdab188e9c"
+  },
+  "transcription": {
+    "status": "checked against PDF original question and reference answer",
+    "checked_elements": [
+      "parameters and domain",
+      "sequence initial condition",
+      "both requested inequalities",
+      "all a cases"
+    ]
+  },
+  "answer": {
+    "official": "（1）按a≤0、0<a<1、a=1、a>1讨论。（2）①1<tₙ₊₂<tₙ₊₁；②tₙ₊₁+tₙ₊₃>2tₙ₊₂。",
+    "independent_check": "Derivative sign analysis, invariance tₖ>1 (k≥2), m'<0 and discrete-convexity proof independently verified."
+  },
+  "editorial_note": "题源的原题与参考答案和网站独立推导、交互图、收敛性补充严格区分。",
+  "visual": {
+    "inline_svg_count": 8,
+    "standalone_svg_count": 8,
+    "interactive_parameter": "t1",
+    "standalone_svg_files": [
+      "assets/fig-01.svg",
+      "assets/fig-02.svg",
+      "assets/fig-03.svg",
+      "assets/fig-04.svg",
+      "assets/fig-05.svg",
+      "assets/fig-06.svg",
+      "assets/fig-07.svg",
+      "assets/fig-08.svg"
+    ],
+    "cover": "assets/cover.svg",
+    "qa": "Static structure verified; browser QA and CI pending"
+  },
+  "qa": {
+    "source_checked": true,
+    "browser_checked": false
+  }
+}

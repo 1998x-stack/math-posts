@@ -1,0 +1,37 @@
+{
+  "source": {
+    "title": "黄浦区2025届高三一模试卷（2024.12）",
+    "question": 1,
+    "pages": [
+      2
+    ],
+    "answer_title": "2025届上海高三一模汇编 答案",
+    "answer_pages": [
+      2
+    ],
+    "material": "用户桌面本地 PDF，未公开托管"
+  },
+  "transcription": {
+    "status": "checked-against-rendered-pages",
+    "checked_elements": [
+      "A={1,2}",
+      "B={1,3}",
+      "运算符为并集 ∪",
+      "参考答案 {1,2,3}"
+    ]
+  },
+  "answer": {
+    "official": "{1,2,3}",
+    "independent_check": "A∪B 的元素必须至少属于 A 或 B。1 同属两集合，仅写一次；2 仅属于 A；3 仅属于 B，故并集为 {1,2,3}。"
+  },
+  "figure_assertions": [
+    "左圆代表 A，右圆代表 B；交叠处仅有 1，A 独有 2，B 独有 3；两圆全部着色表示并集。"
+  ],
+  "qa": {
+    "source_checked": true,
+    "math_verified": true,
+    "pdf_render_verified": true,
+    "browser_visual_test": "browser_smoke.py passed at 1440/768/390/360 px; page structure, SVG, MathML labels, overflow and console errors checked"
+  },
+  "editorial_note": "答案册只列结果，没有本题推导。正文步骤、反向核验和 SVG 均为本站独立编写；不提供虚构的 PDF 公开链接。"
+}
