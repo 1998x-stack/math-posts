@@ -1,0 +1,19 @@
+{
+  "source": {
+    "question": 3,
+    "question_pdf_page": 2,
+    "answer_pdf_page": 2,
+    "paper_id": "huangpu-2025-first-mock",
+    "question_source": "shanghai-2025-first-mock-questions-source",
+    "answer_source": "shanghai-2025-first-mock-answers-53p-source"
+  },
+  "reference_answer": "2",
+  "independent_check": "c²+b²=1+3=4=a²，反代检查正确；与答案册的 2 一致。",
+  "figure_assertion": "焦点在横轴的±1处，椭圆半轴纵横比为√3比2。",
+  "qa": {
+    "source_checked": true,
+    "math_checked": true,
+    "browser_test": "not-run",
+    "ci": "not-run"
+  }
+}
