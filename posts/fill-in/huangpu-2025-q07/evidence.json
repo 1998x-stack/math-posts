@@ -1,0 +1,34 @@
+{
+  "source": {
+    "paper_id": "huangpu-2025-first-mock",
+    "question": 7,
+    "question_pdf_pages": [
+      2
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "question_source": "shanghai-2025-first-mock-questions-source",
+    "answer_source": "shanghai-2025-first-mock-answers-53p-source",
+    "pages": [
+      2
+    ],
+    "region": "黄浦区",
+    "question_pdf_page": 2,
+    "answer_pdf_page": 2
+  },
+  "reference_answer": "11",
+  "independent_verification": "从151.5开始连排11个半开区间，最后一组包含184；答案11与参考相符。",
+  "figure_assertion": "只有分组范围与组距已知，不能假装已知各组频数；图仅显示11个等宽组界。",
+  "qa": {
+    "source_checked": true,
+    "math_checked": true,
+    "browser": "not-run",
+    "ci": "not-run",
+    "browser_visual_test": "not-run"
+  },
+  "answer": {
+    "official": "11",
+    "independent_check": "从151.5开始连排11个半开区间，最后一组包含184；答案11与参考相符。"
+  }
+}

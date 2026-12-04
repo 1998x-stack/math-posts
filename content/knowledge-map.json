@@ -129,7 +129,8 @@
           "posts": [
             "jianping-2021-q21",
             "week12-gaosan-q07",
-            "songjiang-2023-mock-q14"
+            "songjiang-2023-mock-q14",
+            "huangpu-2025-q09"
           ],
           "outcomes": [
             "分析分段表达式与图像变化",
@@ -454,7 +455,8 @@
             "jianping-2021-q06",
             "jianping-2021-q10",
             "week12-gaosan-q12",
-            "songjiang-2023-mock-q12"
+            "songjiang-2023-mock-q12",
+            "huangpu-2025-q12"
           ],
           "outcomes": [
             "区分连续顶点与整数 n 的取值",
@@ -534,7 +536,8 @@
           ],
           "posts": [
             "week12-gaosan-q06",
-            "chongming-2023-q08"
+            "chongming-2023-q08",
+            "huangpu-2025-q04"
           ],
           "outcomes": [
             "区分圆锥母线、底面半径与垂直高",
@@ -557,7 +560,8 @@
             "jianping-2021-q04",
             "jianping-2021-q17",
             "jiading-2023-q11",
-            "jiading-2023-q17"
+            "jiading-2023-q17",
+            "huangpu-2025-q08"
           ],
           "outcomes": [
             "建立空间坐标系并表示向量",
@@ -685,7 +689,8 @@
             "songjiang-2023-mock-q03",
             "hongkou-2023-q05",
             "yangpu-2023-q05",
-            "shanghai-putuo-2023-q01"
+            "shanghai-putuo-2023-q01",
+            "huangpu-2025-q10"
           ],
           "outcomes": [
             "将复数 a+bi 对应到平面点 (a,b)",
@@ -754,7 +759,8 @@
             "jiading-2023-q20",
             "shanghai-putuo-2023-q07",
             "yangpu-2023-q08",
-            "chongming-2023-q12"
+            "chongming-2023-q12",
+            "huangpu-2025-q03"
           ],
           "outcomes": [
             "从定义和标准方程识别圆锥曲线",
@@ -829,7 +835,8 @@
             "shanghai-putuo-2023-q06",
             "hongkou-2023-q08",
             "yangpu-2023-q10",
-            "yangpu-2023-q13"
+            "yangpu-2023-q13",
+            "huangpu-2025-q05"
           ],
           "outcomes": [
             "区分分类加法与分步乘法",
@@ -893,7 +900,8 @@
           ],
           "posts": [
             "shanghai-putuo-2023-q10",
-            "yangpu-2023-q07"
+            "yangpu-2023-q07",
+            "huangpu-2025-q07"
           ],
           "outcomes": [
             "理解样本与总体的关系",
@@ -934,7 +942,8 @@
             "songjiang-2023-mock-q13",
             "shanghai-putuo-2023-q14",
             "chongming-2023-q14",
-            "derivative-classics-q26"
+            "derivative-classics-q26",
+            "huangpu-2025-q02"
           ],
           "outcomes": [
             "判断不等式变形是否保持方向",
@@ -988,7 +997,8 @@
             "derivative-classics-q08",
             "derivative-classics-q09",
             "derivative-classics-q10",
-            "shanghai-putuo-2023-q12"
+            "shanghai-putuo-2023-q12",
+            "huangpu-2025-q06"
           ],
           "outcomes": [
             "识别基本不等式和平方和下界",
