@@ -7,27 +7,47 @@
       8,
       9
     ],
-    "school": "辽宁东北育才学校 · 2025届高三第三次模拟",
-    "material": "user-supplied PDF (not a public URL)"
+    "school": "辽宁省沈阳市东北育才学校 · 2025届高三上学期第三次模拟考试",
+    "material": "用户上传的题源 PDF；未公开托管"
   },
   "transcription": {
     "status": "checked-against-rendered-pages",
     "checked_elements": [
+      "full_question",
+      "reference_answer",
       "all_subquestions",
-      "math signs",
-      "source reference answer",
-      "source page boundaries"
+      "domains_and_endpoints"
     ]
   },
   "answer": {
-    "official": "PDF 参考答案：（1）2x−y−1=0；（2）见解析；（3）[e/2,e²/4]。",
-    "independent_check": "边界a=e/2在x=1取下界，a=e²/4在x=2取上界，x=3时均高于1/2。"
+    "official": "PDF 参考答案：2x−y−1=0；单调区间见原卷；a∈[e/2,e²/4]。",
+    "independent_check": "独立核验：a=−1/2 时 f′=(x−2)²/(2eˣ)，驻点不是极值；a=e/2 时 f(1)=1/2，a=e²/4 时 f(2)=1+e⁻²。"
   },
-  "editorial_note": "2026-11-21：重新查看PDF对应页图核对原题与参考答案；证明分步解释、SVG数学采样和验算为独立补充，参数取等条件已另检验。",
+  "editorial_note": "题源参考答案与独立逐步推导分开；动态图由实际公式数值采样，默认静态图与独立 SVG 使用同一生成器；原创变式非题源。",
   "math_equations": [
-    "导函数的正确因式分解",
-    "重根时导函数是非负平方",
-    "最高点取值",
-    "严格参数范围且包含边界"
-  ]
+    "f(0)=-1",
+    "f′(x)=(2-x)e^{-x}",
+    "f′(0)=2",
+    "y=2x-1",
+    "f′(x)=e^{-x}[-ax^2+(2a-1)x+2]",
+    "f′(x)=-e^{-x}(ax+1)(x-2)",
+    "r=-F{1}{a}",
+    "a>0: (-∞,r)↓,(r,2)↑,(2,+∞)↓",
+    "a=0: (-∞,2)↑,(2,+∞)↓",
+    "a<-F{1}{2}: (-∞,r)↑,(r,2)↓,(2,+∞)↑",
+    "a=-F{1}{2}: f′(x)=F{(x-2)^2}{2e^x}>=0",
+    "-F{1}{2}<a<0: (-∞,2)↑,(2,r)↓,(r,+∞)↑",
+    "f(1)=F{a}{e}>=F{1}{2}",
+    "f(3)=F{9a+2}{e^3}>=F{1}{2}",
+    "f(2)=F{4a+1}{e^2}<=1+F{1}{e^2}",
+    "a>=F{e}{2}, a>=F{e^3-4}{18}, a<=F{e^2}{4}",
+    "F{e}{2}-F{e^3-4}{18}=F{9e-e^3+4}{18}>0",
+    "F{e}{2}<=a<=F{e^2}{4}"
+  ],
+  "qa": {
+    "source_checked": true,
+    "static_authoring_checks": true,
+    "browser_checked": false,
+    "ci_checked": false
+  }
 }

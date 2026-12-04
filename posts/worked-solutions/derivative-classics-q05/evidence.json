@@ -6,27 +6,44 @@
       6,
       7
     ],
-    "school": "南京大学附属中学（2025届高三下学期2月模拟）",
-    "material": "user-supplied PDF (62 pages; not publicly linked)"
+    "school": "江苏省南京大学附属中学 · 2024—2025学年高三下学期2月模拟",
+    "material": "用户上传的题源 PDF；未公开托管"
   },
   "transcription": {
     "status": "checked-against-rendered-pages",
     "checked_elements": [
-      "question",
-      "subquestions",
-      "math_signs",
-      "PDF reference answer"
+      "full_question",
+      "reference_answer",
+      "all_subquestions",
+      "domains_and_endpoints"
     ]
   },
   "answer": {
-    "official": "题源 PDF 参考答案：（1）(e+1)x−y−1=0；（2）证明见解析（结论 f(x₀)>e^{x₀}）。",
-    "independent_check": "取 a=−1 得 x₀≈0.567143，且 ln x₀≈−0.567143，所以 f(x₀)−e^{x₀}=0.567143>0。"
+    "official": "PDF 参考答案：(e+1)x−y−1=0；第二问证明见原卷详解。",
+    "independent_check": "独立核验：a=-1 时解 xe^x=1 得 x₀≈0.567143，驻点函数值与指数项之差为 −ln x₀=x₀>0。"
   },
-  "editorial_note": "原卷包含参考答案与解析；本文保留题源所载答案，独立补充的严格证明、取等、定义域和图解与原解区分。",
+  "editorial_note": "题源参考答案与独立逐步推导分开；动态图由实际公式数值采样，默认静态图与独立 SVG 使用同一生成器；原创变式非题源。",
   "math_equations": [
-    "关键数学公式，可横向滚动",
-    "关键数学公式，可横向滚动",
-    "关键数学公式，可横向滚动",
-    "关键数学公式，可横向滚动"
-  ]
+    "f′(x)=e^x+F{a}{x}",
+    "f(1)=e, f′(1)=e+1",
+    "y-e=(e+1)(x-1)",
+    "y=(e+1)x-1",
+    "f′(x_0)=0",
+    "x_0 e^{x_0}=-a",
+    "0<-a<e",
+    "q′(x)=(1+x)e^x>0",
+    "q(x_0)=-a<q(1)",
+    "0<x_0<1",
+    "x_0+ln x_0=ln(-a)<1",
+    "g(x)=x+ln x",
+    "g′(x)=1+F{1}{x}>0",
+    "g(x_0)<g(1)",
+    "f(x_0)-e^{x_0}=a ln x_0>0"
+  ],
+  "qa": {
+    "source_checked": true,
+    "static_authoring_checks": true,
+    "browser_checked": false,
+    "ci_checked": false
+  }
 }

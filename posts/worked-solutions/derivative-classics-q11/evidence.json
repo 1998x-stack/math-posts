@@ -5,39 +5,47 @@
     "pages": [
       15
     ],
-    "question_pages": [
-      15
-    ],
-    "answer_pages": [
-      15
-    ],
     "school": "湖北武汉华师一 · 2024届高三五月适应性考试",
-    "material": "user-uploaded 62-page project PDF; not a public URL"
+    "material": "用户上传的题源 PDF；未公开托管"
   },
   "transcription": {
-    "status": "checked-against-rendered-pages",
+    "status": "checked-against-source-pages",
     "checked_elements": [
       "full_question",
-      "all_subquestions",
-      "function_definition",
-      "parameter_domain",
-      "inequality_signs",
       "reference_answer",
-      "source_explanation",
-      "page_boundaries"
+      "all_subquestions",
+      "domains_and_endpoints"
     ]
   },
   "answer": {
-    "official": "原卷参考答案：（1）单调区间见原卷详解；（2）a=−2/e。",
-    "independent_check": "回代 a=−2/e，得到唯一峰顶 x*=e/4，f(x*)=1/2；函数在 x→0+ 与 x→+∞ 时趋近 0。"
+    "official": "PDF 参考答案：a≥0：增区间(0,+∞)；a<0：增区间(0,−1/(2a))、减区间(−1/(2a),+∞)；a=−2/e。",
+    "independent_check": "独立核验：a=−2/e，x₀=e/4，代回 f(x₀)=1/2；对于固定 x>0，a 增大则 f 增大，故负参数区间上的峰值严格递增。"
   },
-  "editorial_note": "原题与原卷答案/详解逐页对照；本站题意导读、MathML重排、SVG图解与独立核验属于补充教学内容。",
+  "editorial_note": "题源参考答案与独立逐步推导分开；动态图由实际公式数值采样，默认静态图与独立 SVG 使用同一生成器；原创变式非题源。",
   "qa": {
     "source_checked": true,
-    "math_review": "independent-derivation-reviewed",
-    "visual_review": "SVG samples f(x)=sqrt(x)*exp(-2*x/e).",
-    "source_pages_verified": [
-      15
-    ]
-  }
+    "static_authoring_checks": true,
+    "browser_checked": false,
+    "ci_checked": false
+  },
+  "math_equations": [
+    "f′(x)=F{e^{ax}}{2R{x}}+aR{x}e^{ax}",
+    "f′(x)=F{e^{ax}(1+2ax)}{2R{x}}",
+    "a>=0 ⇒ f′(x)>0",
+    "f(x)>=R{x}",
+    "x_0=-F{1}{2a}",
+    "0<x<x_0 ⇒ f′(x)>0",
+    "x>x_0 ⇒ f′(x)<0",
+    "ax_0=-F{1}{2}",
+    "f(x_0)=R{-F{1}{2a}}e^{-F{1}{2}}",
+    "M(a)=R{-F{1}{2ae}}",
+    "R{-F{1}{2ae}}=F{1}{2}",
+    "-F{1}{2ae}=F{1}{4}",
+    "a=-F{2}{e}",
+    "x_0=F{e}{4}",
+    "f(F{e}{4})=F{R{e}}{2}e^{-F{1}{2}}=F{1}{2}",
+    "ln f(x)=F{1}{2}ln x+ax",
+    "(ln f(x))′=F{1}{2x}+a",
+    "(ln f(x))″=-F{1}{2x^2}<0"
+  ]
 }
